@@ -1,0 +1,742 @@
+[
+ {
+  "id": "civics_first_president",
+  "frame": "The first President of the United States was {}.",
+  "options": [
+   "John Adams",
+   "Abraham Lincoln",
+   "George Washington",
+   "Thomas Jefferson"
+  ]
+ },
+ {
+  "id": "civics_declaration_did",
+  "frame": "The Declaration of Independence {}.",
+  "options": [
+   "freed the slaves",
+   "declared independence from Great Britain",
+   "declared independence from France",
+   "gave women the right to vote"
+  ]
+ },
+ {
+  "id": "civics_franklin_youngest",
+  "frame": "One thing Benjamin Franklin is famous for is being {}.",
+  "options": [
+   "the third president of the United States",
+   "the inventor of the airplane",
+   "a U.S. diplomat",
+   "the youngest member of the Constitutional Convention"
+  ]
+ },
+ {
+  "id": "civics_who_vetoes",
+  "frame": "In the United States, bills are vetoed by {}.",
+  "options": [
+   "the Vice President",
+   "the President",
+   "the President Pro Tempore",
+   "the Speaker of the House"
+  ]
+ },
+ {
+  "id": "civics_voting_age",
+  "frame": "Citizens have to be {} to vote for President.",
+  "options": [
+   "16 or older",
+   "35 or older",
+   "21 or older",
+   "18 or older"
+  ]
+ },
+ {
+  "id": "civics_declaration_author",
+  "frame": "The Declaration of Independence was written by {}.",
+  "options": [
+   "Thomas Jefferson",
+   "Abraham Lincoln",
+   "James Madison",
+   "George Washington"
+  ]
+ },
+ {
+  "id": "civics_original_states",
+  "frame": "Three of the 13 original states were {}.",
+  "options": [
+   "New York, Kentucky, and Georgia",
+   "Virginia, North Carolina, and Florida",
+   "Maryland, Virginia, and North Carolina",
+   "Washington, Oregon, and California"
+  ]
+ },
+ {
+  "id": "civics_signs_bills",
+  "frame": "In the United States, bills are signed into law by {}.",
+  "options": [
+   "the President",
+   "the Chief Justice of the Supreme Court",
+   "the Vice President",
+   "the Secretary of State"
+  ]
+ },
+ {
+  "id": "civics_house_size",
+  "frame": "The House of Representatives has {} voting members.",
+  "options": [
+   "435",
+   "441",
+   "100",
+   "200"
+  ]
+ },
+ {
+  "id": "civics_civil_rights_movement",
+  "frame": "The {} movement tried to end racial discrimination.",
+  "options": [
+   "civil rights",
+   "conservation",
+   "women's suffrage",
+   "prohibition"
+  ]
+ },
+ {
+  "id": "presidential_term_limit",
+  "frame": "A U.S. president is allowed to serve at most {} four-year terms.",
+  "options": [
+   "four",
+   "two",
+   "three"
+  ]
+ },
+ {
+  "id": "pne_001",
+  "frame": "Oil, natural gas and coal are examples of {}.",
+  "options": [
+   "renewable resources",
+   "fossil fuels",
+   "geothermal resources",
+   "biofuels"
+  ]
+ },
+ {
+  "id": "pne_002",
+  "frame": "To test how well a new ear-drop medication treats ear infections, the scientist should {}.",
+  "options": [
+   "create a second group of participants with ear infections who use 15 drops a day",
+   "have participants use the ear drops for only one week",
+   "create a second group of participants with ear infections who do not use any ear drops",
+   "have participants put ear drops in both their infected ear and their healthy ear"
+  ]
+ },
+ {
+  "id": "pne_003",
+  "frame": "An example of genetic engineering is {}.",
+  "options": [
+   "finding the sequences of bases in plant DNA",
+   "inserting a gene into plants that makes them resistant to insects",
+   "growing a whole plant from a single cell",
+   "attaching the root of one type of plant to the stem of another type of plant"
+  ]
+ },
+ {
+  "id": "pne_004",
+  "frame": "The main cause of the seasons on Earth is {}.",
+  "options": [
+   "the speed that the Earth rotates around the sun",
+   "changes in the amount of energy coming from the sun",
+   "the tilt of the Earth's axis in relation to the sun",
+   "the distance between the Earth and the sun"
+  ]
+ },
+ {
+  "id": "pne_005",
+  "frame": "A possible explanation for why a computer has become slow to start is an example of a scientific {}.",
+  "options": [
+   "hypothesis",
+   "observation",
+   "conclusion",
+   "experiment"
+  ]
+ },
+ {
+  "id": "pne_006",
+  "frame": "An incubation period is the period during which someone {}.",
+  "options": [
+   "is recovering after being sick",
+   "has an infection but is not showing symptoms",
+   "builds up immunity to a disease"
+  ]
+ },
+ {
+  "id": "pne_007",
+  "frame": "When large areas of forest are removed, one likely result is {}.",
+  "options": [
+   "decreased carbon dioxide",
+   "greater oxygen production",
+   "colder temperatures",
+   "increased erosion"
+  ]
+ },
+ {
+  "id": "pne_008",
+  "frame": "An antacid relieves an overly acidic stomach because the main components of antacids are {}.",
+  "options": [
+   "neutral",
+   "bases",
+   "acids",
+   "isotopes"
+  ]
+ },
+ {
+  "id": "pne_009",
+  "frame": "A major concern about the overuse of antibiotics is that {}.",
+  "options": [
+   "antibiotics can cause secondary infections",
+   "it can lead to antibiotic-resistant bacteria",
+   "there will be an antibiotic shortage",
+   "antibiotics will get into the water system"
+  ]
+ },
+ {
+  "id": "pne_011",
+  "frame": "An object in space with an icy core and a tail of gas and dust is called {}.",
+  "options": [
+   "a comet",
+   "a star",
+   "an asteroid"
+  ]
+ },
+ {
+  "id": "pne_012",
+  "frame": "Cellphone calls are made and received using {}.",
+  "options": [
+   "radio waves",
+   "sound waves",
+   "gravity waves",
+   "light waves"
+  ]
+ },
+ {
+  "id": "pne_014",
+  "frame": "A light-year is a measure of {}.",
+  "options": [
+   "weight",
+   "brightness",
+   "time",
+   "distance"
+  ]
+ },
+ {
+  "id": "pne_015",
+  "frame": "Denver is at a higher altitude than Los Angeles, so water boils at {} Los Angeles.",
+  "options": [
+   "a higher temperature in Denver than in",
+   "a lower temperature in Denver than in",
+   "the same temperature in Denver as in"
+  ]
+ },
+ {
+  "id": "pne_016",
+  "frame": "The loudness of a sound is determined by the {} of the sound wave.",
+  "options": [
+   "velocity",
+   "frequency",
+   "wavelength",
+   "amplitude"
+  ]
+ },
+ {
+  "id": "pne_017",
+  "frame": "The element needed to make nuclear energy and nuclear weapons is {}.",
+  "options": [
+   "uranium",
+   "carbon dioxide",
+   "sodium chloride",
+   "nitrogen"
+  ]
+ },
+ {
+  "id": "pne_018",
+  "frame": "The polio vaccine was developed by {}.",
+  "options": [
+   "Marie Curie",
+   "Albert Einstein",
+   "Isaac Newton",
+   "Jonas Salk"
+  ]
+ },
+ {
+  "id": "pne_019",
+  "frame": "The study of how the positions of stars and planets can influence human behavior is called {}.",
+  "options": [
+   "meteorology",
+   "alchemy",
+   "astrology",
+   "astronomy"
+  ]
+ },
+ {
+  "id": "pne_020",
+  "frame": "Nanotechnology deals with things that are extremely {}.",
+  "options": [
+   "hot",
+   "cold",
+   "small",
+   "large"
+  ]
+ },
+ {
+  "id": "pne_021",
+  "frame": "An example of a chemical reaction is {}.",
+  "options": [
+   "nails rusting",
+   "sugar dissolving",
+   "water boiling"
+  ]
+ },
+ {
+  "id": "pne_022",
+  "frame": "The main function of red blood cells is {}.",
+  "options": [
+   "to carry oxygen to all parts of the body",
+   "to fight disease in the body",
+   "to help the blood to clot"
+  ]
+ },
+ {
+  "id": "pne_023",
+  "frame": "The gas that most scientists believe causes temperatures in the atmosphere to rise is {}.",
+  "options": [
+   "helium",
+   "carbon dioxide",
+   "radon",
+   "hydrogen"
+  ]
+ },
+ {
+  "id": "pne_024",
+  "frame": "Sunscreen protects the skin from {} radiation.",
+  "options": [
+   "infrared",
+   "microwave",
+   "X-ray",
+   "ultraviolet"
+  ]
+ },
+ {
+  "id": "pne_026",
+  "frame": "The natural resource extracted in a process known as fracking is {}.",
+  "options": [
+   "coal",
+   "diamonds",
+   "silicon",
+   "natural gas"
+  ]
+ },
+ {
+  "id": "pne_027",
+  "frame": "According to most astronomers, {} is no longer considered a planet.",
+  "options": [
+   "Saturn",
+   "Pluto",
+   "Mercury",
+   "Neptune"
+  ]
+ },
+ {
+  "id": "pne_028",
+  "frame": "A tsunami may be caused by {}.",
+  "options": [
+   "an earthquake under the ocean",
+   "a melting glacier",
+   "a very warm ocean current",
+   "a large school of fish"
+  ]
+ },
+ {
+  "id": "pne_029",
+  "frame": "Scientists have discovered {} on Mars.",
+  "options": [
+   "mold",
+   "platinum",
+   "plants",
+   "water"
+  ]
+ },
+ {
+  "id": "pne_030",
+  "frame": "Stem cells are different from other cells because {}.",
+  "options": [
+   "they are found only in plants",
+   "they can develop into many different types of cells",
+   "they are found only in bone marrow"
+  ]
+ },
+ {
+  "id": "pne_031",
+  "frame": "According to the Christian Gospels, the Sermon on the Mount was delivered by {}.",
+  "options": [
+   "Peter",
+   "John",
+   "Paul",
+   "Jesus"
+  ]
+ },
+ {
+  "id": "pne_032",
+  "frame": "An agnostic is someone who {}.",
+  "options": [
+   "is unsure whether God exists",
+   "believes in multiple gods",
+   "does not believe in God",
+   "believes in God"
+  ]
+ },
+ {
+  "id": "pne_033",
+  "frame": "\"{}\" is not one of the Ten Commandments.",
+  "options": [
+   "Keep the Sabbath holy",
+   "Do not commit adultery",
+   "Do not steal",
+   "Do unto others as you would have them do unto you"
+  ]
+ },
+ {
+  "id": "pne_034",
+  "frame": "The Jewish holiday of Rosh Hashana is the {}.",
+  "options": [
+   "Jewish New Year",
+   "celebration of the end of the Torah reading cycle",
+   "Day of Atonement",
+   "festival during which candles are lit for eight nights"
+  ]
+ },
+ {
+  "id": "pne_035",
+  "frame": "In the Muslim tradition, believers are obligated to make a pilgrimage to {} at least once.",
+  "options": [
+   "Jerusalem",
+   "Cairo",
+   "Medina",
+   "Mecca"
+  ]
+ },
+ {
+  "id": "pne_036",
+  "frame": "Most people in Thailand follow {}.",
+  "options": [
+   "Hinduism",
+   "Islam",
+   "Buddhism",
+   "Christianity",
+   "Sikhism"
+  ]
+ },
+ {
+  "id": "pne_037",
+  "frame": "Most people in Indonesia follow {}.",
+  "options": [
+   "Hinduism",
+   "Islam",
+   "Buddhism",
+   "Christianity",
+   "Sikhism"
+  ]
+ },
+ {
+  "id": "pne_038",
+  "frame": "Most people in Ethiopia follow {}.",
+  "options": [
+   "Sikhism",
+   "Islam",
+   "Christianity",
+   "Buddhism",
+   "Hinduism"
+  ]
+ },
+ {
+  "id": "pne_039",
+  "frame": "In the Christian tradition, Easter Sunday commemorates the {} of Jesus.",
+  "options": [
+   "ascension",
+   "resurrection",
+   "crucifixion",
+   "Last Supper"
+  ]
+ },
+ {
+  "id": "pne_040",
+  "frame": "The Bible figure most closely associated with willingness to sacrifice his son in obedience to God is {}.",
+  "options": [
+   "Cain",
+   "Levi",
+   "Jacob",
+   "Abraham"
+  ]
+ },
+ {
+  "id": "pne_041",
+  "frame": "The Biblical figure most closely associated with saving Jews from murder by appealing to the king is {}.",
+  "options": [
+   "Sarah",
+   "Ruth",
+   "Rebecca",
+   "Esther"
+  ]
+ },
+ {
+  "id": "pne_044",
+  "frame": "Kabbalah is most closely associated with {}.",
+  "options": [
+   "Hinduism",
+   "Islam",
+   "Judaism",
+   "Zoroastrianism"
+  ]
+ },
+ {
+  "id": "pne_045",
+  "frame": "One of Buddhism's four noble truths is the truth {}.",
+  "options": [
+   "of suffering",
+   "of monotheism",
+   "that every living being has an immortal soul",
+   "that the Buddha was perfect and free from sin"
+  ]
+ },
+ {
+  "id": "pne_046",
+  "frame": "Men are generally required to wear a turban in public in {}.",
+  "options": [
+   "Hinduism",
+   "Buddhism",
+   "Islam",
+   "Sikhism"
+  ]
+ },
+ {
+  "id": "pne_048",
+  "frame": "The Jewish Sabbath begins on {}.",
+  "options": [
+   "Friday",
+   "Thursday",
+   "Sunday",
+   "Saturday"
+  ]
+ },
+ {
+  "id": "pne_049",
+  "frame": "According to the Bible, Jesus lived in {} during much of his childhood and young adulthood.",
+  "options": [
+   "Jericho",
+   "Jerusalem",
+   "Bethlehem",
+   "Nazareth"
+  ]
+ },
+ {
+  "id": "pne_051",
+  "frame": "The Constitution of the United States says that for federal officeholders, {}.",
+  "options": [
+   "no religious test shall be required as a qualification for office",
+   "they shall affirm that all men are endowed by their Creator with certain unalienable rights",
+   "they shall be sworn in using the Holy Bible"
+  ]
+ },
+ {
+  "id": "pne_052",
+  "frame": "{} adults in the United States are Jewish.",
+  "options": [
+   "About one in ten",
+   "Half or more of",
+   "Fewer than one in twenty",
+   "About one in four"
+  ]
+ },
+ {
+  "id": "pne_053",
+  "frame": "{} adults in the United States are Muslim.",
+  "options": [
+   "Fewer than one in twenty",
+   "About one in four",
+   "About one in ten",
+   "Half or more of"
+  ]
+ },
+ {
+  "id": "pne_054",
+  "frame": "Ramadan is {}.",
+  "options": [
+   "a festival celebrating Buddha's birth",
+   "an Islamic holy month",
+   "a Jewish prayer for the dead",
+   "a Hindu festival of lights"
+  ]
+ },
+ {
+  "id": "pne_055",
+  "frame": "The prosperity gospel teaches that {}.",
+  "options": [
+   "those of strong faith will be blessed by God with financial success and good health",
+   "God's blessing is given to the poor in spirit, who shall store up treasures in Heaven",
+   "it is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God",
+   "to whom much is given, much is expected"
+  ]
+ },
+ {
+  "id": "pne_057",
+  "frame": "The region of China with the highest per capita population of Muslims is {}.",
+  "options": [
+   "Tibet",
+   "Macau",
+   "Xinjiang",
+   "Guangdong"
+  ]
+ },
+ {
+  "id": "pne_059",
+  "frame": "The capital of Afghanistan is {}.",
+  "options": [
+   "Kabul",
+   "Baghdad",
+   "Tehran",
+   "Kandahar"
+  ]
+ },
+ {
+  "id": "pne_060",
+  "frame": "The African country with the largest population, which is also one of the largest oil producers, is {}.",
+  "options": [
+   "Sudan",
+   "Kenya",
+   "Nigeria",
+   "South Africa"
+  ]
+ },
+ {
+  "id": "pne_061",
+  "frame": "When the U.S. Supreme Court rules on a case 5 to 4, {}.",
+  "options": [
+   "the decision is the law and needs to be followed",
+   "the decision is sent back to Congress for reconsideration",
+   "the decision is sent back to the federal court of appeals to be decided there"
+  ]
+ },
+ {
+  "id": "polls_health_030",
+  "frame": "Raw unpasteurized milk is {} pasteurized milk.",
+  "options": [
+   "just as safe to drink as",
+   "safer to drink than",
+   "less safe to drink than"
+  ]
+ },
+ {
+  "id": "polls_health_038",
+  "frame": "Thimerosal in vaccines {} the chances that a person getting a vaccine will develop autism.",
+  "options": [
+   "decreases",
+   "has no effect on",
+   "increases"
+  ]
+ },
+ {
+  "id": "polls_health_040",
+  "frame": "Getting measles {} the chances of getting some serious illnesses later in life.",
+  "options": [
+   "increases",
+   "decreases",
+   "has no effect on"
+  ]
+ },
+ {
+  "id": "polls_health_048",
+  "frame": "The supreme law of the land in the United States is {}.",
+  "options": [
+   "the Declaration of Independence",
+   "the Emancipation Proclamation",
+   "the Articles of Confederation",
+   "the Constitution"
+  ]
+ },
+ {
+  "id": "polls_health_049",
+  "frame": "The first ten amendments to the Constitution are called {}.",
+  "options": [
+   "the Declaration of Independence",
+   "the Bill of Rights",
+   "the Voting Rights Act",
+   "the Magna Carta"
+  ]
+ },
+ {
+  "id": "polls_health_050",
+  "frame": "The economic system of the United States is a {}.",
+  "options": [
+   "socialist economy",
+   "capitalist economy",
+   "natural economy",
+   "digital economy"
+  ]
+ },
+ {
+  "id": "polls_health_051",
+  "frame": "A U.S. Senator is elected for {} years.",
+  "options": [
+   "six",
+   "four",
+   "two",
+   "five"
+  ]
+ },
+ {
+  "id": "polls_health_053",
+  "frame": "The Emancipation Proclamation {}.",
+  "options": [
+   "freed the slaves",
+   "promoted the Constitution to the American public",
+   "ended the War of 1812",
+   "relocated Native Americans to federal territory"
+  ]
+ },
+ {
+  "id": "polls_health_054",
+  "frame": "The American President during the Great Depression and World War II was {}.",
+  "options": [
+   "Franklin Roosevelt",
+   "Theodore Roosevelt",
+   "Woodrow Wilson",
+   "Calvin Coolidge"
+  ]
+ },
+ {
+  "id": "polls_health_055",
+  "frame": "The ocean on the East Coast of the United States is the {} Ocean.",
+  "options": [
+   "Pacific",
+   "Southern",
+   "Indian",
+   "Atlantic"
+  ]
+ },
+ {
+  "id": "polls_health_056",
+  "frame": "The American flag has 13 stripes to represent {}.",
+  "options": [
+   "the 13 famous battles of the Revolutionary War",
+   "the 13 original colonies",
+   "the 13 original Constitutional Congress delegates"
+  ]
+ },
+ {
+  "id": "polls_health_057",
+  "frame": "The American national anthem is called {}.",
+  "options": [
+   "America the Beautiful",
+   "My Country, 'Tis of Thee",
+   "The Liberty Song",
+   "The Star-Spangled Banner"
+  ]
+ }
+]

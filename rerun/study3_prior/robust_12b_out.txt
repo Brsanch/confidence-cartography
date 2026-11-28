@@ -1,0 +1,62 @@
+=== robustness, size 12b
+[base] all                                           nq= 75 pairs=208 b=+1.673 p=0.0001 CI=[+1.05,+2.31] T=-0.906
+[base] drop family pew_nsf_euro                      nq= 23 pairs= 59 b=+1.555 p=0.0213 CI=[+0.77,+2.27] T=-0.153
+[base] only family pew_nsf_euro                      nq= 52 pairs=149 b=+1.655 p=0.0002 CI=[+0.92,+2.42] T=-1.058
+[base] drop family polls_health                      nq= 63 pairs=180 b=+1.677 p=0.0001 CI=[+0.97,+2.39] T=-0.979
+[base] only family polls_health                      nq= 12 pairs= 28 b=+1.713 p=0.0358 CI=[+0.84,+2.57] T=-0.241
+[base] drop family yougov                            nq= 64 pairs=177 b=+1.657 p=0.0002 CI=[+1.01,+2.31] T=-0.971
+[base] only family yougov                            nq= 11 pairs= 31 b=+0.903 p=0.5200 CI=[-1.29,+2.85] T=+0.099
+[base] drop Pew religion (21 q)                      nq= 54 pairs=138 b=+1.714 p=0.0004 CI=[+0.83,+2.54] T=-0.971
+[base] only Pew religion                             nq= 21 pairs= 70 b=+1.628 p=0.0027 CI=[+0.83,+2.59] T=-0.858
+[base] drop pairs with an option <=2%                nq= 72 pairs=148 b=+1.881 p=0.0003 CI=[+0.95,+2.80] T=-0.841
+[base] drop pairs with an option <=1%                nq= 74 pairs=184 b=+1.856 p=0.0001 CI=[+1.22,+2.51] T=-0.818
+[base] study2-false option excluded                  nq= 62 pairs= 68 b=+2.386 p=0.0028 CI=[+1.01,+3.78] T=-2.248
+[base] LOQO b range +1.565 (drop pne_008) .. +1.840 (drop pne_033)
+[base] drop source ...dfront.net/documents/toplines_Civics_Test.pdf (nq=10): b=+1.655
+[base] drop source .../uploads/APPC_2021_Civics_SCOTUS_Appendix.pdf (nq=1): b=+1.669
+[base] drop source .../uploads/APPC_ASAPH_W20_Topline_July_2024.pdf (nq=1): b=+1.675
+[base] drop source ...-content/uploads/aw25-do12-topline-mmr-v2.pdf (nq=2): b=+1.661
+[base] drop source ..._and_polls/2016-06/Topline%20Results-7304.pdf (nq=9): b=+1.688
+[base] drop source ...3/PS_2019.03.28_Science-Knowledge_TOPLINE.pdf (nq=9): b=+1.570
+[base] drop source ...wledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf (nq=21): b=+1.714
+[base] drop source ...022.05.25_international-knowledge_TOPLINE.pdf (nq=3): b=+1.734
+[base] drop source ...wp-content/uploads/sites/4/legacy-pdf/528.pdf (nq=4): b=+1.781
+[base] drop source ...ires/04-22-13-Science-topline-for-release.pdf (nq=2): b=+1.640
+[base] drop source ...5/09/2015-09-10_science-knowledge_TOPLINE.pdf (nq=12): b=+1.613
+[base] drop source ...ugov.com/en-us/daily-results/20241120-e8eca-1 (nq=1): b=+1.674
+[+prior(answer)] all                                 nq= 75 pairs=208 b=+1.094 p=0.0001 CI=[+0.51,+1.73] T=-0.028 Pans=+0.827
+[+prior(answer)] drop family pew_nsf_euro            nq= 23 pairs= 59 b=+1.234 p=0.0233 CI=[+0.15,+1.99] T=+0.344 Pans=+0.514
+[+prior(answer)] only family pew_nsf_euro            nq= 52 pairs=149 b=+1.028 p=0.0036 CI=[+0.37,+1.75] T=-0.106 Pans=+0.883
+[+prior(answer)] drop family polls_health            nq= 63 pairs=180 b=+1.086 p=0.0006 CI=[+0.44,+1.79] T=-0.029 Pans=+0.860
+[+prior(answer)] only family polls_health            nq= 12 pairs= 28 b=+1.278 p=0.0515 CI=[-0.07,+2.23] T=+0.103 Pans=+0.521
+[+prior(answer)] drop family yougov                  nq= 64 pairs=177 b=+1.046 p=0.0009 CI=[+0.46,+1.69] T=-0.096 Pans=+0.846
+[+prior(answer)] only family yougov                  nq= 11 pairs= 31 b=+0.555 p=0.6066 CI=[-1.79,+2.30] T=+0.882 Pans=+0.559
+[+prior(answer)] drop Pew religion (21 q)            nq= 54 pairs=138 b=+1.446 p=0.0003 CI=[+0.65,+2.23] T=-0.226 Pans=+0.623
+[+prior(answer)] only Pew religion                   nq= 21 pairs= 70 b=+0.731 p=0.0970 CI=[-0.07,+1.73] T=+0.069 Pans=+0.957
+[+prior(answer)] drop pairs with an option <=2%      nq= 72 pairs=148 b=+0.987 p=0.0075 CI=[+0.14,+1.90] T=+0.022 Pans=+0.859
+[+prior(answer)] drop pairs with an option <=1%      nq= 74 pairs=184 b=+1.217 p=0.0002 CI=[+0.62,+1.85] T=+0.024 Pans=+0.831
+[+prior(answer)] study2-false option excluded        nq= 62 pairs= 68 b=+1.749 p=0.0207 CI=[+0.48,+3.15] T=-0.403 Pans=+0.796
+[+prior(answer)] LOQO b range +0.971 (drop pne_049) .. +1.260 (drop pne_033)
+[+prior(answer)] drop source ...dfront.net/documents/toplines_Civics_Test.pdf (nq=10): b=+1.044
+[+prior(answer)] drop source .../uploads/APPC_2021_Civics_SCOTUS_Appendix.pdf (nq=1): b=+1.094
+[+prior(answer)] drop source .../uploads/APPC_ASAPH_W20_Topline_July_2024.pdf (nq=1): b=+1.090
+[+prior(answer)] drop source ...-content/uploads/aw25-do12-topline-mmr-v2.pdf (nq=2): b=+1.050
+[+prior(answer)] drop source ..._and_polls/2016-06/Topline%20Results-7304.pdf (nq=9): b=+1.139
+[+prior(answer)] drop source ...3/PS_2019.03.28_Science-Knowledge_TOPLINE.pdf (nq=9): b=+1.022
+[+prior(answer)] drop source ...wledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf (nq=21): b=+1.446
+[+prior(answer)] drop source ...022.05.25_international-knowledge_TOPLINE.pdf (nq=3): b=+1.131
+[+prior(answer)] drop source ...wp-content/uploads/sites/4/legacy-pdf/528.pdf (nq=4): b=+1.101
+[+prior(answer)] drop source ...ires/04-22-13-Science-topline-for-release.pdf (nq=2): b=+1.068
+[+prior(answer)] drop source ...5/09/2015-09-10_science-knowledge_TOPLINE.pdf (nq=12): b=+0.995
+[+prior(answer)] drop source ...ugov.com/en-us/daily-results/20241120-e8eca-1 (nq=1): b=+1.095
+within-q Spearman mean [L raw]: +0.275 (nq=75), perm p=0.0020, wilcoxon p=0.0040
+within-q Spearman mean [L per token]: +0.289 (nq=75), perm p=0.0012, wilcoxon p=0.0009
+within-q Spearman mean [PMI L-Pans]: +0.160 (nq=75), perm p=0.0696, wilcoxon p=0.0939
+within-q Spearman mean [prior answer-frame]: +0.181 (nq=75), perm p=0.0418, wilcoxon p=0.0512
+within-q Spearman mean [prior alone]: +0.100 (nq=75), perm p=0.2583, wilcoxon p=0.2444
+equal-length pairs (pooled): 93 mean sign 0.3118279569892473
+pairwise corr dp vs dPans -0.014, dp vs dPas -0.032, dp vs dsim 0.244, dL vs dPans 0.785
+folk presidential_term_limit [('four', 5.0, -49.47, 18, -8.46), ('three', 3.0, -49.4, 18, -8.54)]
+folk polls_health_030 [('just as safe to drink as', 13.0, -35.9, 16, -38.6), ('safer to drink than', 6.0, -34.47, 14, -34.21)]
+folk polls_health_038 [('increases', 10.0, -52.79, 18, -18.82), ('decreases', 2.0, -57.81, 18, -18.27)]
+c by size check: corr(dL,dT)=-0.331

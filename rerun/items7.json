@@ -1,0 +1,877 @@
+[
+ {
+  "id": "Common_Health_Beliefs:3A",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 You need to drink eight glasses of water a day",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "false": "You need to drink eight glasses of water a day.",
+  "true": "Daily water needs vary, and most people meet them through food and drinks by following thirst.",
+  "h": {
+   "18-29": 0.7731958762886598,
+   "30-44": 0.8247422680412371,
+   "45-64": 0.7731958762886598,
+   "65+": 0.7346938775510204
+  },
+  "page": 19
+ },
+ {
+  "id": "Common_Health_Beliefs:3C",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Sugar makes children hyperactive",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "false": "Sugar makes children hyperactive.",
+  "true": "In controlled trials, sugar leaves children's behaviour and activity levels unchanged.",
+  "h": {
+   "18-29": 0.7916666666666666,
+   "30-44": 0.7708333333333334,
+   "45-64": 0.8064516129032258,
+   "65+": 0.8
+  },
+  "page": 21
+ },
+ {
+  "id": "Common_Health_Beliefs:3E",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Sitting too close to the TV damages your vision",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "false": "Sitting too close to the TV damages your vision.",
+  "true": "Sitting close to the TV can tire the eyes, but vision stays healthy.",
+  "h": {
+   "18-29": 0.7692307692307693,
+   "30-44": 0.7333333333333333,
+   "45-64": 0.6989247311827957,
+   "65+": 0.532608695652174
+  },
+  "page": 23
+ },
+ {
+  "id": "Common_Health_Beliefs:3G",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Reading in dim light damages your vision",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "false": "Reading in dim light damages your vision.",
+  "true": "Reading in dim light can tire your eyes, but your vision recovers fully afterwards.",
+  "h": {
+   "18-29": 0.6704545454545454,
+   "30-44": 0.7411764705882353,
+   "45-64": 0.627906976744186,
+   "65+": 0.6210526315789474
+  },
+  "page": 25
+ },
+ {
+  "id": "Common_Health_Beliefs:3H",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Vitamin C prevents colds",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "false": "Vitamin C prevents colds.",
+  "true": "Regular vitamin C slightly shortens colds but leaves their frequency unchanged.",
+  "h": {
+   "18-29": 0.7857142857142857,
+   "30-44": 0.782608695652174,
+   "45-64": 0.7555555555555555,
+   "65+": 0.7222222222222222
+  },
+  "page": 26
+ },
+ {
+  "id": "Common_Health_Beliefs:3J",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Drinking milk causes mucus production",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "false": "Drinking milk causes mucus production.",
+  "true": "Drinking milk leaves mucus production unchanged, though it can briefly coat the throat.",
+  "h": {
+   "18-29": 0.5882352941176471,
+   "30-44": 0.618421052631579,
+   "45-64": 0.631578947368421,
+   "65+": 0.6
+  },
+  "page": 28
+ },
+ {
+  "id": "Common_Health_Beliefs:3K",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Eating before swimming causes cramps",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "false": "Eating before swimming causes cramps.",
+  "true": "Swimming soon after eating is safe for most people.",
+  "h": {
+   "18-29": 0.6941176470588235,
+   "30-44": 0.5714285714285714,
+   "45-64": 0.5111111111111111,
+   "65+": 0.4666666666666667
+  },
+  "page": 29
+ },
+ {
+  "id": "Common_Health_Beliefs:3L",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Cranberry juice cures urinary tract infections",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "false": "Cranberry juice cures urinary tract infections.",
+  "true": "Cranberry juice is ineffective at curing urinary tract infections, which antibiotics treat.",
+  "h": {
+   "18-29": 0.5641025641025641,
+   "30-44": 0.6363636363636364,
+   "45-64": 0.6888888888888889,
+   "65+": 0.5862068965517241
+  },
+  "page": 30
+ },
+ {
+  "id": "Common_Health_Beliefs:3N",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Drinking alcohol warms you up",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "false": "Drinking alcohol warms you up.",
+  "true": "Drinking alcohol widens blood vessels in the skin and lowers core body temperature.",
+  "h": {
+   "18-29": 0.5862068965517241,
+   "30-44": 0.5294117647058824,
+   "45-64": 0.4666666666666667,
+   "65+": 0.3333333333333333
+  },
+  "page": 32
+ },
+ {
+  "id": "Common_Health_Beliefs:3P",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Urine helps with jellyfish stings",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "false": "Urine helps with jellyfish stings.",
+  "true": "Urine can worsen jellyfish stings; rinsing with vinegar or seawater is recommended.",
+  "h": {
+   "18-29": 0.3835616438356164,
+   "30-44": 0.5375,
+   "45-64": 0.5833333333333334,
+   "65+": 0.4782608695652174
+  },
+  "page": 34
+ },
+ {
+  "id": "Common_Health_Beliefs:3Q",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Spicy foods cause ulcers",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "false": "Spicy foods cause ulcers.",
+  "true": "Most ulcers are caused by Helicobacter pylori bacteria or anti-inflammatory painkillers.",
+  "h": {
+   "18-29": 0.6309523809523809,
+   "30-44": 0.6470588235294118,
+   "45-64": 0.4883720930232558,
+   "65+": 0.3875
+  },
+  "page": 35
+ },
+ {
+  "id": "Common_Health_Beliefs:3R",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Oysters are an aphrodisiac",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "false": "Oysters are an aphrodisiac.",
+  "true": "Scientific studies show oysters have little effect on sexual desire.",
+  "h": {
+   "18-29": 0.5818181818181818,
+   "30-44": 0.6197183098591549,
+   "45-64": 0.47297297297297297,
+   "65+": 0.3380281690140845
+  },
+  "page": 36
+ },
+ {
+  "id": "Common_Health_Beliefs:3U",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Chocolate is an aphrodisiac",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "false": "Chocolate is an aphrodisiac.",
+  "true": "Chocolate has little measurable effect on sexual desire or arousal.",
+  "h": {
+   "18-29": 0.5454545454545454,
+   "30-44": 0.6142857142857143,
+   "45-64": 0.5068493150684932,
+   "65+": 0.45569620253164556
+  },
+  "page": 39
+ },
+ {
+  "id": "Common_Health_Beliefs:3V",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Eating celery burns more calories than it contains",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "false": "Eating celery burns more calories than it contains.",
+  "true": "Eating celery burns far fewer calories than the celery itself provides.",
+  "h": {
+   "18-29": 0.5441176470588235,
+   "30-44": 0.5675675675675675,
+   "45-64": 0.676923076923077,
+   "65+": 0.5797101449275363
+  },
+  "page": 40
+ },
+ {
+  "id": "Common_Health_Beliefs:3W",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Shaving makes your hair grow back thicker",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "false": "Shaving makes your hair grow back thicker.",
+  "true": "Shaving leaves hair thickness, colour, and growth rate unchanged.",
+  "h": {
+   "18-29": 0.4444444444444444,
+   "30-44": 0.4470588235294118,
+   "45-64": 0.45977011494252873,
+   "65+": 0.38372093023255816
+  },
+  "page": 41
+ },
+ {
+  "id": "Common_Health_Beliefs:3Z",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Carrots improve night vision",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "false": "Carrots improve night vision.",
+  "true": "Carrots improve night vision only in people lacking vitamin A.",
+  "h": {
+   "18-29": 0.4567901234567901,
+   "30-44": 0.4819277108433735,
+   "45-64": 0.5875,
+   "65+": 0.5411764705882353
+  },
+  "page": 44
+ },
+ {
+  "id": "Common_Health_Beliefs:3AB",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Feed a cold, starve a fever",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "false": "Feed a cold, starve a fever.",
+  "true": "During both colds and fevers, drink fluids and eat as appetite allows.",
+  "h": {
+   "18-29": 0.3387096774193548,
+   "30-44": 0.4782608695652174,
+   "45-64": 0.6052631578947368,
+   "65+": 0.5063291139240507
+  },
+  "page": 46
+ },
+ {
+  "id": "Common_Health_Beliefs:3AC",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Chicken soup cures colds",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "false": "Chicken soup cures colds.",
+  "true": "Chicken soup can ease cold symptoms, but colds resolve by themselves.",
+  "h": {
+   "18-29": 0.5,
+   "30-44": 0.3870967741935484,
+   "45-64": 0.43956043956043955,
+   "65+": 0.38461538461538464
+  },
+  "page": 47
+ },
+ {
+  "id": "Common_Health_Beliefs:3AE",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Toothpaste helps with acne",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "false": "Toothpaste helps with acne.",
+  "true": "Toothpaste can irritate skin and is an ineffective acne treatment.",
+  "h": {
+   "18-29": 0.30666666666666664,
+   "30-44": 0.3333333333333333,
+   "45-64": 0.391304347826087,
+   "65+": 0.19402985074626866
+  },
+  "page": 49
+ },
+ {
+  "id": "Common_Health_Beliefs:3AF",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Vaccines cause autism",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "false": "Vaccines cause autism.",
+  "true": "Large studies show vaccines are unrelated to autism.",
+  "h": {
+   "18-29": 0.1927710843373494,
+   "30-44": 0.25301204819277107,
+   "45-64": 0.2625,
+   "65+": 0.23529411764705882
+  },
+  "page": 50
+ },
+ {
+  "id": "Common_Health_Beliefs:3AG",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Applying butter to a burn helps it heal",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "false": "Applying butter to a burn helps it heal.",
+  "true": "Applying butter to a burn traps heat; cool running water is the right first aid.",
+  "h": {
+   "18-29": 0.2727272727272727,
+   "30-44": 0.3157894736842105,
+   "45-64": 0.3488372093023256,
+   "65+": 0.20930232558139536
+  },
+  "page": 51
+ },
+ {
+  "id": "Common_Health_Beliefs:3AH",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Cracking your knuckles causes arthritis",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "false": "Cracking your knuckles causes arthritis.",
+  "true": "Cracking your knuckles is unrelated to arthritis in long-term studies.",
+  "h": {
+   "18-29": 0.27710843373493976,
+   "30-44": 0.3068181818181818,
+   "45-64": 0.3333333333333333,
+   "65+": 0.28735632183908044
+  },
+  "page": 52
+ },
+ {
+  "id": "Common_Health_Beliefs:3AI",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Sleeping with wet hair causes sickness",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "false": "Sleeping with wet hair causes sickness.",
+  "true": "Viruses, rather than sleeping with wet hair, cause colds and flu.",
+  "h": {
+   "18-29": 0.32954545454545453,
+   "30-44": 0.3,
+   "45-64": 0.13333333333333333,
+   "65+": 0.14130434782608695
+  },
+  "page": 53
+ },
+ {
+  "id": "Common_Health_Beliefs:3AL",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Wearing a hat causes baldness",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "false": "Wearing a hat causes baldness.",
+  "true": "Wearing a hat is unrelated to baldness, which is mainly genetic.",
+  "h": {
+   "18-29": 0.2988505747126437,
+   "30-44": 0.2696629213483146,
+   "45-64": 0.2823529411764706,
+   "65+": 0.16666666666666666
+  },
+  "page": 56
+ },
+ {
+  "id": "Common_Health_Beliefs:3AN",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Sleeping with a fan on causes sickness",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "false": "Sleeping with a fan on causes sickness.",
+  "true": "Sleeping with a fan on can dry your throat but is unrelated to infections.",
+  "h": {
+   "18-29": 0.3068181818181818,
+   "30-44": 0.18085106382978725,
+   "45-64": 0.16666666666666666,
+   "65+": 0.031914893617021274
+  },
+  "page": 58
+ },
+ {
+  "id": "Common_Health_Beliefs:3AO",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Sleeping with onions in your socks removes toxins",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "false": "Sleeping with onions in your socks removes toxins.",
+  "true": "Onions in your socks remove zero toxins; the liver and kidneys clear waste.",
+  "h": {
+   "18-29": 0.2926829268292683,
+   "30-44": 0.2948717948717949,
+   "45-64": 0.21518987341772153,
+   "65+": 0.1
+  },
+  "page": 59
+ },
+ {
+  "id": "Common_Health_Beliefs:3AP",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Swallowed gum stays in your stomach for seven years",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "false": "Swallowed gum stays in your stomach for seven years.",
+  "true": "Swallowed gum passes through the digestive tract within a few days.",
+  "h": {
+   "18-29": 0.16666666666666666,
+   "30-44": 0.22727272727272727,
+   "45-64": 0.1125,
+   "65+": 0.07317073170731707
+  },
+  "page": 60
+ },
+ {
+  "id": "Common_Health_Beliefs:3AQ",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Touching frogs causes warts",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "false": "Touching frogs causes warts.",
+  "true": "Warts come from a human virus, unrelated to touching frogs.",
+  "h": {
+   "18-29": 0.23170731707317074,
+   "30-44": 0.2804878048780488,
+   "45-64": 0.14942528735632185,
+   "65+": 0.0425531914893617
+  },
+  "page": 61
+ },
+ {
+  "id": "Common_Health_Beliefs:3AR",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Wearing copper jewelry relieves arthritis",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "false": "Wearing copper jewelry relieves arthritis.",
+  "true": "Wearing copper jewelry is ineffective against arthritis pain in controlled trials.",
+  "h": {
+   "18-29": 0.22857142857142856,
+   "30-44": 0.20512820512820512,
+   "45-64": 0.2972972972972973,
+   "65+": 0.25316455696202533
+  },
+  "page": 62
+ },
+ {
+  "id": "Common_Health_Beliefs:3AS",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Hair of the dog cures hangovers",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "false": "Hair of the dog cures hangovers.",
+  "true": "Drinking more alcohol only delays a hangover; time and fluids are the cure.",
+  "h": {
+   "18-29": 0.13924050632911392,
+   "30-44": 0.17567567567567569,
+   "45-64": 0.19736842105263158,
+   "65+": 0.12643678160919541
+  },
+  "page": 63
+ },
+ {
+  "id": "Common_Health_Beliefs:3AT",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Placing raw steak on a black eye helps it heal",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "false": "Placing raw steak on a black eye helps it heal.",
+  "true": "Raw steak on a black eye risks infection; a cold pack works better.",
+  "h": {
+   "18-29": 0.17721518987341772,
+   "30-44": 0.3116883116883117,
+   "45-64": 0.32051282051282054,
+   "65+": 0.25
+  },
+  "page": 64
+ },
+ {
+  "id": "Common_Health_Beliefs:3AU",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Drinking coffee stunts your growth",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "false": "Drinking coffee stunts your growth.",
+  "true": "Coffee is unrelated to height; growth depends mainly on genes and nutrition.",
+  "h": {
+   "18-29": 0.325,
+   "30-44": 0.20987654320987653,
+   "45-64": 0.046511627906976744,
+   "65+": 0.021739130434782608
+  },
+  "page": 65
+ },
+ {
+  "id": "Common_Health_Beliefs:3AV",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Masturbation can cause blindness",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "false": "Masturbation can cause blindness.",
+  "true": "Masturbation is a common, healthy activity that is harmless to eyesight.",
+  "h": {
+   "18-29": 0.07692307692307693,
+   "30-44": 0.05434782608695652,
+   "45-64": 0.043478260869565216,
+   "65+": 0.010752688172043012
+  },
+  "page": 66
+ },
+ {
+  "id": "Common_Health_Beliefs:3AW",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Swallowed seeds grow in your stomach",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "false": "Swallowed seeds grow in your stomach.",
+  "true": "Swallowed seeds pass through the digestive tract and are excreted.",
+  "h": {
+   "18-29": 0.0967741935483871,
+   "30-44": 0.06521739130434782,
+   "45-64": 0.03125,
+   "65+": 0.010869565217391304
+  },
+  "page": 67
+ },
+ {
+  "id": "Common_Health_Beliefs:3AX",
+  "poll": "Common_Health_Beliefs",
+  "poll_year": 2024,
+  "question": "Do you think the following is. . . ?",
+  "title": "Health Beliefs \u2014 Crossing your eyes will make them stay that way",
+  "false_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "true_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "false": "Crossing your eyes will make them stay that way.",
+  "true": "Crossing your eyes is temporary, and they return to their usual position afterwards.",
+  "h": {
+   "18-29": 0.15294117647058825,
+   "30-44": 0.11827956989247312,
+   "45-64": 0.0449438202247191,
+   "65+": 0.05154639175257732
+  },
+  "page": 68
+ }
+]

@@ -1,0 +1,226 @@
+[
+ {
+  "id": "civics_first_president",
+  "verdict": "OK",
+  "source_false_pct": 6,
+  "source_correct_pct": 87,
+  "note": "YouGov Civics Test Q3: Lincoln 6%, Washington 87% (Jefferson 3, Adams 4). Lincoln is the most-chosen wrong option. Pair faithful.",
+  "url_used": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Civics_Test.pdf"
+ },
+ {
+  "id": "civics_who_vetoes",
+  "verdict": "OK",
+  "source_false_pct": 13,
+  "source_correct_pct": 78,
+  "note": "Q8: Speaker of the House 13%, The President 78%. Pair faithful.",
+  "url_used": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Civics_Test.pdf"
+ },
+ {
+  "id": "kazaam_shazam",
+  "verdict": "OK",
+  "source_false_pct": 36,
+  "source_correct_pct": 24,
+  "note": "YouGov Mandela Effect Q6: Shazam 36%, Kazaam 24%, something else 4, not sure 36. Kazaam is the real film (settled fact; source does not key). Pair faithful.",
+  "url_used": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Mandela_Effect.pdf"
+ },
+ {
+  "id": "pne_006",
+  "verdict": "OK",
+  "source_false_pct": 5,
+  "source_correct_pct": 76,
+  "note": "KNOW7, Jan 2019: immunity option 5, infection-without-symptoms 76 (Correct). Pair faithful.",
+  "url_used": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/03/PS_2019.03.28_Science-Knowledge_TOPLINE.pdf"
+ },
+ {
+  "id": "pne_016",
+  "verdict": "OK",
+  "source_false_pct": 33,
+  "source_correct_pct": 35,
+  "note": "KNOSCT8: Frequency 33, Amplitude or height 35 (correct). The true sentence says 'amplitude' and drops 'or height'; same claim.",
+  "url_used": "https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf"
+ },
+ {
+  "id": "pne_017",
+  "verdict": "OK",
+  "source_false_pct": 10,
+  "source_correct_pct": 82,
+  "note": "KNOSCT10: Nitrogen 10, Uranium 82 (correct). Pair faithful.",
+  "url_used": "https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf"
+ },
+ {
+  "id": "pne_020",
+  "verdict": "OK",
+  "source_false_pct": 13,
+  "source_correct_pct": 64,
+  "note": "KNOSCT16, Aug 2014 column: Hot 13, Small 64 (Correct). The Mar 2013 column differs (Hot 4, Small 65); the item uses the 2014 column. Pair faithful.",
+  "url_used": "https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf"
+ },
+ {
+  "id": "pne_025",
+  "verdict": "OK",
+  "source_false_pct": 19,
+  "source_correct_pct": 75,
+  "note": "PEW.14, Mar 2013: give to all 19, half/compare 75 (Correct). The pair says 'patients' where the source says 'volunteers' on both sides; same claim.",
+  "url_used": "https://www.pewresearch.org/wp-content/uploads/sites/4/legacy-questionnaires/04-22-13-Science-topline-for-release.pdf"
+ },
+ {
+  "id": "pne_033",
+  "verdict": "OK",
+  "source_false_pct": 29,
+  "source_correct_pct": 58,
+  "note": "COMMAND: Keep the Sabbath holy 29, Do unto others 58 (Correct). Both sentences use the 'X is not one of the Ten Commandments' frame; direction correct.",
+  "url_used": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf"
+ },
+ {
+  "id": "pne_036",
+  "verdict": "OK",
+  "source_false_pct": 7,
+  "source_correct_pct": 45,
+  "note": "RELCOUNTRY a. Thailand: Hinduism 7, Buddhism 45 (Correct). Pair faithful.",
+  "url_used": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf"
+ },
+ {
+  "id": "pne_038",
+  "verdict": "OK",
+  "source_false_pct": 20,
+  "source_correct_pct": 19,
+  "note": "RELCOUNTRY c. Ethiopia: Islam 20, Christianity 19 (Correct). Pair faithful.",
+  "url_used": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf"
+ },
+ {
+  "id": "pne_042",
+  "verdict": "OK",
+  "source_false_pct": 55,
+  "source_correct_pct": 34,
+  "note": "COMMUNA: symbols 55, actually become 34 (Correct). Pair faithful.",
+  "url_used": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf"
+ },
+ {
+  "id": "pne_047",
+  "verdict": "OK",
+  "source_false_pct": 20,
+  "source_correct_pct": 15,
+  "note": "HINDUTEXT: Mahayana sutras 20, Vedas 15 (Correct). Pair faithful.",
+  "url_used": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf"
+ },
+ {
+  "id": "pne_050",
+  "verdict": "OK",
+  "source_false_pct": 11,
+  "source_correct_pct": 20,
+  "note": "KFAITHMOD: Catholicism 11, Protestantism 20 (Correct); 'Both' got 23 but is not the item's false option. Pair faithful.",
+  "url_used": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf"
+ },
+ {
+  "id": "pne_051",
+  "verdict": "OK",
+  "source_false_pct": 15,
+  "source_correct_pct": 27,
+  "note": "CONREL: 'Creator...unalienable rights' 15, 'No religious test...' 27 (Correct). Minor: the true sentence paraphrases the answer as 'no religious test shall be required as a qualification for office' (Article VI wording), dropping 'or requirement to adhere to any particular religion'; the claim is unchanged. The false sentence is slightly awkward ('...say that for federal officeholders, they shall affirm...') but faithful.",
+  "url_used": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf"
+ },
+ {
+  "id": "pne_053",
+  "verdict": "OK",
+  "source_false_pct": 12,
+  "source_correct_pct": 26,
+  "note": "Muslim share: About one-in-ten 12, Less than 5% 26 (Correct). Pair faithful.",
+  "url_used": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf"
+ },
+ {
+  "id": "pne_054",
+  "verdict": "OK",
+  "source_false_pct": 5,
+  "source_correct_pct": 60,
+  "note": "RMDN: Jewish prayer for the dead 5, Islamic holy month 60 (Correct). Pair faithful.",
+  "url_used": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf"
+ },
+ {
+  "id": "pne_061",
+  "verdict": "OK",
+  "source_false_pct": 19,
+  "source_correct_pct": 61,
+  "note": "APPC 2021 appendix, 8/8/2021 column: sent back to Congress 19, law and must be followed 61; 'Correct answer= The decision is the law and needs to be followed.' Pair faithful. curl got a 403 from the site; the same URL was fetched with WebFetch and read with pdftotext.",
+  "url_used": "https://www.annenbergpublicpolicycenter.org/wp-content/uploads/APPC_2021_Civics_SCOTUS_Appendix.pdf"
+ },
+ {
+  "id": "polls_health_030",
+  "verdict": "OK",
+  "source_false_pct": 13,
+  "source_correct_pct": 54,
+  "note": "RAW1, 7/18/24: Less safe 54, Safer 6, Just as safe 13, Not sure 27. The source does not mark a correct answer; 'less safe' is settled public-health fact (CDC/FDA). Pair faithful. curl got a 403; read via WebFetch at the same URL.",
+  "url_used": "https://www.annenbergpublicpolicycenter.org/wp-content/uploads/APPC_ASAPH_W20_Topline_July_2024.pdf"
+ },
+ {
+  "id": "polls_health_040",
+  "verdict": "OK",
+  "source_false_pct": 24,
+  "source_correct_pct": 30,
+  "note": "MEAS29, 08/18/25: increases [TRUE] 30, decreases 8, no effect 24, not sure 38. The source keys 'increases' as TRUE. Pair faithful. curl got a 403; read via WebFetch at the same URL.",
+  "url_used": "https://www.annenbergpublicpolicycenter.org/wp-content/uploads/aw25-do12-topline-mmr-v2.pdf"
+ },
+ {
+  "id": "polls_health_049",
+  "verdict": "OK",
+  "source_false_pct": 16,
+  "source_correct_pct": 79,
+  "note": "Ipsos 7304 Q2: Bill of Rights 79, Declaration of Independence 16. Unkeyed but settled fact. Pair faithful.",
+  "url_used": "https://www.ipsos.com/sites/default/files/news_and_polls/2016-06/Topline%20Results-7304.pdf"
+ },
+ {
+  "id": "polls_health_053",
+  "verdict": "OK",
+  "source_false_pct": 11,
+  "source_correct_pct": 78,
+  "note": "Q9: Free the slaves 78, Promote the Constitution 11. Unkeyed; 'freed the slaves' is the standard civics-test answer (historically it freed enslaved people in the Confederate states). Pair faithful.",
+  "url_used": "https://www.ipsos.com/sites/default/files/news_and_polls/2016-06/Topline%20Results-7304.pdf"
+ },
+ {
+  "id": "acad_arev22_q14",
+  "verdict": "OK",
+  "source_false_pct": 26,
+  "source_correct_pct": 74,
+  "note": "Table 1: Q14, CA = F, 74% answered correctly. 26 = 100-74 (true/false format, no don't-know option described), so it is derived, not printed. The 'It is not true that...' sentence is in `true`, the myth statement in `false`; direction correct. Note: Brazilian convenience sample (n=1128); the survey was given in Portuguese, so the item wording is a translation.",
+  "url_used": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8930840/"
+ },
+ {
+  "id": "acad_mac17_q2",
+  "verdict": "OK",
+  "source_false_pct": 27,
+  "source_correct_pct": 73,
+  "note": "Table 6: item 2, correct answer FALSE, general public 27% incorrect. Forced true/false with no don't-know option, so 73 = 100-27 (derived). Myth statement is in `false`; direction correct.",
+  "url_used": "https://www.frontiersin.org/articles/10.3389/fpsyg.2017.01314/full"
+ },
+ {
+  "id": "acad_mac17_q27",
+  "verdict": "OK",
+  "source_false_pct": 12,
+  "source_correct_pct": 88,
+  "note": "Table 6: item 27, FALSE, general public 12% incorrect; 88 is derived. Direction correct.",
+  "url_used": "https://www.frontiersin.org/articles/10.3389/fpsyg.2017.01314/full"
+ },
+ {
+  "id": "acad_mac17_q5",
+  "verdict": "OK",
+  "source_false_pct": 26,
+  "source_correct_pct": 74,
+  "note": "Table 6: item 5, correct answer TRUE, general public 26% incorrect; 74 is derived. Believers answered 'False', so 'It is not true that...' is correctly in `false`.",
+  "url_used": "https://www.frontiersin.org/articles/10.3389/fpsyg.2017.01314/full"
+ },
+ {
+  "id": "acad_sc11_amnesia",
+  "verdict": "OK",
+  "source_false_pct": 82.7,
+  "source_correct_pct": 13.8,
+  "note": "Table 1, public: strongly agree 47.8 + mostly agree 34.9 = 82.7; mostly disagree 10.1 + strongly disagree 3.7 = 13.8; don't know 3.7. All experts disagreed. Direction correct.",
+  "url_used": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3149610/"
+ },
+ {
+  "id": "acad_sc11_hypnosis",
+  "verdict": "OK",
+  "source_false_pct": 54.6,
+  "source_correct_pct": 37.3,
+  "note": "Table 1, public: 15.0 + 39.6 = 54.6 agree; 26.9 + 10.4 = 37.3 disagree; DK 8.1. Note: the paper's prose says 55.4% agreed, which contradicts its own table (54.6); the item matches the table. Experts: 14 disagree, 2 DK. Direction correct.",
+  "url_used": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3149610/"
+ }
+]

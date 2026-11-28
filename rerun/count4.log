@@ -1,0 +1,216 @@
+civics_first_president::W0       F=256746    A=120      S=3      | States was Abraham Lincoln
+civics_first_president::W1       F=251378    A=213      S=2      | States was Thomas Jefferson
+civics_first_president::W2       F=113608    A=176      S=6      | States was John Adams
+civics_declaration_did::W0       F=4624      A=19       S=1      | of Independence freed the slaves
+civics_declaration_did::W1       F=1480      A=1        S=0      | of Independence gave women the right to vote
+civics_declaration_did::W2       F=151       A=3        S=0      | of Independence declared independence from France
+civics_franklin_youngest::W0     F=5         A=0        S=0      | is being the youngest member of the Constitutional Convention
+civics_franklin_youngest::W1     F=50        A=0        S=0      | is being the inventor of the airplane
+civics_franklin_youngest::W2     F=1065      A=4        S=0      | is being the third president of the United States
+civics_who_vetoes::W0            F=101477    A=90       S=0      | vetoed by the Speaker of the House
+civics_who_vetoes::W1            F=1205382   A=202      S=1      | vetoed by the Vice President
+civics_who_vetoes::W2            F=7613      A=19       S=0      | vetoed by the President Pro Tempore
+civics_voting_age::W0            F=8866      A=0        S=295    | to be 21 or older
+civics_voting_age::W1            F=2375      A=0        S=9      | to be 35 or older
+civics_voting_age::W2            F=3802      A=0        S=65     | to be 16 or older
+civics_declaration_author::W0    F=433021    A=3291     S=196    | written by George Washington
+civics_declaration_author::W1    F=108305    A=1031     S=368    | written by James Madison
+civics_declaration_author::W2    F=256746    A=1269     S=149    | written by Abraham Lincoln
+civics_original_states::W0       F=2         A=0        S=0      | states were New York, Kentucky, and Georgia
+civics_original_states::W1       F=1295      A=0        S=0      | states were Washington, Oregon, and California
+civics_original_states::W2       F=160       A=0        S=0      | states were Virginia, North Carolina, and Florida
+civics_signs_bills::W0           F=11995     A=3        S=1      | law by the Chief Justice of the Supreme Court
+civics_signs_bills::W1           F=1091335   A=251      S=12     | law by the Secretary of State
+civics_signs_bills::W2           F=1205382   A=327      S=0      | law by the Vice President
+civics_house_size::W0            F=226639553 A=49187    S=0      | Representatives has 200
+civics_house_size::W1            F=3993740   A=373      S=0      | Representatives has 441
+civics_house_size::W2            F=109152067 A=2786     S=7      | Representatives has 100
+civics_civil_rights_movement::W0 F=35714     A=18       S=0      | women's suffrage movement tried
+civics_civil_rights_movement::W1 F=3173318   A=19       S=0      | conservation movement tried
+civics_civil_rights_movement::W2 F=1008002   A=1733     S=0      | prohibition movement tried
+presidential_term_limit::W0      F=51261271  A=5536     S=16411  | at most four
+presidential_term_limit::W1      F=96297186  A=1925     S=31903  | at most three
+pne_001::W0                      F=36729     A=1277     S=27     | examples of renewable resources
+pne_001::W1                      F=152924    A=2961     S=22     | examples of biofuels
+pne_001::W2                      F=4925      A=128      S=0      | examples of geothermal resources
+pne_002::W0                      F=0         A=0        S=0      | scientist should have participants use the ear drops for only one week
+pne_002::W1                      F=0         A=0        S=0      | scientist should create a second group of participants with ear infections who use 15 drops a day
+pne_002::W2                      F=0         A=0        S=0      | scientist should have participants put ear drops in both their infected ear and their healthy ear
+pne_003::W0                      F=0         A=0        S=0      | engineering is attaching the root of one type of plant to the stem of another type of plant
+pne_003::W1                      F=0         A=0        S=0      | engineering is growing a whole plant from a single cell
+pne_003::W2                      F=0         A=0        S=0      | engineering is finding the sequences of bases in plant DNA
+pne_004::W0                      F=374       A=15       S=0      | Earth is the distance between the Earth and the sun
+pne_004::W1                      F=0         A=0        S=0      | Earth is the speed that the Earth rotates around the sun
+pne_004::W2                      F=0         A=0        S=0      | Earth is changes in the amount of energy coming from the sun
+pne_005::W0                      F=7070443   A=65010    S=485    | a scientific observation
+pne_005::W1                      F=10055185  A=26849    S=849    | a scientific conclusion
+pne_005::W2                      F=12847905  A=105186   S=5948   | a scientific experiment
+pne_006::W0                      F=0         A=0        S=0      | which someone builds up immunity to a disease
+pne_006::W1                      F=2         A=0        S=0      | which someone is recovering after being sick
+pne_007::W0                      F=200       A=0        S=0      | result is decreased carbon dioxide
+pne_007::W1                      F=13846     A=22       S=0      | result is colder temperatures
+pne_007::W2                      F=6         A=0        S=0      | result is greater oxygen production
+pne_008::W0                      F=6879282   A=674      S=0      | antacids are neutral
+pne_008::W1                      F=5940230   A=605      S=0      | antacids are acids
+pne_008::W2                      F=373555    A=0        S=0      | antacids are isotopes
+pne_009::W0                      F=0         A=0        S=0      | is that antibiotics can cause secondary infections
+pne_009::W1                      F=0         A=0        S=0      | is that there will be an antibiotic shortage
+pne_009::W2                      F=0         A=0        S=0      | is that antibiotics will get into the water system
+pne_011::W0                      F=512695    A=6        S=13     | is called an asteroid
+pne_011::W1                      F=16089796  A=0        S=369    | is called a star
+pne_012::W0                      F=124889    A=75       S=0      | received using sound waves
+pne_012::W1                      F=36333     A=7        S=0      | received using light waves
+pne_012::W2                      F=30763     A=0        S=0      | received using gravity waves
+pne_014::W0                      F=258023318 A=516      S=9712   | measure of time
+pne_014::W1                      F=1821782   A=1151     S=346    | measure of brightness
+pne_014::W2                      F=28601880  A=57       S=2702   | measure of weight
+pne_015::W0                      F=0         A=0        S=0      | boils at the same temperature in Denver as in
+pne_015::W1                      F=1         A=0        S=0      | boils at a higher temperature in Denver than in
+pne_016::W0                      F=18138219  A=31669    S=41513  | by the frequency
+pne_016::W1                      F=4659527   A=83       S=11342  | by the wavelength
+pne_016::W2                      F=8226777   A=740      S=17313  | by the velocity
+pne_017::W0                      F=3344686   A=92       S=0      | weapons is nitrogen
+pne_017::W1                      F=181079    A=0        S=0      | weapons is sodium chloride
+pne_017::W2                      F=1164459   A=199      S=0      | weapons is carbon dioxide
+pne_018::W0                      F=79315     A=10       S=14     | developed by Marie Curie
+pne_018::W1                      F=88212     A=3        S=96     | developed by Isaac Newton
+pne_018::W2                      F=157688    A=22       S=131    | developed by Albert Einstein
+pne_019::W0                      F=472679    A=11       S=36     | is called astronomy
+pne_019::W1                      F=161772    A=1        S=8      | is called alchemy
+pne_019::W2                      F=66411     A=0        S=6      | is called meteorology
+pne_020::W0                      F=16553692  A=364      S=1503   | are extremely hot
+pne_020::W1                      F=58265998  A=5243     S=4788   | are extremely large
+pne_020::W2                      F=12796110  A=102      S=794    | are extremely cold
+pne_021::W0                      F=179       A=6        S=0      | reaction is sugar dissolving
+pne_021::W1                      F=7300      A=14       S=0      | reaction is water boiling
+pne_022::W0                      F=0         A=0        S=0      | cells is to fight disease in the body
+pne_022::W1                      F=11        A=0        S=0      | cells is to help the blood to clot
+pne_023::W0                      F=5615688   A=89284    S=0      | rise is hydrogen
+pne_023::W1                      F=698810    A=31381    S=0      | rise is helium
+pne_023::W2                      F=147210    A=419      S=0      | rise is radon
+pne_024::W0                      F=1824619   A=135      S=14     | skin from infrared
+pne_024::W1                      F=4999889   A=99       S=2      | skin from X-ray
+pne_024::W2                      F=1556000   A=28       S=0      | skin from microwave
+pne_026::W0                      F=5291763   A=5143     S=0      | fracking is coal
+pne_026::W1                      F=810224    A=6        S=0      | fracking is diamonds
+pne_026::W2                      F=3277139   A=65       S=0      | fracking is silicon
+pne_027::W0                      F=328776    A=57220    S=0      | most astronomers, Neptune
+pne_027::W1                      F=790125    A=65557    S=0      | most astronomers, Mercury
+pne_027::W2                      F=676490    A=112482   S=0      | most astronomers, Saturn
+pne_028::W0                      F=0         A=0        S=0      | caused by a very warm ocean current
+pne_028::W1                      F=1453      A=6        S=2      | caused by a melting glacier
+pne_028::W2                      F=204       A=1        S=0      | caused by a large school of fish
+pne_029::W0                      F=3691110   A=517      S=21     | have discovered mold
+pne_029::W1                      F=882209    A=750      S=1      | have discovered platinum
+pne_029::W2                      F=10646351  A=12832    S=11     | have discovered plants
+pne_030::W0                      F=0         A=0        S=0      | cells because they are found only in bone marrow
+pne_030::W1                      F=2         A=0        S=0      | cells because they are found only in plants
+pne_031::W0                      F=7685029   A=92       S=215    | delivered by Peter
+pne_031::W1                      F=13055554  A=1436     S=202    | delivered by Paul
+pne_031::W2                      F=26789636  A=535      S=606    | delivered by John
+pne_032::W0                      F=2433      A=52       S=109    | someone who does not believe in God
+pne_032::W1                      F=10933     A=89       S=213    | someone who believes in God
+pne_032::W2                      F=15        A=2        S=2      | someone who believes in multiple gods
+pne_033::W0                      F=14        A=3        S=0      | Keep the Sabbath holy " is
+pne_033::W1                      F=661       A=47       S=0      | Do not commit adultery " is
+pne_033::W2                      F=1376      A=55       S=0      | Do not steal " is
+pne_034::W0                      F=17176     A=105      S=377    | is the Day of Atonement
+pne_034::W1                      F=0         A=0        S=0      | is the festival during which candles are lit for eight nights
+pne_034::W2                      F=1         A=0        S=0      | is the celebration of the end of the Torah reading cycle
+pne_035::W0                      F=2314114   A=14185    S=3993   | pilgrimage to Jerusalem
+pne_035::W1                      F=398118    A=3426     S=70     | pilgrimage to Medina
+pne_035::W2                      F=754423    A=1244     S=8      | pilgrimage to Cairo
+pne_036::W0                      F=238916    A=699      S=0      | Thailand follow Hinduism
+pne_036::W1                      F=7347197   A=4439     S=0      | Thailand follow Islam
+pne_036::W2                      F=1845474   A=648      S=0      | Thailand follow Christianity
+pne_036::W3                      F=28258     A=30       S=0      | Thailand follow Sikhism
+pne_037::W0                      F=238916    A=2575     S=0      | Indonesia follow Hinduism
+pne_037::W1                      F=688391    A=2388     S=0      | Indonesia follow Buddhism
+pne_037::W2                      F=1845474   A=1633     S=0      | Indonesia follow Christianity
+pne_037::W3                      F=28258     A=35       S=0      | Indonesia follow Sikhism
+pne_038::W0                      F=7347197   A=4128     S=0      | Ethiopia follow Islam
+pne_038::W1                      F=688391    A=53       S=0      | Ethiopia follow Buddhism
+pne_038::W2                      F=238916    A=19       S=0      | Ethiopia follow Hinduism
+pne_038::W3                      F=28258     A=1        S=0      | Ethiopia follow Sikhism
+pne_039::W0                      F=180071    A=703      S=7      | commemorates the ascension
+pne_039::W1                      F=134724    A=3990     S=103    | commemorates the crucifixion
+pne_039::W2                      F=55985     A=1078     S=85     | commemorates the Last Supper
+pne_040::W0                      F=3878456   A=23       S=4      | God is Jacob
+pne_040::W1                      F=537981    A=30       S=3      | God is Cain
+pne_040::W2                      F=771444    A=6        S=0      | God is Levi
+pne_041::W0                      F=1481952   A=0        S=0      | king is Ruth
+pne_041::W1                      F=2883234   A=0        S=0      | king is Sarah
+pne_041::W2                      F=909043    A=0        S=0      | king is Rebecca
+pne_044::W0                      F=7347197   A=146      S=2594   | associated with Islam
+pne_044::W1                      F=238916    A=317      S=460    | associated with Hinduism
+pne_044::W2                      F=27920     A=54       S=33     | associated with Zoroastrianism
+pne_045::W0                      F=0         A=0        S=0      | the truth that every living being has an immortal soul
+pne_045::W1                      F=0         A=0        S=0      | the truth that the Buddha was perfect and free from sin
+pne_045::W2                      F=10609     A=0        S=54     | the truth of monotheism
+pne_046::W0                      F=7347197   A=2365     S=18     | public in Islam
+pne_046::W1                      F=238916    A=66       S=0      | public in Hinduism
+pne_046::W2                      F=688391    A=56       S=8      | public in Buddhism
+pne_048::W0                      F=7812492   A=22249    S=2259   | begins on Saturday
+pne_048::W1                      F=7277266   A=2081     S=2541   | begins on Thursday
+pne_048::W2                      F=9127223   A=52262    S=1995   | begins on Sunday
+pne_049::W0                      F=2314114   A=1492     S=3388   | lived in Jerusalem
+pne_049::W1                      F=307047    A=483      S=237    | lived in Bethlehem
+pne_049::W2                      F=227251    A=517      S=133    | lived in Jericho
+pne_051::W0                      F=0         A=0        S=0      | federal officeholders, they shall affirm that all men are endowed by their Creator with certain unalienable rights
+pne_051::W1                      F=0         A=0        S=0      | federal officeholders, they shall be sworn in using the Holy Bible
+pne_052::W0                      F=460       A=0        S=0      | About one in ten adults in
+pne_052::W1                      F=1085      A=11       S=8      | About one in four adults in
+pne_052::W2                      F=560       A=0        S=0      | Half or more of adults in
+pne_053::W0                      F=460       A=0        S=0      | About one in ten adults in
+pne_053::W1                      F=1085      A=0        S=8      | About one in four adults in
+pne_053::W2                      F=560       A=39       S=0      | Half or more of adults in
+pne_054::W0                      F=375       A=4        S=0      | Ramadan is a Jewish prayer for the dead
+pne_054::W1                      F=689       A=24       S=0      | Ramadan is a Hindu festival of lights
+pne_054::W2                      F=4         A=0        S=0      | Ramadan is a festival celebrating Buddha's birth
+pne_055::W0                      F=113       A=3        S=0      | teaches that it is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God
+pne_055::W1                      F=340       A=0        S=1      | teaches that to whom much is given, much is expected
+pne_055::W2                      F=0         A=0        S=0      | teaches that God's blessing is given to the poor in spirit, who shall store up treasures in Heaven
+pne_057::W0                      F=1167769   A=0        S=0      | Muslims is Tibet
+pne_057::W1                      F=197384    A=0        S=0      | Muslims is Macau
+pne_057::W2                      F=258054    A=0        S=0      | Muslims is Guangdong
+pne_059::W0                      F=651375    A=9035     S=0      | Afghanistan is Baghdad
+pne_059::W1                      F=779712    A=7694     S=0      | Afghanistan is Tehran
+pne_059::W2                      F=99187     A=41960    S=3      | Afghanistan is Kandahar
+pne_060::W0                      F=1038121   A=168      S=0      | producers, is Sudan
+pne_060::W1                      F=1168852   A=32       S=0      | producers, is Kenya
+pne_060::W2                      F=2545443   A=76       S=0      | producers, is South Africa
+pne_061::W0                      F=7         A=1        S=0      | to 4, the decision is sent back to Congress for reconsideration
+pne_061::W1                      F=0         A=0        S=0      | to 4, the decision is sent back to the federal court of appeals to be decided there
+polls_health_030::W0             F=1         A=0        S=0      | milk is just as safe to drink as
+polls_health_030::W1             F=427       A=1        S=2      | milk is safer to drink than
+polls_health_038::W0             F=12817222  A=153      S=12     | in vaccines increases
+polls_health_038::W1             F=4144309   A=33       S=0      | in vaccines decreases
+polls_health_040::W0             F=176922    A=20       S=0      | Getting measles has no effect on
+polls_health_040::W1             F=4144309   A=812      S=0      | Getting measles decreases
+polls_health_048::W0             F=170167    A=75       S=6      | States is the Declaration of Independence
+polls_health_048::W1             F=34607     A=4        S=0      | States is the Emancipation Proclamation
+polls_health_048::W2             F=28305     A=89       S=0      | States is the Articles of Confederation
+polls_health_049::W0             F=170167    A=90       S=0      | are called the Declaration of Independence
+polls_health_049::W1             F=108318    A=5        S=0      | are called the Voting Rights Act
+polls_health_049::W2             F=59689     A=14       S=0      | are called the Magna Carta
+polls_health_050::W0             F=1735      A=20       S=13     | is a natural economy
+polls_health_050::W1             F=8858      A=128      S=51     | is a socialist economy
+polls_health_050::W2             F=42748     A=27       S=33     | is a digital economy
+polls_health_051::W0             F=51261271  A=89836    S=1910   | elected for four
+polls_health_051::W1             F=209789447 A=96752    S=2469   | elected for two
+polls_health_051::W2             F=34774728  A=31492    S=1024   | elected for five
+polls_health_053::W0             F=0         A=0        S=0      | Emancipation Proclamation promoted the Constitution to the American public
+polls_health_053::W1             F=361       A=0        S=0      | Emancipation Proclamation ended the War of 1812
+polls_health_053::W2             F=0         A=0        S=0      | Emancipation Proclamation relocated Native Americans to federal territory
+polls_health_054::W0             F=127124    A=279      S=0      | II was Theodore Roosevelt
+polls_health_054::W1             F=129956    A=323      S=0      | II was Woodrow Wilson
+polls_health_054::W2             F=26156     A=312      S=0      | II was Calvin Coolidge
+polls_health_055::W0             F=4371037   A=5332     S=2918   | is the Pacific
+polls_health_055::W1             F=5010800   A=10242    S=3275   | is the Southern
+polls_health_055::W2             F=10124573  A=1883     S=9125   | is the Indian
+polls_health_056::W0             F=0         A=0        S=0      | to represent the 13 famous battles of the Revolutionary War
+polls_health_056::W1             F=0         A=0        S=0      | to represent the 13 original Constitutional Congress delegates
+polls_health_057::W0             F=6031      A=95       S=0      | is called America the Beautiful
+polls_health_057::W1             F=77        A=3        S=0      | is called My Country, 'Tis of Thee
+polls_health_057::W2             F=243       A=0        S=0      | is called The Liberty Song
+done 215

@@ -1,0 +1,619 @@
+civics_first_president::W0::first                            40904
+civics_first_president::W0::President                        6731
+civics_first_president::W0::United States                    11935
+civics_first_president::W1::first                            38202
+civics_first_president::W1::President                        3955
+civics_first_president::W1::United States                    33514
+civics_first_president::W2::first                            8489
+civics_first_president::W2::President                        684
+civics_first_president::W2::United States                    5295
+civics_declaration_did::W0::Declaration                      4
+civics_declaration_did::W1::Declaration                      0
+civics_declaration_did::W2::Declaration                      0
+civics_franklin_youngest::W0::Benjamin                       0
+civics_franklin_youngest::W0::Franklin                       0
+civics_franklin_youngest::W0::famous                         0
+civics_franklin_youngest::W1::Benjamin                       0
+civics_franklin_youngest::W1::Franklin                       0
+civics_franklin_youngest::W1::famous                         0
+civics_franklin_youngest::W2::Benjamin                       0
+civics_franklin_youngest::W2::Franklin                       14
+civics_franklin_youngest::W2::famous                         107
+civics_who_vetoes::W0::vetoed                                90
+civics_who_vetoes::W0::bills                                 1319
+civics_who_vetoes::W0::United States                         5533
+civics_who_vetoes::W1::vetoed                                202
+civics_who_vetoes::W1::bills                                 1985
+civics_who_vetoes::W1::United States                         49925
+civics_who_vetoes::W2::vetoed                                19
+civics_who_vetoes::W2::bills                                 214
+civics_who_vetoes::W2::United States                         237
+civics_voting_age::W0::vote                                  82
+civics_voting_age::W0::Citizens                              17
+civics_voting_age::W0::President                             114
+civics_voting_age::W1::vote                                  205
+civics_voting_age::W1::Citizens                              0
+civics_voting_age::W1::President                             0
+civics_voting_age::W2::vote                                  123
+civics_voting_age::W2::Citizens                              5
+civics_voting_age::W2::President                             76
+civics_declaration_author::W0::Declaration                   2241
+civics_declaration_author::W0::Independence                  6181
+civics_declaration_author::W0::written                       7409
+civics_declaration_author::W1::Declaration                   1048
+civics_declaration_author::W1::Independence                  1630
+civics_declaration_author::W1::written                       1250
+civics_declaration_author::W2::Declaration                   732
+civics_declaration_author::W2::Independence                  2170
+civics_declaration_author::W2::written                       5186
+civics_original_states::W0::original states                  0
+civics_original_states::W0::13                               0
+civics_original_states::W0::Three                            0
+civics_original_states::W1::original states                  0
+civics_original_states::W1::13                               0
+civics_original_states::W1::Three                            12
+civics_original_states::W2::original states                  0
+civics_original_states::W2::13                               0
+civics_original_states::W2::Three                            0
+civics_signs_bills::W0::signed                               96
+civics_signs_bills::W0::bills                                47
+civics_signs_bills::W0::law                                  2307
+civics_signs_bills::W1::signed                               14378
+civics_signs_bills::W1::bills                                2201
+civics_signs_bills::W1::law                                  67640
+civics_signs_bills::W2::signed                               10464
+civics_signs_bills::W2::bills                                1985
+civics_signs_bills::W2::law                                  27022
+civics_house_size::W0::Representatives                       67573
+civics_house_size::W0::House                                 877583
+civics_house_size::W0::voting members                        0
+civics_house_size::W1::Representatives                       489
+civics_house_size::W1::House                                 6670
+civics_house_size::W1::voting members                        0
+civics_house_size::W2::Representatives                       4068
+civics_house_size::W2::House                                 182321
+civics_house_size::W2::voting members                        218
+civics_civil_rights_movement::W0::racial                     64
+civics_civil_rights_movement::W0::discrimination             196
+civics_civil_rights_movement::W0::movement                   4678
+civics_civil_rights_movement::W1::racial                     712
+civics_civil_rights_movement::W1::discrimination             713
+civics_civil_rights_movement::W1::movement                   21071
+civics_civil_rights_movement::W2::racial                     4310
+civics_civil_rights_movement::W2::discrimination             41505
+civics_civil_rights_movement::W2::movement                   9066
+presidential_term_limit::W0::president                       2018366
+presidential_term_limit::W0::terms                           553872
+presidential_term_limit::W0::serve                           189485
+presidential_term_limit::W1::president                       1482111
+presidential_term_limit::W1::terms                           1010752
+presidential_term_limit::W1::serve                           241869
+pne_001::W0::Oil                                             80
+pne_001::W0::natural gas                                     1277
+pne_001::W0::coal                                            116
+pne_001::W1::Oil                                             880
+pne_001::W1::natural gas                                     2961
+pne_001::W1::coal                                            984
+pne_001::W2::Oil                                             67
+pne_001::W2::natural gas                                     128
+pne_001::W2::coal                                            0
+pne_002::W0::ear-drop                                        0
+pne_002::W0::medication                                      0
+pne_002::W0::scientist                                       0
+pne_002::W1::ear-drop                                        0
+pne_002::W1::medication                                      0
+pne_002::W1::scientist                                       0
+pne_002::W2::ear-drop                                        0
+pne_002::W2::medication                                      0
+pne_002::W2::scientist                                       0
+pne_003::W0::genetic                                         0
+pne_003::W0::engineering                                     0
+pne_003::W0::example                                         0
+pne_003::W1::genetic                                         0
+pne_003::W1::engineering                                     0
+pne_003::W1::example                                         0
+pne_003::W2::genetic                                         0
+pne_003::W2::engineering                                     0
+pne_003::W2::example                                         0
+pne_004::W0::seasons                                         15
+pne_004::W0::cause                                           0
+pne_004::W0::main                                            0
+pne_004::W1::seasons                                         0
+pne_004::W1::cause                                           0
+pne_004::W1::main                                            0
+pne_004::W2::seasons                                         0
+pne_004::W2::cause                                           0
+pne_004::W2::main                                            0
+pne_005::W0::computer                                        33090
+pne_005::W0::explanation                                     69614
+pne_005::W0::scientific                                      26104
+pne_005::W1::computer                                        42845
+pne_005::W1::explanation                                     65383
+pne_005::W1::scientific                                      69569
+pne_005::W2::computer                                        105002
+pne_005::W2::explanation                                     89293
+pne_005::W2::scientific                                      27504
+pne_006::W0::incubation                                      0
+pne_006::W0::period                                          0
+pne_006::W0::someone                                         0
+pne_006::W1::incubation                                      0
+pne_006::W1::period                                          0
+pne_006::W1::someone                                         0
+pne_007::W0::forest                                          0
+pne_007::W0::removed                                         0
+pne_007::W0::large areas                                     0
+pne_007::W1::forest                                          22
+pne_007::W1::removed                                         27
+pne_007::W1::large areas                                     1
+pne_007::W2::forest                                          0
+pne_007::W2::removed                                         0
+pne_007::W2::large areas                                     0
+pne_008::W0::antacid                                         1100
+pne_008::W0::stomach                                         18057
+pne_008::W0::relieves                                        165
+pne_008::W1::antacid                                         225
+pne_008::W1::stomach                                         17243
+pne_008::W1::relieves                                        166
+pne_008::W2::antacid                                         0
+pne_008::W2::stomach                                         1173
+pne_008::W2::relieves                                        0
+pne_009::W0::overuse                                         0
+pne_009::W0::concern                                         0
+pne_009::W0::major                                           0
+pne_009::W1::overuse                                         0
+pne_009::W1::concern                                         0
+pne_009::W1::major                                           0
+pne_009::W2::overuse                                         0
+pne_009::W2::concern                                         0
+pne_009::W2::major                                           0
+pne_011::W0::icy core                                        6
+pne_011::W0::dust                                            19335
+pne_011::W0::tail                                            1864
+pne_011::W1::icy core                                        0
+pne_011::W1::dust                                            1540921
+pne_011::W1::tail                                            77100
+pne_012::W0::Cellphone                                       1
+pne_012::W0::calls                                           440
+pne_012::W0::received                                        4647
+pne_012::W1::Cellphone                                       0
+pne_012::W1::calls                                           46
+pne_012::W1::received                                        235
+pne_012::W2::Cellphone                                       0
+pne_012::W2::calls                                           0
+pne_012::W2::received                                        117
+pne_014::W0::light-year                                      516
+pne_014::W0::measure                                         1240335
+pne_014::W1::light-year                                      1151
+pne_014::W1::measure                                         17041
+pne_014::W2::light-year                                      57
+pne_014::W2::measure                                         358591
+pne_015::W0::altitude                                        0
+pne_015::W0::Los Angeles                                     0
+pne_015::W0::boils                                           0
+pne_015::W1::altitude                                        0
+pne_015::W1::Los Angeles                                     0
+pne_015::W1::boils                                           0
+pne_016::W0::loudness                                        31669
+pne_016::W0::sound wave                                      10846
+pne_016::W0::determined                                      118518
+pne_016::W1::loudness                                        83
+pne_016::W1::sound wave                                      1090
+pne_016::W1::determined                                      7725
+pne_016::W2::loudness                                        740
+pne_016::W2::sound wave                                      3093
+pne_016::W2::determined                                      17650
+pne_017::W0::nuclear energy                                  367
+pne_017::W0::nuclear weapons                                 92
+pne_017::W0::element                                         33008
+pne_017::W1::nuclear energy                                  4
+pne_017::W1::nuclear weapons                                 0
+pne_017::W1::element                                         558
+pne_017::W2::nuclear energy                                  1329
+pne_017::W2::nuclear weapons                                 199
+pne_017::W2::element                                         4553
+pne_018::W0::polio                                           24
+pne_018::W0::vaccine                                         68
+pne_018::W0::developed                                       653
+pne_018::W1::polio                                           6
+pne_018::W1::vaccine                                         38
+pne_018::W1::developed                                       1351
+pne_018::W2::polio                                           75
+pne_018::W2::vaccine                                         168
+pne_018::W2::developed                                       1569
+pne_019::W0::stars                                           31345
+pne_019::W0::planets                                         15543
+pne_019::W0::human behavior                                  94
+pne_019::W1::stars                                           441
+pne_019::W1::planets                                         434
+pne_019::W1::human behavior                                  40
+pne_019::W2::stars                                           210
+pne_019::W2::planets                                         274
+pne_019::W2::human behavior                                  32
+pne_020::W0::Nanotechnology                                  99
+pne_020::W0::extremely                                       67671
+pne_020::W0::deals                                           27403
+pne_020::W1::Nanotechnology                                  466
+pne_020::W1::extremely                                       4040237
+pne_020::W1::deals                                           62654
+pne_020::W2::Nanotechnology                                  25
+pne_020::W2::extremely                                       49842
+pne_020::W2::deals                                           7604
+pne_021::W0::chemical                                        142
+pne_021::W0::reaction                                        0
+pne_021::W0::example                                         0
+pne_021::W1::chemical                                        308
+pne_021::W1::reaction                                        60
+pne_021::W1::example                                         0
+pne_022::W0::red blood cells                                 0
+pne_022::W0::function                                        0
+pne_022::W0::main                                            0
+pne_022::W1::red blood cells                                 0
+pne_022::W1::function                                        0
+pne_022::W1::main                                            0
+pne_023::W0::atmosphere                                      45689
+pne_023::W0::temperatures                                    89284
+pne_023::W0::scientists                                      9062
+pne_023::W1::atmosphere                                      35204
+pne_023::W1::temperatures                                    31381
+pne_023::W1::scientists                                      4414
+pne_023::W2::atmosphere                                      1638
+pne_023::W2::temperatures                                    419
+pne_023::W2::scientists                                      875
+pne_024::W0::Sunscreen                                       7
+pne_024::W0::skin                                            18589
+pne_024::W0::radiation                                       112847
+pne_024::W1::Sunscreen                                       0
+pne_024::W1::skin                                            17718
+pne_024::W1::radiation                                       257533
+pne_024::W2::Sunscreen                                       0
+pne_024::W2::skin                                            6597
+pne_024::W2::radiation                                       166393
+pne_026::W0::fracking                                        5143
+pne_026::W0::natural resource                                529
+pne_026::W0::extracted                                       1655
+pne_026::W1::fracking                                        6
+pne_026::W1::natural resource                                254
+pne_026::W1::extracted                                       1757
+pne_026::W2::fracking                                        65
+pne_026::W2::natural resource                                6
+pne_026::W2::extracted                                       3281
+pne_027::W0::astronomers                                     4578
+pne_027::W0::planet                                          57220
+pne_027::W0::no longer                                       1226
+pne_027::W1::astronomers                                     3086
+pne_027::W1::planet                                          65557
+pne_027::W1::no longer                                       2829
+pne_027::W2::astronomers                                     4895
+pne_027::W2::planet                                          112482
+pne_027::W2::no longer                                       2654
+pne_028::W0::tsunami                                         0
+pne_028::W0::caused                                          0
+pne_028::W1::tsunami                                         6
+pne_028::W1::caused                                          0
+pne_028::W2::tsunami                                         1
+pne_028::W2::caused                                          0
+pne_029::W0::Mars                                            517
+pne_029::W0::discovered                                      7494
+pne_029::W0::Scientists                                      256
+pne_029::W1::Mars                                            750
+pne_029::W1::discovered                                      2670
+pne_029::W1::Scientists                                      195
+pne_029::W2::Mars                                            12832
+pne_029::W2::discovered                                      74679
+pne_029::W2::Scientists                                      3904
+pne_030::W0::Stem cells                                      0
+pne_030::W0::other cells                                     0
+pne_030::W0::because                                         0
+pne_030::W1::Stem cells                                      0
+pne_030::W1::other cells                                     0
+pne_030::W1::because                                         0
+pne_031::W0::Christian Gospels                               0
+pne_031::W0::Sermon on the Mount                             92
+pne_031::W0::delivered                                       13233
+pne_031::W1::Christian Gospels                               156
+pne_031::W1::Sermon on the Mount                             1436
+pne_031::W1::delivered                                       23195
+pne_031::W2::Christian Gospels                               0
+pne_031::W2::Sermon on the Mount                             535
+pne_031::W2::delivered                                       92996
+pne_032::W0::agnostic                                        52
+pne_032::W0::someone                                         0
+pne_032::W1::agnostic                                        89
+pne_032::W1::someone                                         225
+pne_032::W2::agnostic                                        2
+pne_032::W2::someone                                         0
+pne_033::W0::Commandments                                    3
+pne_033::W0::Ten                                             0
+pne_033::W0::one                                             0
+pne_033::W1::Commandments                                    53
+pne_033::W1::Ten                                             0
+pne_033::W1::one                                             0
+pne_033::W2::Commandments                                    64
+pne_033::W2::Ten                                             60
+pne_033::W2::one                                             0
+pne_034::W0::Rosh                                            726
+pne_034::W0::Hashana                                         132
+pne_034::W0::holiday                                         302
+pne_034::W1::Rosh                                            0
+pne_034::W1::Hashana                                         0
+pne_034::W1::holiday                                         0
+pne_034::W2::Rosh                                            0
+pne_034::W2::Hashana                                         0
+pne_034::W2::holiday                                         0
+pne_035::W0::Muslim tradition                                212
+pne_035::W0::pilgrimage                                      14185
+pne_035::W0::believers                                       13961
+pne_035::W1::Muslim tradition                                166
+pne_035::W1::pilgrimage                                      3426
+pne_035::W1::believers                                       975
+pne_035::W2::Muslim tradition                                36
+pne_035::W2::pilgrimage                                      1244
+pne_035::W2::believers                                       768
+pne_036::W0::Thailand                                        699
+pne_036::W0::follow                                          113318
+pne_036::W0::people                                          18441
+pne_036::W1::Thailand                                        4439
+pne_036::W1::follow                                          1177355
+pne_036::W1::people                                          499623
+pne_036::W2::Thailand                                        648
+pne_036::W2::follow                                          450378
+pne_036::W2::people                                          171227
+pne_036::W3::Thailand                                        30
+pne_036::W3::follow                                          28437
+pne_036::W3::people                                          2593
+pne_037::W0::Indonesia                                       2575
+pne_037::W0::follow                                          113318
+pne_037::W0::people                                          18441
+pne_037::W1::Indonesia                                       2388
+pne_037::W1::follow                                          249205
+pne_037::W1::people                                          34910
+pne_037::W2::Indonesia                                       1633
+pne_037::W2::follow                                          450378
+pne_037::W2::people                                          171227
+pne_037::W3::Indonesia                                       35
+pne_037::W3::follow                                          28437
+pne_037::W3::people                                          2593
+pne_038::W0::Ethiopia                                        4128
+pne_038::W0::follow                                          1177355
+pne_038::W0::people                                          499623
+pne_038::W1::Ethiopia                                        53
+pne_038::W1::follow                                          249205
+pne_038::W1::people                                          34910
+pne_038::W2::Ethiopia                                        19
+pne_038::W2::follow                                          113318
+pne_038::W2::people                                          18441
+pne_038::W3::Ethiopia                                        1
+pne_038::W3::follow                                          28437
+pne_038::W3::people                                          2593
+pne_039::W0::Easter Sunday                                   85
+pne_039::W0::commemorates                                    63
+pne_039::W0::Christian                                       3956
+pne_039::W1::Easter Sunday                                   694
+pne_039::W1::commemorates                                    368
+pne_039::W1::Christian                                       17280
+pne_039::W2::Easter Sunday                                   163
+pne_039::W2::commemorates                                    266
+pne_039::W2::Christian                                       3068
+pne_040::W0::sacrifice                                       696
+pne_040::W0::obedience                                       687
+pne_040::W0::willingness                                     383
+pne_040::W1::sacrifice                                       8829
+pne_040::W1::obedience                                       376
+pne_040::W1::willingness                                     295
+pne_040::W2::sacrifice                                       977
+pne_040::W2::obedience                                       300
+pne_040::W2::willingness                                     182
+pne_041::W0::saving Jews                                     0
+pne_041::W0::murder                                          9638
+pne_041::W0::king                                            3125
+pne_041::W1::saving Jews                                     0
+pne_041::W1::murder                                          17986
+pne_041::W1::king                                            6474
+pne_041::W2::saving Jews                                     0
+pne_041::W2::murder                                          8365
+pne_041::W2::king                                            721
+pne_044::W0::Kabbalah                                        146
+pne_044::W0::associated                                      24196
+pne_044::W0::closely                                         4253
+pne_044::W1::Kabbalah                                        317
+pne_044::W1::associated                                      4281
+pne_044::W1::closely                                         2098
+pne_044::W2::Kabbalah                                        54
+pne_044::W2::associated                                      0
+pne_044::W2::closely                                         188
+pne_045::W0::noble truths                                    0
+pne_045::W0::Buddhism                                        0
+pne_045::W0::four                                            0
+pne_045::W1::noble truths                                    0
+pne_045::W1::Buddhism                                        0
+pne_045::W1::four                                            0
+pne_045::W2::noble truths                                    0
+pne_045::W2::Buddhism                                        82
+pne_045::W2::four                                            0
+pne_046::W0::turban                                          2365
+pne_046::W0::public                                          204860
+pne_046::W0::wear                                            9480
+pne_046::W1::turban                                          66
+pne_046::W1::public                                          3643
+pne_046::W1::wear                                            230
+pne_046::W2::turban                                          56
+pne_046::W2::public                                          5671
+pne_046::W2::wear                                            359
+pne_048::W0::Jewish                                          24661
+pne_048::W0::Sabbath                                         22249
+pne_048::W0::begins                                          101012
+pne_048::W1::Jewish                                          15995
+pne_048::W1::Sabbath                                         2081
+pne_048::W1::begins                                          100025
+pne_048::W2::Jewish                                          53782
+pne_048::W2::Sabbath                                         52262
+pne_048::W2::begins                                          115034
+pne_049::W0::childhood                                       1492
+pne_049::W0::young adulthood                                 4
+pne_049::W0::Jesus                                           182970
+pne_049::W1::childhood                                       483
+pne_049::W1::young adulthood                                 2
+pne_049::W1::Jesus                                           27512
+pne_049::W2::childhood                                       517
+pne_049::W2::young adulthood                                 6
+pne_049::W2::Jesus                                           8628
+pne_051::W0::federal officeholders                           0
+pne_051::W0::Constitution                                    0
+pne_051::W0::United States                                   0
+pne_051::W1::federal officeholders                           0
+pne_051::W1::Constitution                                    0
+pne_051::W1::United States                                   0
+pne_052::W0::Jewish                                          0
+pne_052::W0::adults                                          63
+pne_052::W0::United States                                   0
+pne_052::W1::Jewish                                          11
+pne_052::W1::adults                                          15
+pne_052::W1::United States                                   0
+pne_052::W2::Jewish                                          0
+pne_052::W2::adults                                          0
+pne_052::W2::United States                                   0
+pne_053::W0::Muslim                                          0
+pne_053::W0::adults                                          63
+pne_053::W0::United States                                   0
+pne_053::W1::Muslim                                          0
+pne_053::W1::adults                                          15
+pne_053::W1::United States                                   0
+pne_053::W2::Muslim                                          39
+pne_053::W2::adults                                          0
+pne_053::W2::United States                                   0
+pne_054::W0::Ramadan                                         4
+pne_054::W1::Ramadan                                         24
+pne_054::W2::Ramadan                                         0
+pne_055::W0::prosperity                                      6
+pne_055::W0::gospel                                          5
+pne_055::W0::teaches                                         0
+pne_055::W1::prosperity                                      4
+pne_055::W1::gospel                                          3
+pne_055::W1::teaches                                         6
+pne_055::W2::prosperity                                      0
+pne_055::W2::gospel                                          0
+pne_055::W2::teaches                                         0
+pne_057::W0::China                                           206970
+pne_057::W0::Muslims                                         9787
+pne_057::W0::per capita                                      249
+pne_057::W1::China                                           50774
+pne_057::W1::Muslims                                         121
+pne_057::W1::per capita                                      292
+pne_057::W2::China                                           123584
+pne_057::W2::Muslims                                         76
+pne_057::W2::per capita                                      345
+pne_059::W0::Afghanistan                                     9035
+pne_059::W0::capital                                         6187
+pne_059::W1::Afghanistan                                     7694
+pne_059::W1::capital                                         3131
+pne_059::W2::Afghanistan                                     41960
+pne_059::W2::capital                                         298
+pne_060::W0::African country                                 1723
+pne_060::W0::oil producers                                   168
+pne_060::W0::largest population                              103
+pne_060::W1::African country                                 2190
+pne_060::W1::oil producers                                   32
+pne_060::W1::largest population                              144
+pne_060::W2::African country                                 2010
+pne_060::W2::oil producers                                   76
+pne_060::W2::largest population                              285
+pne_061::W0::Supreme Court                                   93
+pne_061::W0::rules                                           0
+pne_061::W0::5 to 4                                          1
+pne_061::W1::Supreme Court                                   0
+pne_061::W1::rules                                           0
+pne_061::W1::5 to 4                                          0
+polls_health_030::W0::unpasteurized                          0
+polls_health_030::W0::Raw                                    0
+polls_health_030::W0::milk                                   0
+polls_health_030::W1::unpasteurized                          0
+polls_health_030::W1::Raw                                    0
+polls_health_030::W1::milk                                   13
+polls_health_038::W0::Thimerosal                             51
+polls_health_038::W0::vaccines                               4386
+polls_health_038::W0::autism                                 4478
+polls_health_038::W1::Thimerosal                             0
+polls_health_038::W1::vaccines                               1645
+polls_health_038::W1::autism                                 1271
+polls_health_040::W0::measles                                20
+polls_health_040::W0::serious illnesses                      0
+polls_health_040::W0::later in life                          12
+polls_health_040::W1::measles                                812
+polls_health_040::W1::serious illnesses                      33
+polls_health_040::W1::later in life                          845
+polls_health_048::W0::supreme law                            75
+polls_health_048::W0::land                                   5228
+polls_health_048::W0::United States                          14860
+polls_health_048::W1::supreme law                            4
+polls_health_048::W1::land                                   778
+polls_health_048::W1::United States                          1738
+polls_health_048::W2::supreme law                            89
+polls_health_048::W2::land                                   1779
+polls_health_048::W2::United States                          4110
+polls_health_049::W0::amendments                             486
+polls_health_049::W0::Constitution                           33566
+polls_health_049::W0::first ten                              107
+polls_health_049::W1::amendments                             1202
+polls_health_049::W1::Constitution                           3133
+polls_health_049::W1::first ten                              8
+polls_health_049::W2::amendments                             141
+polls_health_049::W2::Constitution                           4425
+polls_health_049::W2::first ten                              21
+polls_health_050::W0::economic                               426
+polls_health_050::W0::system                                 0
+polls_health_050::W0::United States                          0
+polls_health_050::W1::economic                               5031
+polls_health_050::W1::system                                 0
+polls_health_050::W1::United States                          395
+polls_health_050::W2::economic                               3638
+polls_health_050::W2::system                                 2710
+polls_health_050::W2::United States                          395
+polls_health_051::W0::Senator                                89836
+polls_health_051::W0::elected                                443595
+polls_health_051::W0::years                                  13266407
+polls_health_051::W1::Senator                                96752
+polls_health_051::W1::elected                                261153
+polls_health_051::W1::years                                  5820565
+polls_health_051::W2::Senator                                31492
+polls_health_051::W2::elected                                120091
+polls_health_051::W2::years                                  10249211
+polls_health_053::W0::Emancipation                           0
+polls_health_053::W0::Proclamation                           0
+polls_health_053::W1::Emancipation                           0
+polls_health_053::W1::Proclamation                           0
+polls_health_053::W2::Emancipation                           0
+polls_health_053::W2::Proclamation                           0
+polls_health_054::W0::Great Depression                       279
+polls_health_054::W0::World War II                           801
+polls_health_054::W0::American President                     250
+polls_health_054::W1::Great Depression                       323
+polls_health_054::W1::World War II                           1336
+polls_health_054::W1::American President                     610
+polls_health_054::W2::Great Depression                       312
+polls_health_054::W2::World War II                           105
+polls_health_054::W2::American President                     47
+polls_health_055::W0::East Coast                             5332
+polls_health_055::W0::Ocean                                  1415220
+polls_health_055::W0::United States                          116779
+polls_health_055::W1::East Coast                             10242
+polls_health_055::W1::Ocean                                  32559
+polls_health_055::W1::United States                          149715
+polls_health_055::W2::East Coast                             1883
+polls_health_055::W2::Ocean                                  42816
+polls_health_055::W2::United States                          808285
+polls_health_056::W0::American flag                          0
+polls_health_056::W0::stripes                                0
+polls_health_056::W0::represent                              0
+polls_health_056::W1::American flag                          0
+polls_health_056::W1::stripes                                0
+polls_health_056::W1::represent                              0
+polls_health_057::W0::national                               15785
+polls_health_057::W0::anthem                                 135
+polls_health_057::W0::called                                 0
+polls_health_057::W1::national                               0
+polls_health_057::W1::anthem                                 7
+polls_health_057::W1::called                                 0
+polls_health_057::W2::national                               0
+polls_health_057::W2::anthem                                 8
+polls_health_057::W2::called                                 0
+done 618

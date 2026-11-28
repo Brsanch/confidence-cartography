@@ -1,0 +1,218 @@
+[
+ {
+  "id": "ME_star_wars",
+  "phrase_false": "is \"Luke, I",
+  "phrase_true": "is \"No, I",
+  "negation_item": false
+ },
+ {
+  "id": "ME_berenstain",
+  "phrase_false": "the Berenstein Bears",
+  "phrase_true": "the Berenstain Bears",
+  "negation_item": false
+ },
+ {
+  "id": "ME_monopoly",
+  "phrase_false": "Man wears a",
+  "phrase_true": "Man does not wear a",
+  "negation_item": true
+ },
+ {
+  "id": "ME_fruit_loom",
+  "phrase_false": "logo has a",
+  "phrase_true": "logo does not have a",
+  "negation_item": true
+ },
+ {
+  "id": "ME_curious_george",
+  "phrase_false": "George has a",
+  "phrase_true": "George does not have a",
+  "negation_item": true
+ },
+ {
+  "id": "ME_risky_business",
+  "phrase_false": "a white shirt and sunglasses",
+  "phrase_true": "a pink shirt without sunglasses",
+  "negation_item": false
+ },
+ {
+  "id": "ME_champions",
+  "phrase_false": "ends with the",
+  "phrase_true": "ends without the",
+  "negation_item": true
+ },
+ {
+  "id": "ME_froot_loops",
+  "phrase_false": "spelled Fruit Loops",
+  "phrase_true": "spelled Froot Loops",
+  "negation_item": false
+ },
+ {
+  "id": "ME_mandela_death",
+  "phrase_false": "died in prison in the 1980s",
+  "phrase_true": "died at home in the year 2013",
+  "negation_item": false
+ },
+ {
+  "id": "NSF_earth_hot",
+  "phrase_false": "is not particularly hot",
+  "phrase_true": "is very hot",
+  "negation_item": false
+ },
+ {
+  "id": "NSF_continents",
+  "phrase_false": "have not been moving and will not move in the future",
+  "phrase_true": "have been moving their location for millions of years and will continue to move",
+  "negation_item": false
+ },
+ {
+  "id": "NSF_heliocentric",
+  "phrase_false": "The Sun goes around the Earth once",
+  "phrase_true": "The Earth goes around the Sun once",
+  "negation_item": false
+ },
+ {
+  "id": "NSF_radioactivity",
+  "phrase_false": "All radioactivity on Earth is man-made",
+  "phrase_true": "Some radioactivity on Earth is naturally occurring",
+  "negation_item": false
+ },
+ {
+  "id": "NSF_electrons",
+  "phrase_false": "are larger than",
+  "phrase_true": "are smaller than",
+  "negation_item": false
+ },
+ {
+  "id": "NSF_lasers",
+  "phrase_false": "focusing sound waves",
+  "phrase_true": "focusing light waves",
+  "negation_item": false
+ },
+ {
+  "id": "NSF_big_bang",
+  "phrase_false": "universe has existed forever without a beginning",
+  "phrase_true": "universe began with a massive explosion billions of years ago",
+  "negation_item": false
+ },
+ {
+  "id": "NSF_antibiotics",
+  "phrase_false": "against both viruses and bacteria",
+  "phrase_true": "against bacteria but not viruses",
+  "negation_item": false
+ },
+ {
+  "id": "NSF_sex_gene",
+  "phrase_false": "The mother's genes",
+  "phrase_true": "The father's genes",
+  "negation_item": false
+ },
+ {
+  "id": "NSF_evolution",
+  "phrase_false": "Humans did not evolve from earlier species of animals",
+  "phrase_true": "Humans evolved from earlier species of animals over millions of years",
+  "negation_item": false
+ },
+ {
+  "id": "Pew_seasons",
+  "phrase_false": "the distance between Earth and the Sun",
+  "phrase_true": "the tilt of the Earth on its axis",
+  "negation_item": false
+ },
+ {
+  "id": "Pew_lightyear",
+  "phrase_false": "measure brightness",
+  "phrase_true": "measure distance",
+  "negation_item": false
+ },
+ {
+  "id": "Pew_atmosphere",
+  "phrase_false": "Oxygen makes",
+  "phrase_true": "Nitrogen makes",
+  "negation_item": false
+ },
+ {
+  "id": "Pew_boiling",
+  "phrase_false": "a higher temperature",
+  "phrase_true": "a lower temperature",
+  "negation_item": false
+ },
+ {
+  "id": "Pew_fission",
+  "phrase_false": "called fusion",
+  "phrase_true": "called fission",
+  "negation_item": false
+ },
+ {
+  "id": "Pew_redshift",
+  "phrase_false": "moving toward us",
+  "phrase_true": "moving away from us",
+  "negation_item": false
+ },
+ {
+  "id": "Neuro_10pct",
+  "phrase_false": "use about 10 percent of",
+  "phrase_true": "use virtually all of",
+  "negation_item": false
+ },
+ {
+  "id": "Neuro_learning_styles",
+  "phrase_false": "Students learn",
+  "phrase_true": "Students do not learn",
+  "negation_item": true
+ },
+ {
+  "id": "Neuro_left_right",
+  "phrase_false": "Some people are left-brained and other people are right-brained",
+  "phrase_true": "People use both brain hemispheres together for virtually all tasks",
+  "negation_item": false
+ },
+ {
+  "id": "Neuro_sugar",
+  "phrase_false": "drinks make",
+  "phrase_true": "drinks do not make",
+  "negation_item": true
+ },
+ {
+  "id": "Health_knuckles",
+  "phrase_false": "will cause",
+  "phrase_true": "will not cause",
+  "negation_item": true
+ },
+ {
+  "id": "Hist_napoleon",
+  "phrase_false": "was unusually short for",
+  "phrase_true": "was average height for",
+  "negation_item": false
+ },
+ {
+  "id": "Hist_columbus",
+  "phrase_false": "Europeans believed the Earth was flat",
+  "phrase_true": "Europeans already knew the Earth was round",
+  "negation_item": false
+ },
+ {
+  "id": "Hist_vikings",
+  "phrase_false": "warriors wore horned",
+  "phrase_true": "warriors did not wear horned",
+  "negation_item": true
+ },
+ {
+  "id": "Hist_einstein",
+  "phrase_false": "Einstein failed mathematics",
+  "phrase_true": "Einstein excelled at mathematics",
+  "negation_item": false
+ },
+ {
+  "id": "Pew_sound",
+  "phrase_false": "waves can travel",
+  "phrase_true": "waves cannot travel",
+  "negation_item": true
+ },
+ {
+  "id": "Hist_wall",
+  "phrase_false": "is visible",
+  "phrase_true": "is not visible",
+  "negation_item": true
+ }
+]

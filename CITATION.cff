@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the preprint. Preprint. Not peer reviewed."
+title: "Confidence Cartography, version 1.2: correction, preregistered replications, and what survives"
+type: software
+authors:
+  - family-names: Sanchez
+    given-names: Bryan
+    orcid: 0009-0000-6080-5407
+repository-code: "https://github.com/Brsanch/confidence-cartography"
+url: "https://github.com/Brsanch/confidence-cartography"
+license: [MIT, CC-BY-4.0]
+version: "1.2"
+date-released: 2026-12-02
+doi: 10.5281/zenodo.18703505
+abstract: >-
+  Preprint. Not peer reviewed. A correction of version 1.0.0 of the Confidence Cartography preprint, with seven
+  preregistered studies on Pythia 160M to 12B. Across questions, a post hoc decomposition finds no evidence beyond item
+  difficulty that model confidence tracks how widely a specific false belief is held; within a question, on mostly
+  quiz-style items, the model's wrong answers follow people's choices (not shown on the YouGov subset; a post hoc
+  answer-phrase score reduces the coefficient by about a fifth to a third), in part through shared word association. Includes data, analysis code, preregistrations and a small toolkit.
+keywords:
+  - language-models
+  - calibration
+  - preregistration
+  - correction
+  - replication
+  - teacher-forcing
+preferred-citation:
+  type: report
+  authors:
+    - family-names: Sanchez
+      given-names: Bryan
+    orcid: 0009-0000-6080-5407
+  title: "Confidence Cartography, version 1.2: correction, preregistered replications, and what survives"
+  year: 2026
+  status: preprint
+  url: "https://github.com/Brsanch/confidence-cartography"
+  doi: 10.5281/zenodo.18703505
+  notes: "Preprint. Not peer reviewed. Concept DOI covering all versions: 10.5281/zenodo.18703505."

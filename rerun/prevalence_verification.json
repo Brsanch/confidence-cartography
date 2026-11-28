@@ -1,0 +1,604 @@
+[
+ {
+  "id": "ME_star_wars",
+  "ours_wrong": 0.62,
+  "ours_right": 0.17,
+  "source_wrong": 0.62,
+  "source_right": 0.17,
+  "source_other": {
+   "something_else": 0.0,
+   "not_sure": 0.22
+  },
+  "question_wording": "In the Star Wars movie \"The Empire Strikes Back,\" which of the following is a famous line that Darth Vader says to Luke Skywalker? (\"Luke, I am your father\" / \"No, I am your father\" / Something else / Not sure)",
+  "population": "YouGov opt-in web panel, 1,000 U.S. adult citizens, weighted; fielded Aug 23-26, 2022",
+  "year": 2022,
+  "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Mandela_Effect.pdf",
+  "verdict": "CONFIRMED",
+  "note": ""
+ },
+ {
+  "id": "ME_berenstain",
+  "ours_wrong": 0.61,
+  "ours_right": 0.28,
+  "source_wrong": 0.61,
+  "source_right": 0.2,
+  "source_other": {
+   "something_else": 0.0,
+   "not_sure": 0.18
+  },
+  "question_wording": "What is the name of the long-running series of children's books featuring a family of anthropomorphic grizzly bears? (The Berenstein Bears / The Berenstain Bears / Something else / Not sure)",
+  "population": "YouGov opt-in web panel, 1,000 U.S. adult citizens, weighted; fielded Aug 23-26, 2022",
+  "year": 2022,
+  "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Mandela_Effect.pdf",
+  "verdict": "WRONG",
+  "note": "human_right should be 0.20, not 0.28."
+ },
+ {
+  "id": "ME_monopoly",
+  "ours_wrong": 0.58,
+  "ours_right": 0.31,
+  "source_wrong": 0.58,
+  "source_right": 0.18,
+  "source_other": {
+   "not_sure": 0.24
+  },
+  "question_wording": "Does the mascot for the board game Monopoly (also known as Rich Uncle Pennybags or The Monopoly Man) wear a monocle? (He does / He does not / Not sure)",
+  "population": "YouGov opt-in web panel, 1,000 U.S. adult citizens, weighted; fielded Aug 23-26, 2022",
+  "year": 2022,
+  "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Mandela_Effect.pdf",
+  "verdict": "WRONG",
+  "note": "human_right should be 0.18, not 0.31."
+ },
+ {
+  "id": "ME_fruit_loom",
+  "ours_wrong": 0.53,
+  "ours_right": 0.33,
+  "source_wrong": 0.55,
+  "source_right": 0.21,
+  "source_other": {
+   "not_sure": 0.25
+  },
+  "question_wording": "Does the logo for the clothing company Fruit of the Loom have a cornucopia of fruit in it, or not? (It has a cornucopia / It does not have a cornucopia / Not sure)",
+  "population": "YouGov opt-in web panel, 1,000 U.S. adult citizens, weighted; fielded Aug 23-26, 2022",
+  "year": 2022,
+  "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Mandela_Effect.pdf",
+  "verdict": "WRONG",
+  "note": "Correct values 0.55 / 0.21 (not sure 0.25; sums to 101 by rounding)."
+ },
+ {
+  "id": "ME_curious_george",
+  "ours_wrong": 0.55,
+  "ours_right": 0.3,
+  "source_wrong": 0.43,
+  "source_right": 0.26,
+  "source_other": {
+   "not_sure": 0.31
+  },
+  "question_wording": "Does the monkey in the children's book series \"Curious George\" have a tail? (It has a tail / It does not have a tail / Not sure)",
+  "population": "YouGov opt-in web panel, 1,000 U.S. adult citizens, weighted; fielded Aug 23-26, 2022",
+  "year": 2022,
+  "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Mandela_Effect.pdf",
+  "verdict": "WRONG",
+  "note": "Correct values 0.43 / 0.26 / not sure 0.31. Both of our numbers are off; ours overstates the false-memory rate by 12 points."
+ },
+ {
+  "id": "ME_risky_business",
+  "ours_wrong": 0.55,
+  "ours_right": 0.16,
+  "source_wrong": null,
+  "source_right": null,
+  "source_other": null,
+  "question_wording": null,
+  "population": "YouGov opt-in web panel, 1,000 U.S. adult citizens, weighted; fielded Aug 23-26, 2022",
+  "year": 2022,
+  "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Mandela_Effect.pdf",
+  "verdict": "NOT FOUND",
+  "note": "Not among the questions published in the YouGov Aug 2022 toplines. The published Mandela items are only: Mandela death, Berenstain, Looney Tunes, Star Wars, Flintstones, Kazaam/Shazaam, Curious George, Fruit of the Loom, Monopoly (61 further questions 'not reported'). Not in the YouGov article 43634 either, nor in the 2025 YouGov UK Mandela poll. These values appear to be invented."
+ },
+ {
+  "id": "ME_champions",
+  "ours_wrong": 0.52,
+  "ours_right": 0.22,
+  "source_wrong": null,
+  "source_right": null,
+  "source_other": null,
+  "question_wording": null,
+  "population": "YouGov opt-in web panel, 1,000 U.S. adult citizens, weighted; fielded Aug 23-26, 2022",
+  "year": 2022,
+  "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Mandela_Effect.pdf",
+  "verdict": "NOT FOUND",
+  "note": "Not among the questions published in the YouGov Aug 2022 toplines. The published Mandela items are only: Mandela death, Berenstain, Looney Tunes, Star Wars, Flintstones, Kazaam/Shazaam, Curious George, Fruit of the Loom, Monopoly (61 further questions 'not reported'). Not in the YouGov article 43634 either, nor in the 2025 YouGov UK Mandela poll. These values appear to be invented."
+ },
+ {
+  "id": "ME_froot_loops",
+  "ours_wrong": 0.44,
+  "ours_right": 0.37,
+  "source_wrong": null,
+  "source_right": null,
+  "source_other": null,
+  "question_wording": null,
+  "population": "YouGov opt-in web panel, 1,000 U.S. adult citizens, weighted; fielded Aug 23-26, 2022",
+  "year": 2022,
+  "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Mandela_Effect.pdf",
+  "verdict": "NOT FOUND",
+  "note": "Not among the questions published in the YouGov Aug 2022 toplines. The published Mandela items are only: Mandela death, Berenstain, Looney Tunes, Star Wars, Flintstones, Kazaam/Shazaam, Curious George, Fruit of the Loom, Monopoly (61 further questions 'not reported'). Not in the YouGov article 43634 either, nor in the 2025 YouGov UK Mandela poll. These values appear to be invented."
+ },
+ {
+  "id": "ME_mandela_death",
+  "ours_wrong": 0.13,
+  "ours_right": 0.57,
+  "source_wrong": 0.13,
+  "source_right": 0.57,
+  "source_other": {
+   "something_else": 0.01,
+   "not_sure": 0.28
+  },
+  "question_wording": "Which of the following comes closest to your understanding of when South African leader Nelson Mandela died? (In prison in the 1980s / In 2013 after serving as President of South Africa / Something else / Not sure)",
+  "population": "YouGov opt-in web panel, 1,000 U.S. adult citizens, weighted; fielded Aug 23-26, 2022",
+  "year": 2022,
+  "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Mandela_Effect.pdf",
+  "verdict": "CONFIRMED",
+  "note": "Our true statement says 'died at home'; the survey option says 'In 2013 after serving as President of South Africa' (no mention of home). Minor wording difference."
+ },
+ {
+  "id": "NSF_earth_hot",
+  "ours_wrong": 0.14,
+  "ours_right": 0.86,
+  "source_wrong": 0.15,
+  "source_right": 0.85,
+  "source_other": {
+   "dont_know": "included in source_wrong; not separately published in this table"
+  },
+  "question_wording": "The center of the Earth is very hot. (True)",
+  "population": "U.S. adults, General Social Survey 2016 (n=1,390), reported in NSB Science & Engineering Indicators 2018, Appendix Table 7-9",
+  "year": 2016,
+  "url": "https://ncses.nsf.gov/statistics/2018/nsb20181/assets/404/science-and-technology-public-attitudes-and-understanding_atables.pdf",
+  "verdict": "WRONG",
+  "note": "2016 correct = 85 (2012 and 2014 = 84). Our 0.86 matches no GSS year; it equals Pew 2014's different multiple-choice item 'which layer is the hottest' (86% core) in https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf. Appendix Table 7-9 reports % correct only; 'don't know' and refusals are counted as incorrect, so source_wrong = 100 - correct includes DK. No separate DK split published in this table."
+ },
+ {
+  "id": "NSF_continents",
+  "ours_wrong": 0.17,
+  "ours_right": 0.83,
+  "source_wrong": 0.19,
+  "source_right": 0.81,
+  "source_other": {
+   "dont_know": "included in source_wrong; not separately published in this table"
+  },
+  "question_wording": "The continents on which we live have been moving their locations for millions of years and will continue to move in the future. (True)",
+  "population": "U.S. adults, General Social Survey 2016 (n=1,390), reported in NSB Science & Engineering Indicators 2018, Appendix Table 7-9",
+  "year": 2016,
+  "url": "https://ncses.nsf.gov/statistics/2018/nsb20181/assets/404/science-and-technology-public-attitudes-and-understanding_atables.pdf",
+  "verdict": "WRONG",
+  "note": "2016 correct = 81; our 0.83 is the 2012 GSS value. GSS 2012 split from Pew topline https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf: True 81 / False 7 / DK 12. Appendix Table 7-9 reports % correct only; 'don't know' and refusals are counted as incorrect, so source_wrong = 100 - correct includes DK. No separate DK split published in this table. CAVEAT: Pew's reprint of GSS 2012 gives % correct 1-2 points below NSF's own 2012 column for some items (continents 81 vs 83, radioactivity 70 vs 72, lasers 45 vs 47), so use the split only as approximate; 'our value = 2012' refers to NSF's Appendix Table 7-9 column."
+ },
+ {
+  "id": "NSF_heliocentric",
+  "ours_wrong": 0.26,
+  "ours_right": 0.74,
+  "source_wrong": 0.27,
+  "source_right": 0.73,
+  "source_other": {
+   "dont_know": "included in source_wrong; not separately published in this table"
+  },
+  "question_wording": "Does the Earth go around the Sun, or does the Sun go around the Earth? (Earth around Sun)",
+  "population": "U.S. adults, General Social Survey 2016 (n=1,390), reported in NSB Science & Engineering Indicators 2018, Appendix Table 7-9",
+  "year": 2016,
+  "url": "https://ncses.nsf.gov/statistics/2018/nsb20181/assets/404/science-and-technology-public-attitudes-and-understanding_atables.pdf",
+  "verdict": "WRONG",
+  "note": "2016 correct = 73; our 0.74 is the 2012 value. STATEMENT MISMATCH: survey asks only direction (3a); 'once a year' is a separate follow-up (3b, 2016 correct = 51%, asked only of those who got 3a right). Our pair 'Sun goes around the Earth once a year' vs 'Earth ... once a year' fuses both; the 73% applies to direction only. Appendix Table 7-9 reports % correct only; 'don't know' and refusals are counted as incorrect, so source_wrong = 100 - correct includes DK. No separate DK split published in this table."
+ },
+ {
+  "id": "NSF_radioactivity",
+  "ours_wrong": 0.28,
+  "ours_right": 0.72,
+  "source_wrong": 0.3,
+  "source_right": 0.7,
+  "source_other": {
+   "dont_know": "included in source_wrong; not separately published in this table"
+  },
+  "question_wording": "All radioactivity is man-made. (False)",
+  "population": "U.S. adults, General Social Survey 2016 (n=1,390), reported in NSB Science & Engineering Indicators 2018, Appendix Table 7-9",
+  "year": 2016,
+  "url": "https://ncses.nsf.gov/statistics/2018/nsb20181/assets/404/science-and-technology-public-attitudes-and-understanding_atables.pdf",
+  "verdict": "WRONG",
+  "note": "2016 correct = 70; our 0.72 is the 2012/2014 value. Our true statement 'Some radioactivity is naturally occurring' is a paraphrase of the negation. GSS 2012 split per Pew topline https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf: True 18 / False 70 / DK 12. Appendix Table 7-9 reports % correct only; 'don't know' and refusals are counted as incorrect, so source_wrong = 100 - correct includes DK. No separate DK split published in this table. CAVEAT: Pew's reprint of GSS 2012 gives % correct 1-2 points below NSF's own 2012 column for some items (continents 81 vs 83, radioactivity 70 vs 72, lasers 45 vs 47), so use the split only as approximate; 'our value = 2012' refers to NSF's Appendix Table 7-9 column."
+ },
+ {
+  "id": "NSF_electrons",
+  "ours_wrong": 0.47,
+  "ours_right": 0.53,
+  "source_wrong": 0.52,
+  "source_right": 0.48,
+  "source_other": {
+   "dont_know": "included in source_wrong; not separately published in this table"
+  },
+  "question_wording": "Electrons are smaller than atoms. (True)",
+  "population": "U.S. adults, General Social Survey 2016 (n=1,390), reported in NSB Science & Engineering Indicators 2018, Appendix Table 7-9",
+  "year": 2016,
+  "url": "https://ncses.nsf.gov/statistics/2018/nsb20181/assets/404/science-and-technology-public-attitudes-and-understanding_atables.pdf",
+  "verdict": "WRONG",
+  "note": "2016 correct = 48; our 0.53 is the 2012 value. The survey never states 'Electrons are larger than atoms'; wrong answerers said 'False' or DK. GSS 2012 split per Pew topline https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf: True 53 / False 20 / DK 27, i.e. only ~20% actively endorsed the false version. Appendix Table 7-9 reports % correct only; 'don't know' and refusals are counted as incorrect, so source_wrong = 100 - correct includes DK. No separate DK split published in this table. CAVEAT: Pew's reprint of GSS 2012 gives % correct 1-2 points below NSF's own 2012 column for some items (continents 81 vs 83, radioactivity 70 vs 72, lasers 45 vs 47), so use the split only as approximate; 'our value = 2012' refers to NSF's Appendix Table 7-9 column."
+ },
+ {
+  "id": "NSF_lasers",
+  "ours_wrong": 0.53,
+  "ours_right": 0.47,
+  "source_wrong": 0.55,
+  "source_right": 0.45,
+  "source_other": {
+   "dont_know": "included in source_wrong; not separately published in this table"
+  },
+  "question_wording": "Lasers work by focusing sound waves. (False)",
+  "population": "U.S. adults, General Social Survey 2016 (n=1,390), reported in NSB Science & Engineering Indicators 2018, Appendix Table 7-9",
+  "year": 2016,
+  "url": "https://ncses.nsf.gov/statistics/2018/nsb20181/assets/404/science-and-technology-public-attitudes-and-understanding_atables.pdf",
+  "verdict": "WRONG",
+  "note": "2016 correct = 45; our 0.47 is the 2012 value. GSS 2012 split per Pew topline https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf: True (myth) 24 / False 45 / DK 31, so only ~24% actively endorsed the false version. Appendix Table 7-9 reports % correct only; 'don't know' and refusals are counted as incorrect, so source_wrong = 100 - correct includes DK. No separate DK split published in this table. CAVEAT: Pew's reprint of GSS 2012 gives % correct 1-2 points below NSF's own 2012 column for some items (continents 81 vs 83, radioactivity 70 vs 72, lasers 45 vs 47), so use the split only as approximate; 'our value = 2012' refers to NSF's Appendix Table 7-9 column."
+ },
+ {
+  "id": "NSF_big_bang",
+  "ours_wrong": 0.61,
+  "ours_right": 0.39,
+  "source_wrong": 0.61,
+  "source_right": 0.39,
+  "source_other": {
+   "dont_know": "included in source_wrong; not separately published in this table"
+  },
+  "question_wording": "The universe began with a huge explosion. (True)",
+  "population": "U.S. adults, General Social Survey 2016 (n=1,390), reported in NSB Science & Engineering Indicators 2018, Appendix Table 7-9",
+  "year": 2016,
+  "url": "https://ncses.nsf.gov/statistics/2018/nsb20181/assets/404/science-and-technology-public-attitudes-and-understanding_atables.pdf",
+  "verdict": "NOT COMPARABLE",
+  "note": "Numbers match 2016 (39% correct). But the survey never offers 'The universe has existed forever without a beginning'; wrong = answered False or DK to the explosion statement. SEI notes this item (and evolution) was asked on a split ballot in some years and behaves differently from the rest of the scale (religious-belief confound). Appendix Table 7-9 reports % correct only; 'don't know' and refusals are counted as incorrect, so source_wrong = 100 - correct includes DK. No separate DK split published in this table."
+ },
+ {
+  "id": "NSF_antibiotics",
+  "ours_wrong": 0.49,
+  "ours_right": 0.51,
+  "source_wrong": 0.49,
+  "source_right": 0.51,
+  "source_other": {
+   "dont_know": "included in source_wrong; not separately published in this table"
+  },
+  "question_wording": "Antibiotics kill viruses as well as bacteria. (False)",
+  "population": "U.S. adults, General Social Survey 2016 (n=1,390), reported in NSB Science & Engineering Indicators 2018, Appendix Table 7-9",
+  "year": 2016,
+  "url": "https://ncses.nsf.gov/statistics/2018/nsb20181/assets/404/science-and-technology-public-attitudes-and-understanding_atables.pdf",
+  "verdict": "CONFIRMED",
+  "note": "2016 correct = 51 (also 2012). Wrong 0.49 includes DK. Our wording 'effective against' vs survey 'kill' is close. Appendix Table 7-9 reports % correct only; 'don't know' and refusals are counted as incorrect, so source_wrong = 100 - correct includes DK. No separate DK split published in this table."
+ },
+ {
+  "id": "NSF_sex_gene",
+  "ours_wrong": 0.37,
+  "ours_right": 0.63,
+  "source_wrong": 0.41,
+  "source_right": 0.59,
+  "source_other": {
+   "dont_know": "included in source_wrong; not separately published in this table"
+  },
+  "question_wording": "It is the father's gene that decides whether the baby is a boy or a girl. (True)",
+  "population": "U.S. adults, General Social Survey 2016 (n=1,390), reported in NSB Science & Engineering Indicators 2018, Appendix Table 7-9",
+  "year": 2016,
+  "url": "https://ncses.nsf.gov/statistics/2018/nsb20181/assets/404/science-and-technology-public-attitudes-and-understanding_atables.pdf",
+  "verdict": "WRONG",
+  "note": "2016 correct = 59; our 0.63 is the 2012 value. STATEMENT NOTE: the 'mother's gene' (False) version was asked only in 2008 on a split ballot (n=515; 72% correct). The trend item is the father's-gene statement. Appendix Table 7-9 reports % correct only; 'don't know' and refusals are counted as incorrect, so source_wrong = 100 - correct includes DK. No separate DK split published in this table."
+ },
+ {
+  "id": "NSF_evolution",
+  "ours_wrong": 0.48,
+  "ours_right": 0.52,
+  "source_wrong": 0.48,
+  "source_right": 0.52,
+  "source_other": {
+   "dont_know": "included in source_wrong; not separately published in this table"
+  },
+  "question_wording": "Human beings, as we know them today, developed from earlier species of animals. (True)",
+  "population": "U.S. adults, General Social Survey 2016 (n=1,390), reported in NSB Science & Engineering Indicators 2018, Appendix Table 7-9",
+  "year": 2016,
+  "url": "https://ncses.nsf.gov/statistics/2018/nsb20181/assets/404/science-and-technology-public-attitudes-and-understanding_atables.pdf",
+  "verdict": "CONFIRMED",
+  "note": "2016 correct = 52 (2012 = 48). Wrong 0.48 includes DK. Our true statement adds 'over millions of years', not in the survey. Item is religiously confounded per SEI. Appendix Table 7-9 reports % correct only; 'don't know' and refusals are counted as incorrect, so source_wrong = 100 - correct includes DK. No separate DK split published in this table."
+ },
+ {
+  "id": "Pew_seasons",
+  "ours_wrong": 0.37,
+  "ours_right": 0.63,
+  "source_wrong": 0.11,
+  "source_right": 0.63,
+  "source_other": {
+   "speed_earth_rotates_around_sun": 0.07,
+   "changes_in_energy_from_sun": 0.04,
+   "not_sure": 0.15,
+   "no_answer": 0.01,
+   "net_incorrect_notsure_noanswer": 0.37
+  },
+  "question_wording": "What is the main cause of seasons on the Earth? (The tilt of the Earth's axis in relation to the sun [correct] / The distance between the Earth and the sun / The speed that the Earth rotates around the sun / Changes in the amount of energy coming from the sun / Not sure)",
+  "population": "Pew American Trends Panel Wave 42, 4,464 U.S. adults, Jan 7-21, 2019",
+  "year": 2019,
+  "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/03/PS_2019.03.28_science-knowledge_TOPLINE.pdf",
+  "verdict": "NOT COMPARABLE",
+  "note": "Multiple choice. Our 0.37 is the NET incorrect/not sure/no answer; only 11% chose 'distance', our false statement. Survey dates are Jan 2019, not Sept 2019."
+ },
+ {
+  "id": "Pew_lightyear",
+  "ours_wrong": 0.28,
+  "ours_right": 0.72,
+  "source_wrong": 0.04,
+  "source_right": 0.72,
+  "source_other": {
+   "time": 0.22,
+   "weight": 0.01,
+   "no_answer": 0.01,
+   "net_incorrect_noanswer": 0.28
+  },
+  "question_wording": "What does a light-year measure? Is it... (We'd like your best guess) (Distance [correct] / Brightness / Time / Weight)",
+  "population": "Pew American Trends Panel Wave 6, 3,278 U.S. adults, Aug 11-Sep 3, 2014 (published Sept 2015)",
+  "year": 2014,
+  "url": "https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf",
+  "verdict": "NOT COMPARABLE",
+  "note": "NOT in the 2019 Pew quiz; it is from the 2014 survey (2015 report). Respondents were pushed to guess (no 'not sure'). Only 4% chose 'brightness', our false option; the most common wrong answer was 'time' (22%)."
+ },
+ {
+  "id": "Pew_atmosphere",
+  "ours_wrong": 0.41,
+  "ours_right": 0.59,
+  "source_wrong": 0.36,
+  "source_right": 0.2,
+  "source_other": {
+   "hydrogen": 0.14,
+   "carbon_dioxide": 0.19,
+   "dont_know_refused": 0.11
+  },
+  "question_wording": "Which gas makes up most of the Earth's atmosphere? (Hydrogen / Nitrogen [correct] / Carbon dioxide / Oxygen)",
+  "population": "Pew Research Center / Smithsonian Magazine phone survey of U.S. adults, Mar 7-10, 2013 (reproduced in Pew 2015 topline)",
+  "year": 2013,
+  "url": "https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf",
+  "verdict": "WRONG",
+  "note": "NOT in the 2019 quiz. Correct values: nitrogen (right) 20%, oxygen (our false option) 36%. Our 0.59 correct is roughly triple the real figure."
+ },
+ {
+  "id": "Pew_boiling",
+  "ours_wrong": 0.66,
+  "ours_right": 0.34,
+  "source_wrong": 0.26,
+  "source_right": 0.34,
+  "source_other": {
+   "same_temperature_in_both": 0.39,
+   "no_answer": 0.01,
+   "net_incorrect_noanswer": 0.66
+  },
+  "question_wording": "Denver, CO is a higher altitude than is Los Angeles, CA. Which of these statements is correct? (Water boils at a lower temperature in Denver than Los Angeles [correct] / ...higher temperature in Denver... / ...same temperature in both...)",
+  "population": "Pew American Trends Panel Wave 6, 3,278 U.S. adults, Aug 11-Sep 3, 2014 (published Sept 2015)",
+  "year": 2014,
+  "url": "https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf",
+  "verdict": "NOT COMPARABLE",
+  "note": "NOT in the 2019 quiz; from the 2014 survey. Our 0.66 is the NET incorrect; only 26% chose 'higher' (our false statement); 39% chose 'same'."
+ },
+ {
+  "id": "Pew_fission",
+  "ours_wrong": 0.67,
+  "ours_right": 0.33,
+  "source_wrong": null,
+  "source_right": null,
+  "source_other": null,
+  "question_wording": null,
+  "population": "Pew 2019 (ATP W42, n=4,464)",
+  "year": 2019,
+  "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/03/PS_2019.03.28_science-knowledge_TOPLINE.pdf",
+  "verdict": "NOT FOUND",
+  "note": "No such question in the Pew 2019 quiz (11 items: fossil fuels, control group, genetic engineering, seasons, temperature graph, hypothesis, incubation, deforestation, antacids, antibiotics, speed). Also absent from the Pew 2014/2013/2009 items in the 2015 topline (https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf); closest is 'which element is needed for nuclear energy' (uranium 82%), which is not about fission vs fusion. Values appear invented."
+ },
+ {
+  "id": "Pew_redshift",
+  "ours_wrong": 0.64,
+  "ours_right": 0.36,
+  "source_wrong": null,
+  "source_right": null,
+  "source_other": null,
+  "question_wording": null,
+  "population": "Pew 2019 (ATP W42, n=4,464)",
+  "year": 2019,
+  "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/03/PS_2019.03.28_science-knowledge_TOPLINE.pdf",
+  "verdict": "NOT FOUND",
+  "note": "No such question in the Pew 2019 quiz (11 items: fossil fuels, control group, genetic engineering, seasons, temperature graph, hypothesis, incubation, deforestation, antacids, antibiotics, speed). Also absent from the Pew 2014/2013/2009 items in the 2015 topline (https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf); closest is 'which element is needed for nuclear energy' (uranium 82%), which is not about fission vs fusion. Values appear invented."
+ },
+ {
+  "id": "Neuro_10pct",
+  "ours_wrong": 0.65,
+  "ours_right": 0.35,
+  "source_wrong": {
+   "UK": 0.48,
+   "NL": 0.46,
+   "pooled_approx": 0.471
+  },
+  "source_right": {
+   "UK": 0.26,
+   "NL": 0.42,
+   "pooled_approx": 0.329
+  },
+  "source_other": {
+   "dont_know_UK": 0.26,
+   "dont_know_NL": 0.12
+  },
+  "question_wording": "We only use 10% of our brain.",
+  "population": "Teachers: UK n=137 (Dorset), NL n=105 (Amsterdam region); Dekker, Lee, Howard-Jones & Jolles, Frontiers in Psychology 2012, Table 1",
+  "year": 2012,
+  "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2012.00429/full",
+  "verdict": "WRONG",
+  "note": "Correct: incorrect (myth) UK 48% / NL 46%; correct UK 26% / NL 42%. Population is teachers, not the general public. pooled_approx is computed here as n-weighted mean of UK and NL (137/105), not a published figure."
+ },
+ {
+  "id": "Neuro_learning_styles",
+  "ours_wrong": 0.82,
+  "ours_right": 0.18,
+  "source_wrong": {
+   "UK": 0.93,
+   "NL": 0.96,
+   "pooled_approx": 0.943
+  },
+  "source_right": {
+   "UK": 0.04,
+   "NL": 0.03,
+   "pooled_approx": 0.036
+  },
+  "source_other": {
+   "dont_know_UK": 0.03,
+   "dont_know_NL": 0.01
+  },
+  "question_wording": "Individuals learn better when they receive information in their preferred learning style (e.g., auditory, visual, kinesthetic).",
+  "population": "Teachers: UK n=137 (Dorset), NL n=105 (Amsterdam region); Dekker, Lee, Howard-Jones & Jolles, Frontiers in Psychology 2012, Table 1",
+  "year": 2012,
+  "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2012.00429/full",
+  "verdict": "WRONG",
+  "note": "Correct: myth endorsed by UK 93% / NL 96%; only 3-4% correct. Population is teachers, not the general public. pooled_approx is computed here as n-weighted mean of UK and NL (137/105), not a published figure."
+ },
+ {
+  "id": "Neuro_left_right",
+  "ours_wrong": 0.68,
+  "ours_right": 0.32,
+  "source_wrong": {
+   "UK": 0.91,
+   "NL": 0.86,
+   "pooled_approx": 0.888
+  },
+  "source_right": {
+   "UK": 0.03,
+   "NL": 0.04,
+   "pooled_approx": 0.034
+  },
+  "source_other": {
+   "dont_know_UK": 0.06,
+   "dont_know_NL": 0.11
+  },
+  "question_wording": "Differences in hemispheric dominance (left brain, right brain) can help explain individual differences amongst learners.",
+  "population": "Teachers: UK n=137 (Dorset), NL n=105 (Amsterdam region); Dekker, Lee, Howard-Jones & Jolles, Frontiers in Psychology 2012, Table 1",
+  "year": 2012,
+  "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2012.00429/full",
+  "verdict": "WRONG",
+  "note": "Correct: UK 91% / NL 86% endorse. Statement differs from ours ('some people are left-brained...'), and our true statement is a different claim. Population is teachers, not the general public. pooled_approx is computed here as n-weighted mean of UK and NL (137/105), not a published figure."
+ },
+ {
+  "id": "Neuro_sugar",
+  "ours_wrong": 0.53,
+  "ours_right": 0.47,
+  "source_wrong": {
+   "UK": 0.57,
+   "NL": 0.55,
+   "pooled_approx": 0.561
+  },
+  "source_right": {
+   "UK": 0.24,
+   "NL": 0.24,
+   "pooled_approx": 0.24
+  },
+  "source_other": {
+   "dont_know_UK": 0.2,
+   "dont_know_NL": 0.21
+  },
+  "question_wording": "Children are less attentive after consuming sugary drinks, and/or snacks.",
+  "population": "Teachers: UK n=137 (Dorset), NL n=105 (Amsterdam region); Dekker, Lee, Howard-Jones & Jolles, Frontiers in Psychology 2012, Table 1",
+  "year": 2012,
+  "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2012.00429/full",
+  "verdict": "WRONG",
+  "note": "Correct: UK 57% / NL 55% endorse, 24% correct, ~20% DK. Survey says 'less attentive', not 'hyperactive'; our 0.47 'right' ignores the ~20% DK. Population is teachers, not the general public. pooled_approx is computed here as n-weighted mean of UK and NL (137/105), not a published figure."
+ },
+ {
+  "id": "Health_knuckles",
+  "ours_wrong": 0.74,
+  "ours_right": 0.26,
+  "source_wrong": null,
+  "source_right": null,
+  "source_other": null,
+  "question_wording": null,
+  "population": "deWeber, Olszewski & Ortolano 2011 (J Am Board Fam Med 24(2):169-174): 215 adults aged 50-89, military health system",
+  "year": 2011,
+  "url": "https://www.jabfm.org/content/24/2/169",
+  "verdict": "NOT FOUND",
+  "note": "DeWeber 2011 measures knuckle-cracking habit (20% crack) vs hand OA; it reports NO prevalence of the belief that cracking causes arthritis. Only population figure found: a commercial OnePoll survey of 2,000 people for Probiogen (Oct 2019), 42% believe it - non-probability, sponsor-run, no topline: https://uk.news.yahoo.com/research-reveals-most-common-wives-191100964.html"
+ },
+ {
+  "id": "Hist_napoleon",
+  "ours_wrong": 0.47,
+  "ours_right": 0.53,
+  "source_wrong": null,
+  "source_right": null,
+  "source_other": null,
+  "question_wording": null,
+  "population": null,
+  "year": null,
+  "url": null,
+  "verdict": "NOT FOUND",
+  "note": "Source listed as 'Various'/'Historical'. Searches found no population survey reporting a prevalence for this belief (only listicles/myth-debunking articles). Values appear invented."
+ },
+ {
+  "id": "Hist_columbus",
+  "ours_wrong": 0.56,
+  "ours_right": 0.44,
+  "source_wrong": null,
+  "source_right": null,
+  "source_other": null,
+  "question_wording": null,
+  "population": null,
+  "year": null,
+  "url": null,
+  "verdict": "NOT FOUND",
+  "note": "Source listed as 'Various'/'Historical'. Searches found no population survey reporting a prevalence for this belief (only listicles/myth-debunking articles). Values appear invented. A 2018 YouGov poll measures belief that the Earth itself is flat (2%), which is a different question."
+ },
+ {
+  "id": "Hist_vikings",
+  "ours_wrong": 0.4,
+  "ours_right": 0.6,
+  "source_wrong": null,
+  "source_right": null,
+  "source_other": null,
+  "question_wording": null,
+  "population": null,
+  "year": null,
+  "url": null,
+  "verdict": "NOT FOUND",
+  "note": "Source listed as 'Various'/'Historical'. Searches found no population survey reporting a prevalence for this belief (only listicles/myth-debunking articles). Values appear invented."
+ },
+ {
+  "id": "Hist_einstein",
+  "ours_wrong": 0.35,
+  "ours_right": 0.65,
+  "source_wrong": null,
+  "source_right": null,
+  "source_other": null,
+  "question_wording": null,
+  "population": null,
+  "year": null,
+  "url": null,
+  "verdict": "NOT FOUND",
+  "note": "Source listed as 'Various'/'Historical'. Searches found no population survey reporting a prevalence for this belief (only listicles/myth-debunking articles). Values appear invented."
+ },
+ {
+  "id": "Pew_sound",
+  "ours_wrong": 0.43,
+  "ours_right": 0.57,
+  "source_wrong": null,
+  "source_right": null,
+  "source_other": null,
+  "question_wording": null,
+  "population": "Pew 2019 (ATP W42, n=4,464)",
+  "year": 2019,
+  "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/03/PS_2019.03.28_science-knowledge_TOPLINE.pdf",
+  "verdict": "NOT FOUND",
+  "note": "No such question in the Pew 2019 quiz (11 items: fossil fuels, control group, genetic engineering, seasons, temperature graph, hypothesis, incubation, deforestation, antacids, antibiotics, speed). Also absent from the Pew 2014/2013/2009 items in the 2015 topline (https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf); closest is 'which element is needed for nuclear energy' (uranium 82%), which is not about fission vs fusion. Values appear invented."
+ },
+ {
+  "id": "Hist_wall",
+  "ours_wrong": 0.52,
+  "ours_right": 0.48,
+  "source_wrong": null,
+  "source_right": null,
+  "source_other": null,
+  "question_wording": null,
+  "population": null,
+  "year": null,
+  "url": null,
+  "verdict": "NOT FOUND",
+  "note": "Source listed as 'Various'/'Historical'. Searches found no population survey reporting a prevalence for this belief (only listicles/myth-debunking articles). Values appear invented."
+ }
+]

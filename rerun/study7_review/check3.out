@@ -1,0 +1,45 @@
+== alternative nulls (sign-flip of item h pattern / item-shuffle of h rows / per-item reversal), primary template
+study7 160m  beta=  0.70 p_signflip=0.2865 p_itemshuffle=0.2930 p_reverse=0.3326
+study7 410m  beta= -3.25 p_signflip=0.0038 p_itemshuffle=0.0087 p_reverse=0.0062
+study7 1b    beta=  0.18 p_signflip=0.9264 p_itemshuffle=0.9109 p_reverse=0.9328
+study7 1.4b  beta=  0.82 p_signflip=0.6341 p_itemshuffle=0.6119 p_reverse=0.6767
+study7 2.8b  beta=  0.35 p_signflip=0.8159 p_itemshuffle=0.8442 p_reverse=0.8261
+study7 6.9b  beta=  0.94 p_signflip=0.5296 p_itemshuffle=0.6249 p_reverse=0.6122
+study7 12b   beta=  1.85 p_signflip=0.2228 p_itemshuffle=0.3254 p_reverse=0.2840
+study6 health36 12b {'beta': 1.6506505053446685, 'n_items': 36, 'p_perm': 0.0438956104389561, 'boot95': [-1.0273608303230015, 4.022143837460013]} alt: (1.6506505053446685, np.float64(0.1090890910908909), np.float64(0.21697830216978303), np.float64(0.16478352164783522))
+study6 neg same35 12b {'beta': 1.1869090326845564, 'n_items': 35, 'p_perm': 0.1501849815018498, 'boot95': [-1.4526493301337853, 3.474891552874474]}
+12b beta(Lf) test {'beta': -0.26797068333867247, 'n_items': 35, 'p_perm': 0.7371262873712628, 'boot95': [-2.97688824542855, 2.114037739387357]}
+12b beta(Lt7) test {'beta': -2.1161053744968776, 'n_items': 35, 'p_perm': 0.010198980101989802, 'boot95': [-4.83884183581932, 0.9175694204013307]}
+== LOO
+410m full -3.246 LOO range -3.85 -2.3
+  lowest: [('3N', -3.85), ('3AR', -3.77), ('3AU', -3.71), ('3AH', -3.5)]  highest: [('3E', -3.04), ('3C', -2.96), ('3AI', -2.87), ('3AB', -2.3)]
+  top +contrib: [('3N', np.float64(0.45)), ('3AR', np.float64(0.4)), ('3AH', np.float64(0.21)), ('3AU', np.float64(0.08)), ('3AG', np.float64(0.07))]
+  top -contrib: [('3AB', np.float64(-1.18)), ('3AI', np.float64(-0.5)), ('3C', np.float64(-0.33)), ('3E', np.float64(-0.29)), ('3K', np.float64(-0.29))]
+  drop 1 most neg -> -2.30; drop 1 most pos -> -3.85
+  drop 2 most neg -> -1.86; drop 2 most pos -> -4.39
+  drop 3 most neg -> -1.48; drop 3 most pos -> -4.68
+12b full 1.848 LOO range 1.08 2.46
+  lowest: [('3E', 1.08), ('3AB', 1.17), ('3AU', 1.29), ('3L', 1.29)]  highest: [('3AQ', 2.34), ('3P', 2.38), ('3Z', 2.42), ('3AT', 2.46)]
+  top +contrib: [('3AB', np.float64(0.79)), ('3E', np.float64(0.78)), ('3AU', np.float64(0.67)), ('3L', np.float64(0.57)), ('3R', np.float64(0.47))]
+  top -contrib: [('3AT', np.float64(-0.5)), ('3Z', np.float64(-0.43)), ('3AQ', np.float64(-0.4)), ('3P', np.float64(-0.38)), ('3AF', np.float64(-0.36))]
+  drop 1 most neg -> 2.46; drop 1 most pos -> 1.17
+  drop 2 most neg -> 3.14; drop 2 most pos -> 0.34
+  drop 3 most neg -> 3.64; drop 3 most pos -> -0.54
+== cross-size correlation of demeaned D patterns (study7 primary)
+        160m   410m     1b   1.4b   2.8b   6.9b    12b
+  160m  1.00  -0.02   0.10  -0.02   0.20   0.32   0.12
+  410m -0.02   1.00   0.21   0.17   0.19  -0.15  -0.03
+    1b  0.10   0.21   1.00   0.57   0.17   0.23   0.21
+  1.4b -0.02   0.17   0.57   1.00   0.32   0.40   0.28
+  2.8b  0.20   0.19   0.17   0.32   1.00   0.51   0.30
+  6.9b  0.32  -0.15   0.23   0.40   0.51   1.00   0.47
+   12b  0.12  -0.03   0.21   0.28   0.30   0.47   1.00
+== D-pattern variance by size (sd of demeaned D), and token counts
+160m 0.302
+410m 0.504
+1b 0.62
+1.4b 0.625
+2.8b 0.697
+6.9b 0.762
+12b 0.752
+mean tokens false 8.714285714285714 true7 14.971428571428572 true6 12.771428571428572

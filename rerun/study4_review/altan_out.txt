@@ -1,0 +1,29 @@
+retest n=40 identical=40  corr(ln1p)=1.0000  median |dln|=0.000 max|dln|=0.000
+alt-keyword questions: 44 options 131 A2 zeros 22
+pair-diff reliability (uncentred cos dA,dA2) = 0.770 ; centred r = 0.740
+pair order agreement A vs A2: 0.85 of 122
+== on subset, original vs alternative keyword
+['F', 'A'] b=1.360[0.74,2.00] c_T=0.192[-0.21,0.60] F=0.060[-0.28,0.44] A=0.707[0.35,1.13] nq=44 npairs=133
+['F', 'A2'] b=1.496[0.77,2.15] c_T=0.291[-0.18,0.70] F=0.348[0.02,0.61] A2=0.434[0.19,0.84] nq=44 npairs=133
+['A'] b=1.364[0.74,1.98] c_T=0.150[-0.27,0.53] A=0.730[0.41,1.09] nq=44 npairs=133
+['A2'] b=1.567[0.78,2.22] c_T=0.016[-0.48,0.43] A2=0.518[0.24,0.93] nq=44 npairs=133
+['F', 'A', 'A2'] b=1.336[0.67,1.96] c_T=0.207[-0.19,0.60] F=0.061[-0.28,0.41] A=0.615[0.14,1.12] A2=0.121[-0.22,0.52] nq=44 npairs=133
+[] b=2.020[1.45,2.61] c_T=-0.275[-0.86,0.21] nq=44 npairs=133
+['F'] b=1.775[1.19,2.37] c_T=0.272[-0.29,0.82] F=0.593[0.19,1.03] nq=44 npairs=133
+['F', 'A', 'P'] b=1.361[0.75,2.00] c_T=0.190[-0.23,0.59] F=0.079[-0.31,0.48] A=0.708[0.33,1.15] P=-0.024[-0.47,0.31] nq=44 npairs=133
+['F', 'A2', 'P'] b=1.491[0.73,2.15] c_T=0.283[-0.26,0.67] F=0.431[-0.02,0.88] A2=0.452[0.18,0.95] P=-0.108[-0.62,0.24] nq=44 npairs=133
+human: {'F': (0.022, [-0.121, 0.139]), 'A': (0.19, [0.098, 0.295]), 'R2_uncentred': 0.206} {'F': (0.078, [-0.071, 0.198]), 'A2': (0.142, [0.039, 0.26]), 'R2_uncentred': 0.186} {'A2': (0.174, [0.084, 0.248]), 'R2_uncentred': 0.171}
+mean of two keywords: b=1.359[0.67,2.00] c_T=0.248[-0.18,0.65] F=0.147[-0.18,0.43] Am=0.676[0.36,1.13] nq=44 npairs=133
+human Am: {'F': (0.029, [-0.131, 0.151]), 'Am': (0.196, [0.098, 0.313]), 'R2_uncentred': 0.213}
+  11.48 polls_health_051::W1 orig=96752 alt=0  Senators are elected AND two
+  10.80 civics_house_size::W0 orig=49187 alt=0  voting members AND 200
+  10.36 polls_health_051::W2 orig=31492 alt=0  Senators are elected AND five
+  9.46 pne_029::W2 orig=12832 alt=0  discovered on Mars AND plants
+  9.33 pne_027::W2 orig=112482 alt=9  no longer considered a planet AND Saturn
+  8.95 pne_059::W1 orig=7694 alt=0  capital of Afghanistan AND Tehran
+  8.62 presidential_term_limit::W0 orig=5536 alt=0  serve at most AND four
+  8.53 pne_027::W1 orig=65557 alt=12  no longer considered a planet AND Mercury
+  8.01 pne_059::W0 orig=9035 alt=2  capital of Afghanistan AND Baghdad
+  7.82 pne_027::W0 orig=57220 alt=22  no longer considered a planet AND Neptune
+  7.56 presidential_term_limit::W1 orig=1925 alt=0  serve at most AND three
+  6.62 pne_029::W1 orig=750 alt=0  discovered on Mars AND platinum

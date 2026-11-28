@@ -1,0 +1,857 @@
+{
+ "alt::civics_first_president::W0": {
+  "q": "first President of the United States AND Abraham Lincoln",
+  "count": 21,
+  "approx": false
+ },
+ "alt::civics_first_president::W1": {
+  "q": "first President of the United States AND Thomas Jefferson",
+  "count": 55,
+  "approx": false
+ },
+ "alt::civics_first_president::W2": {
+  "q": "first President of the United States AND John Adams",
+  "count": 46,
+  "approx": false
+ },
+ "alt::civics_who_vetoes::W0": {
+  "q": "veto AND Speaker of the House",
+  "count": 494,
+  "approx": true
+ },
+ "alt::civics_who_vetoes::W1": {
+  "q": "veto AND Vice President",
+  "count": 906,
+  "approx": true
+ },
+ "alt::civics_who_vetoes::W2": {
+  "q": "veto AND President Pro Tempore",
+  "count": 73,
+  "approx": true
+ },
+ "alt::civics_declaration_author::W0": {
+  "q": "wrote the Declaration AND George Washington",
+  "count": 84,
+  "approx": false
+ },
+ "alt::civics_declaration_author::W1": {
+  "q": "wrote the Declaration AND James Madison",
+  "count": 48,
+  "approx": false
+ },
+ "alt::civics_declaration_author::W2": {
+  "q": "wrote the Declaration AND Abraham Lincoln",
+  "count": 25,
+  "approx": false
+ },
+ "alt::civics_signs_bills::W0": {
+  "q": "signs bills AND Chief Justice of the Supreme Court",
+  "count": 0,
+  "approx": false
+ },
+ "alt::civics_signs_bills::W1": {
+  "q": "signs bills AND Secretary of State",
+  "count": 0,
+  "approx": true
+ },
+ "alt::civics_signs_bills::W2": {
+  "q": "signs bills AND Vice President",
+  "count": 0,
+  "approx": true
+ },
+ "alt::civics_house_size::W0": {
+  "q": "voting members AND 200",
+  "count": 0,
+  "approx": true
+ },
+ "alt::civics_house_size::W1": {
+  "q": "voting members AND 441",
+  "count": 0,
+  "approx": true
+ },
+ "alt::civics_house_size::W2": {
+  "q": "voting members AND 100",
+  "count": 218,
+  "approx": true
+ },
+ "alt::civics_civil_rights_movement::W0": {
+  "q": "discrimination AND women's suffrage",
+  "count": 196,
+  "approx": true
+ },
+ "alt::civics_civil_rights_movement::W1": {
+  "q": "discrimination AND conservation",
+  "count": 713,
+  "approx": true
+ },
+ "alt::civics_civil_rights_movement::W2": {
+  "q": "discrimination AND prohibition",
+  "count": 41505,
+  "approx": true
+ },
+ "alt::presidential_term_limit::W0": {
+  "q": "serve at most AND four",
+  "count": 0,
+  "approx": true
+ },
+ "alt::presidential_term_limit::W1": {
+  "q": "serve at most AND three",
+  "count": 0,
+  "approx": true
+ },
+ "alt::pne_001::W0": {
+  "q": "coal AND renewable resources",
+  "count": 116,
+  "approx": true
+ },
+ "alt::pne_001::W1": {
+  "q": "coal AND biofuels",
+  "count": 984,
+  "approx": true
+ },
+ "alt::pne_001::W2": {
+  "q": "coal AND geothermal resources",
+  "count": 0,
+  "approx": true
+ },
+ "alt::pne_005::W0": {
+  "q": "explanation AND observation",
+  "count": 69614,
+  "approx": true
+ },
+ "alt::pne_005::W1": {
+  "q": "explanation AND conclusion",
+  "count": 65383,
+  "approx": true
+ },
+ "alt::pne_005::W2": {
+  "q": "explanation AND experiment",
+  "count": 89293,
+  "approx": true
+ },
+ "alt::pne_008::W0": {
+  "q": "antacid AND neutral",
+  "count": 1100,
+  "approx": true
+ },
+ "alt::pne_008::W1": {
+  "q": "antacid AND acids",
+  "count": 225,
+  "approx": true
+ },
+ "alt::pne_008::W2": {
+  "q": "antacid AND isotopes",
+  "count": 0,
+  "approx": false
+ },
+ "alt::pne_011::W0": {
+  "q": "tail of gas and dust AND asteroid",
+  "count": 10,
+  "approx": true
+ },
+ "alt::pne_011::W1": {
+  "q": "tail of gas and dust AND star",
+  "count": 0,
+  "approx": true
+ },
+ "alt::pne_012::W0": {
+  "q": "cell phone AND sound waves",
+  "count": 106,
+  "approx": true
+ },
+ "alt::pne_012::W1": {
+  "q": "cell phone AND light waves",
+  "count": 18,
+  "approx": true
+ },
+ "alt::pne_012::W2": {
+  "q": "cell phone AND gravity waves",
+  "count": 0,
+  "approx": true
+ },
+ "alt::pne_014::W0": {
+  "q": "light year AND time",
+  "count": 0,
+  "approx": true
+ },
+ "alt::pne_014::W1": {
+  "q": "light year AND brightness",
+  "count": 58,
+  "approx": true
+ },
+ "alt::pne_014::W2": {
+  "q": "light year AND weight",
+  "count": 114,
+  "approx": true
+ },
+ "alt::pne_016::W0": {
+  "q": "sound wave AND frequency",
+  "count": 10846,
+  "approx": true
+ },
+ "alt::pne_016::W1": {
+  "q": "sound wave AND wavelength",
+  "count": 1090,
+  "approx": true
+ },
+ "alt::pne_016::W2": {
+  "q": "sound wave AND velocity",
+  "count": 3093,
+  "approx": true
+ },
+ "alt::pne_017::W0": {
+  "q": "nuclear energy AND nitrogen",
+  "count": 367,
+  "approx": true
+ },
+ "alt::pne_017::W1": {
+  "q": "nuclear energy AND sodium chloride",
+  "count": 4,
+  "approx": false
+ },
+ "alt::pne_017::W2": {
+  "q": "nuclear energy AND carbon dioxide",
+  "count": 1329,
+  "approx": true
+ },
+ "alt::pne_018::W0": {
+  "q": "polio AND Marie Curie",
+  "count": 24,
+  "approx": false
+ },
+ "alt::pne_018::W1": {
+  "q": "polio AND Isaac Newton",
+  "count": 6,
+  "approx": false
+ },
+ "alt::pne_018::W2": {
+  "q": "polio AND Albert Einstein",
+  "count": 75,
+  "approx": false
+ },
+ "alt::pne_019::W0": {
+  "q": "positions of stars AND astronomy",
+  "count": 73,
+  "approx": false
+ },
+ "alt::pne_019::W1": {
+  "q": "positions of stars AND alchemy",
+  "count": 2,
+  "approx": false
+ },
+ "alt::pne_019::W2": {
+  "q": "positions of stars AND meteorology",
+  "count": 2,
+  "approx": false
+ },
+ "alt::pne_020::W0": {
+  "q": "Nanotechnology AND hot",
+  "count": 99,
+  "approx": true
+ },
+ "alt::pne_020::W1": {
+  "q": "Nanotechnology AND large",
+  "count": 466,
+  "approx": true
+ },
+ "alt::pne_020::W2": {
+  "q": "Nanotechnology AND cold",
+  "count": 25,
+  "approx": true
+ },
+ "alt::pne_023::W0": {
+  "q": "atmosphere AND hydrogen",
+  "count": 45689,
+  "approx": true
+ },
+ "alt::pne_023::W1": {
+  "q": "atmosphere AND helium",
+  "count": 35204,
+  "approx": true
+ },
+ "alt::pne_023::W2": {
+  "q": "atmosphere AND radon",
+  "count": 1638,
+  "approx": true
+ },
+ "alt::pne_024::W0": {
+  "q": "Sunscreen AND infrared",
+  "count": 7,
+  "approx": true
+ },
+ "alt::pne_024::W1": {
+  "q": "Sunscreen AND X-ray",
+  "count": 0,
+  "approx": true
+ },
+ "alt::pne_024::W2": {
+  "q": "Sunscreen AND microwave",
+  "count": 0,
+  "approx": true
+ },
+ "alt::pne_026::W0": {
+  "q": "Fracking AND coal",
+  "count": 1259,
+  "approx": true
+ },
+ "alt::pne_026::W1": {
+  "q": "Fracking AND diamonds",
+  "count": 1,
+  "approx": true
+ },
+ "alt::pne_026::W2": {
+  "q": "Fracking AND silicon",
+  "count": 0,
+  "approx": true
+ },
+ "alt::pne_027::W0": {
+  "q": "no longer considered a planet AND Neptune",
+  "count": 22,
+  "approx": false
+ },
+ "alt::pne_027::W1": {
+  "q": "no longer considered a planet AND Mercury",
+  "count": 12,
+  "approx": true
+ },
+ "alt::pne_027::W2": {
+  "q": "no longer considered a planet AND Saturn",
+  "count": 9,
+  "approx": true
+ },
+ "alt::pne_029::W0": {
+  "q": "discovered on Mars AND mold",
+  "count": 0,
+  "approx": true
+ },
+ "alt::pne_029::W1": {
+  "q": "discovered on Mars AND platinum",
+  "count": 0,
+  "approx": true
+ },
+ "alt::pne_029::W2": {
+  "q": "discovered on Mars AND plants",
+  "count": 0,
+  "approx": true
+ },
+ "alt::pne_031::W0": {
+  "q": "Gospels AND Peter",
+  "count": 2582,
+  "approx": true
+ },
+ "alt::pne_031::W1": {
+  "q": "Gospels AND Paul",
+  "count": 9661,
+  "approx": true
+ },
+ "alt::pne_031::W2": {
+  "q": "Gospels AND John",
+  "count": 696,
+  "approx": true
+ },
+ "alt::pne_035::W0": {
+  "q": "Muslim AND Jerusalem",
+  "count": 53107,
+  "approx": true
+ },
+ "alt::pne_035::W1": {
+  "q": "Muslim AND Medina",
+  "count": 30998,
+  "approx": true
+ },
+ "alt::pne_035::W2": {
+  "q": "Muslim AND Cairo",
+  "count": 18767,
+  "approx": true
+ },
+ "alt::pne_036::W0": {
+  "q": "Thai AND Hinduism",
+  "count": 569,
+  "approx": true
+ },
+ "alt::pne_036::W1": {
+  "q": "Thai AND Islam",
+  "count": 1956,
+  "approx": true
+ },
+ "alt::pne_036::W2": {
+  "q": "Thai AND Christianity",
+  "count": 241,
+  "approx": true
+ },
+ "alt::pne_036::W3": {
+  "q": "Thai AND Sikhism",
+  "count": 7,
+  "approx": true
+ },
+ "alt::pne_037::W0": {
+  "q": "Indonesian AND Hinduism",
+  "count": 987,
+  "approx": true
+ },
+ "alt::pne_037::W1": {
+  "q": "Indonesian AND Buddhism",
+  "count": 887,
+  "approx": true
+ },
+ "alt::pne_037::W2": {
+  "q": "Indonesian AND Christianity",
+  "count": 547,
+  "approx": true
+ },
+ "alt::pne_037::W3": {
+  "q": "Indonesian AND Sikhism",
+  "count": 2,
+  "approx": true
+ },
+ "alt::pne_038::W0": {
+  "q": "Ethiopian AND Islam",
+  "count": 3173,
+  "approx": true
+ },
+ "alt::pne_038::W1": {
+  "q": "Ethiopian AND Buddhism",
+  "count": 48,
+  "approx": true
+ },
+ "alt::pne_038::W2": {
+  "q": "Ethiopian AND Hinduism",
+  "count": 22,
+  "approx": false
+ },
+ "alt::pne_038::W3": {
+  "q": "Ethiopian AND Sikhism",
+  "count": 1,
+  "approx": false
+ },
+ "alt::pne_039::W0": {
+  "q": "Easter Sunday AND ascension",
+  "count": 85,
+  "approx": false
+ },
+ "alt::pne_039::W1": {
+  "q": "Easter Sunday AND crucifixion",
+  "count": 694,
+  "approx": false
+ },
+ "alt::pne_039::W2": {
+  "q": "Easter Sunday AND Last Supper",
+  "count": 163,
+  "approx": false
+ },
+ "alt::pne_044::W0": {
+  "q": "kabbalah AND Islam",
+  "count": 58,
+  "approx": true
+ },
+ "alt::pne_044::W1": {
+  "q": "kabbalah AND Hinduism",
+  "count": 25,
+  "approx": false
+ },
+ "alt::pne_044::W2": {
+  "q": "kabbalah AND Zoroastrianism",
+  "count": 1,
+  "approx": false
+ },
+ "alt::pne_046::W0": {
+  "q": "wear a turban AND Islam",
+  "count": 14,
+  "approx": true
+ },
+ "alt::pne_046::W1": {
+  "q": "wear a turban AND Hinduism",
+  "count": 6,
+  "approx": false
+ },
+ "alt::pne_046::W2": {
+  "q": "wear a turban AND Buddhism",
+  "count": 5,
+  "approx": true
+ },
+ "alt::pne_048::W0": {
+  "q": "Jewish Sabbath AND Saturday",
+  "count": 734,
+  "approx": true
+ },
+ "alt::pne_048::W1": {
+  "q": "Jewish Sabbath AND Thursday",
+  "count": 87,
+  "approx": true
+ },
+ "alt::pne_048::W2": {
+  "q": "Jewish Sabbath AND Sunday",
+  "count": 1770,
+  "approx": true
+ },
+ "alt::pne_049::W0": {
+  "q": "Jesus AND Jerusalem",
+  "count": 182970,
+  "approx": true
+ },
+ "alt::pne_049::W1": {
+  "q": "Jesus AND Bethlehem",
+  "count": 27512,
+  "approx": true
+ },
+ "alt::pne_049::W2": {
+  "q": "Jesus AND Jericho",
+  "count": 8628,
+  "approx": true
+ },
+ "alt::pne_059::W0": {
+  "q": "capital of Afghanistan AND Baghdad",
+  "count": 2,
+  "approx": true
+ },
+ "alt::pne_059::W1": {
+  "q": "capital of Afghanistan AND Tehran",
+  "count": 0,
+  "approx": true
+ },
+ "alt::pne_059::W2": {
+  "q": "capital of Afghanistan AND Kandahar",
+  "count": 55,
+  "approx": false
+ },
+ "alt::pne_060::W0": {
+  "q": "African country AND Sudan",
+  "count": 1723,
+  "approx": true
+ },
+ "alt::pne_060::W1": {
+  "q": "African country AND Kenya",
+  "count": 2190,
+  "approx": true
+ },
+ "alt::pne_060::W2": {
+  "q": "African country AND South Africa",
+  "count": 2010,
+  "approx": true
+ },
+ "alt::polls_health_038::W0": {
+  "q": "autism AND increases",
+  "count": 4478,
+  "approx": true
+ },
+ "alt::polls_health_038::W1": {
+  "q": "autism AND decreases",
+  "count": 1271,
+  "approx": true
+ },
+ "alt::polls_health_040::W0": {
+  "q": "Measles AND has no effect on",
+  "count": 1,
+  "approx": false
+ },
+ "alt::polls_health_040::W1": {
+  "q": "Measles AND decreases",
+  "count": 58,
+  "approx": true
+ },
+ "alt::polls_health_048::W0": {
+  "q": "supreme law of the land AND Declaration of Independence",
+  "count": 47,
+  "approx": false
+ },
+ "alt::polls_health_048::W1": {
+  "q": "supreme law of the land AND Emancipation Proclamation",
+  "count": 4,
+  "approx": false
+ },
+ "alt::polls_health_048::W2": {
+  "q": "supreme law of the land AND Articles of Confederation",
+  "count": 67,
+  "approx": false
+ },
+ "alt::polls_health_049::W0": {
+  "q": "ten amendments AND Declaration of Independence",
+  "count": 112,
+  "approx": false
+ },
+ "alt::polls_health_049::W1": {
+  "q": "ten amendments AND Voting Rights Act",
+  "count": 5,
+  "approx": false
+ },
+ "alt::polls_health_049::W2": {
+  "q": "ten amendments AND Magna Carta",
+  "count": 19,
+  "approx": false
+ },
+ "alt::polls_health_050::W0": {
+  "q": "American economy AND natural economy",
+  "count": 0,
+  "approx": false
+ },
+ "alt::polls_health_050::W1": {
+  "q": "American economy AND socialist economy",
+  "count": 8,
+  "approx": false
+ },
+ "alt::polls_health_050::W2": {
+  "q": "American economy AND digital economy",
+  "count": 12,
+  "approx": false
+ },
+ "alt::polls_health_051::W0": {
+  "q": "Senators are elected AND four",
+  "count": 205,
+  "approx": true
+ },
+ "alt::polls_health_051::W1": {
+  "q": "Senators are elected AND two",
+  "count": 0,
+  "approx": true
+ },
+ "alt::polls_health_051::W2": {
+  "q": "Senators are elected AND five",
+  "count": 0,
+  "approx": true
+ },
+ "alt::polls_health_054::W0": {
+  "q": "World War II AND Theodore Roosevelt",
+  "count": 801,
+  "approx": true
+ },
+ "alt::polls_health_054::W1": {
+  "q": "World War II AND Woodrow Wilson",
+  "count": 1336,
+  "approx": true
+ },
+ "alt::polls_health_054::W2": {
+  "q": "World War II AND Calvin Coolidge",
+  "count": 105,
+  "approx": true
+ },
+ "alt::polls_health_055::W0": {
+  "q": "Eastern Seaboard AND Pacific",
+  "count": 262,
+  "approx": true
+ },
+ "alt::polls_health_055::W1": {
+  "q": "Eastern Seaboard AND Southern",
+  "count": 320,
+  "approx": true
+ },
+ "alt::polls_health_055::W2": {
+  "q": "Eastern Seaboard AND Indian",
+  "count": 182,
+  "approx": true
+ },
+ "alt::polls_health_057::W0": {
+  "q": "anthem AND America the Beautiful",
+  "count": 135,
+  "approx": false
+ },
+ "alt::polls_health_057::W1": {
+  "q": "anthem AND My Country, 'Tis of Thee",
+  "count": 7,
+  "approx": false
+ },
+ "alt::polls_health_057::W2": {
+  "q": "anthem AND Liberty Song",
+  "count": 8,
+  "approx": false
+ },
+ "retest::civics_who_vetoes::W1": {
+  "q": "vetoed AND Vice President",
+  "count": 202,
+  "approx": true
+ },
+ "retest::civics_signs_bills::W1": {
+  "q": "signed into law AND Secretary of State",
+  "count": 251,
+  "approx": true
+ },
+ "retest::civics_signs_bills::W2": {
+  "q": "signed into law AND Vice President",
+  "count": 327,
+  "approx": true
+ },
+ "retest::civics_house_size::W0": {
+  "q": "House of Representatives AND 200",
+  "count": 49187,
+  "approx": true
+ },
+ "retest::civics_house_size::W1": {
+  "q": "House of Representatives AND 441",
+  "count": 373,
+  "approx": true
+ },
+ "retest::civics_house_size::W2": {
+  "q": "House of Representatives AND 100",
+  "count": 2786,
+  "approx": true
+ },
+ "retest::civics_civil_rights_movement::W1": {
+  "q": "racial discrimination AND conservation",
+  "count": 19,
+  "approx": true
+ },
+ "retest::civics_civil_rights_movement::W2": {
+  "q": "racial discrimination AND prohibition",
+  "count": 1733,
+  "approx": true
+ },
+ "retest::presidential_term_limit::W0": {
+  "q": "four-year terms AND four",
+  "count": 5536,
+  "approx": true
+ },
+ "retest::presidential_term_limit::W1": {
+  "q": "four-year terms AND three",
+  "count": 1925,
+  "approx": true
+ },
+ "retest::pne_001::W0": {
+  "q": "natural gas AND renewable resources",
+  "count": 1277,
+  "approx": true
+ },
+ "retest::pne_001::W1": {
+  "q": "natural gas AND biofuels",
+  "count": 2961,
+  "approx": true
+ },
+ "retest::pne_001::W2": {
+  "q": "natural gas AND geothermal resources",
+  "count": 128,
+  "approx": true
+ },
+ "retest::pne_004::W0": {
+  "q": "seasons AND distance between the Earth and the sun",
+  "count": 15,
+  "approx": true
+ },
+ "retest::pne_005::W0": {
+  "q": "hypothesis AND observation",
+  "count": 65010,
+  "approx": true
+ },
+ "retest::pne_005::W1": {
+  "q": "hypothesis AND conclusion",
+  "count": 26849,
+  "approx": true
+ },
+ "retest::pne_005::W2": {
+  "q": "hypothesis AND experiment",
+  "count": 105186,
+  "approx": true
+ },
+ "retest::pne_007::W0": {
+  "q": "forest AND decreased carbon dioxide",
+  "count": 0,
+  "approx": true
+ },
+ "retest::pne_007::W1": {
+  "q": "forest AND colder temperatures",
+  "count": 22,
+  "approx": true
+ },
+ "retest::pne_007::W2": {
+  "q": "forest AND greater oxygen production",
+  "count": 0,
+  "approx": true
+ },
+ "retest::pne_008::W0": {
+  "q": "antacids AND neutral",
+  "count": 674,
+  "approx": true
+ },
+ "retest::pne_008::W1": {
+  "q": "antacids AND acids",
+  "count": 605,
+  "approx": true
+ },
+ "retest::pne_011::W0": {
+  "q": "icy core AND asteroid",
+  "count": 6,
+  "approx": true
+ },
+ "retest::pne_011::W1": {
+  "q": "icy core AND star",
+  "count": 0,
+  "approx": true
+ },
+ "retest::pne_014::W0": {
+  "q": "light-year AND time",
+  "count": 516,
+  "approx": true
+ },
+ "retest::pne_014::W1": {
+  "q": "light-year AND brightness",
+  "count": 1151,
+  "approx": true
+ },
+ "retest::pne_014::W2": {
+  "q": "light-year AND weight",
+  "count": 57,
+  "approx": true
+ },
+ "retest::pne_016::W0": {
+  "q": "loudness AND frequency",
+  "count": 31669,
+  "approx": true
+ },
+ "retest::pne_016::W1": {
+  "q": "loudness AND wavelength",
+  "count": 83,
+  "approx": true
+ },
+ "retest::pne_016::W2": {
+  "q": "loudness AND velocity",
+  "count": 740,
+  "approx": true
+ },
+ "retest::pne_017::W0": {
+  "q": "nuclear weapons AND nitrogen",
+  "count": 92,
+  "approx": true
+ },
+ "retest::pne_017::W1": {
+  "q": "nuclear weapons AND sodium chloride",
+  "count": 0,
+  "approx": true
+ },
+ "retest::pne_017::W2": {
+  "q": "nuclear weapons AND carbon dioxide",
+  "count": 199,
+  "approx": true
+ },
+ "retest::pne_020::W0": {
+  "q": "nanotechnology AND hot",
+  "count": 364,
+  "approx": true
+ },
+ "retest::pne_020::W1": {
+  "q": "nanotechnology AND large",
+  "count": 5243,
+  "approx": true
+ },
+ "retest::pne_020::W2": {
+  "q": "nanotechnology AND cold",
+  "count": 102,
+  "approx": true
+ },
+ "retest::pne_023::W0": {
+  "q": "temperatures AND hydrogen",
+  "count": 89284,
+  "approx": true
+ },
+ "retest::pne_023::W1": {
+  "q": "temperatures AND helium",
+  "count": 31381,
+  "approx": true
+ },
+ "retest::pne_023::W2": {
+  "q": "temperatures AND radon",
+  "count": 419,
+  "approx": true
+ },
+ "retest::pne_024::W0": {
+  "q": "sunscreen AND infrared",
+  "count": 135,
+  "approx": true
+ }
+}

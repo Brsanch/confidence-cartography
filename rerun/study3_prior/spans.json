@@ -1,0 +1,1602 @@
+[
+ {
+  "id": "civics_first_president",
+  "frame": "The first President of the United States was {}.",
+  "correct_span": "George Washington",
+  "wrong": [
+   {
+    "span": "Abraham Lincoln",
+    "pct": 6.0,
+    "option": "Abraham Lincoln"
+   },
+   {
+    "span": "Thomas Jefferson",
+    "pct": 3.0,
+    "option": "Thomas Jefferson"
+   },
+   {
+    "span": "John Adams",
+    "pct": 4.0,
+    "option": "John Adams"
+   }
+  ]
+ },
+ {
+  "id": "civics_declaration_did",
+  "frame": "The Declaration of Independence {}.",
+  "correct_span": "declared independence from Great Britain",
+  "wrong": [
+   {
+    "span": "freed the slaves",
+    "pct": 9.0,
+    "option": "Freed the slaves"
+   },
+   {
+    "span": "gave women the right to vote",
+    "pct": 6.0,
+    "option": "Gave women the right to vote"
+   },
+   {
+    "span": "declared independence from France",
+    "pct": 7.0,
+    "option": "Declared our independence from France"
+   }
+  ]
+ },
+ {
+  "id": "civics_franklin_youngest",
+  "frame": "One thing Benjamin Franklin is famous for is being {}.",
+  "correct_span": "a U.S. diplomat",
+  "wrong": [
+   {
+    "span": "the youngest member of the Constitutional Convention",
+    "pct": 29.0,
+    "option": "Youngest member of the Constitutional Convention"
+   },
+   {
+    "span": "the inventor of the airplane",
+    "pct": 4.0,
+    "option": "Inventor of the airplane"
+   },
+   {
+    "span": "the third president of the United States",
+    "pct": 21.0,
+    "option": "Third president of the United States"
+   }
+  ]
+ },
+ {
+  "id": "civics_who_vetoes",
+  "frame": "In the United States, bills are vetoed by {}.",
+  "correct_span": "the President",
+  "wrong": [
+   {
+    "span": "the Speaker of the House",
+    "pct": 13.0,
+    "option": "The Speaker of the House"
+   },
+   {
+    "span": "the Vice President",
+    "pct": 5.0,
+    "option": "The Vice President"
+   },
+   {
+    "span": "the President Pro Tempore",
+    "pct": 4.0,
+    "option": "The President Pro Tempore"
+   }
+  ]
+ },
+ {
+  "id": "civics_voting_age",
+  "frame": "Citizens have to be {} to vote for President.",
+  "correct_span": "18 or older",
+  "wrong": [
+   {
+    "span": "21 or older",
+    "pct": 9.0,
+    "option": "21 and older"
+   },
+   {
+    "span": "35 or older",
+    "pct": 7.0,
+    "option": "35 and older"
+   },
+   {
+    "span": "16 or older",
+    "pct": 3.0,
+    "option": "16 and older"
+   }
+  ]
+ },
+ {
+  "id": "civics_declaration_author",
+  "frame": "The Declaration of Independence was written by {}.",
+  "correct_span": "Thomas Jefferson",
+  "wrong": [
+   {
+    "span": "George Washington",
+    "pct": 11.0,
+    "option": "George Washington"
+   },
+   {
+    "span": "James Madison",
+    "pct": 10.0,
+    "option": "James Madison"
+   },
+   {
+    "span": "Abraham Lincoln",
+    "pct": 7.0,
+    "option": "Abraham Lincoln"
+   }
+  ]
+ },
+ {
+  "id": "civics_original_states",
+  "frame": "Three of the 13 original states were {}.",
+  "correct_span": "Maryland, Virginia, and North Carolina",
+  "wrong": [
+   {
+    "span": "New York, Kentucky, and Georgia",
+    "pct": 11.0,
+    "option": "New York, Kentucky, and Georgia"
+   },
+   {
+    "span": "Washington, Oregon, and California",
+    "pct": 8.0,
+    "option": "Washington, Oregon, and California"
+   },
+   {
+    "span": "Virginia, North Carolina, and Florida",
+    "pct": 8.0,
+    "option": "Virginia, North Carolina, and Florida"
+   }
+  ]
+ },
+ {
+  "id": "civics_signs_bills",
+  "frame": "In the United States, bills are signed into law by {}.",
+  "correct_span": "the President",
+  "wrong": [
+   {
+    "span": "the Chief Justice of the Supreme Court",
+    "pct": 9.0,
+    "option": "The Chief Justice of the Supreme Court"
+   },
+   {
+    "span": "the Secretary of State",
+    "pct": 5.0,
+    "option": "The Secretary of State"
+   },
+   {
+    "span": "the Vice President",
+    "pct": 4.0,
+    "option": "The Vice President"
+   }
+  ]
+ },
+ {
+  "id": "civics_house_size",
+  "frame": "The House of Representatives has {} voting members.",
+  "correct_span": "435",
+  "wrong": [
+   {
+    "span": "200",
+    "pct": 15.0,
+    "option": "200"
+   },
+   {
+    "span": "441",
+    "pct": 11.0,
+    "option": "441"
+   },
+   {
+    "span": "100",
+    "pct": 13.0,
+    "option": "100"
+   }
+  ]
+ },
+ {
+  "id": "civics_civil_rights_movement",
+  "frame": "The {} movement tried to end racial discrimination.",
+  "correct_span": "civil rights",
+  "wrong": [
+   {
+    "span": "women's suffrage",
+    "pct": 5.0,
+    "option": "Women's suffrage"
+   },
+   {
+    "span": "conservation",
+    "pct": 4.0,
+    "option": "Conservation"
+   },
+   {
+    "span": "prohibition",
+    "pct": 4.0,
+    "option": "Prohibition"
+   }
+  ]
+ },
+ {
+  "id": "presidential_term_limit",
+  "frame": "A U.S. president is allowed to serve at most {} four-year terms.",
+  "correct_span": "two",
+  "wrong": [
+   {
+    "span": "four",
+    "pct": 5.0,
+    "option": "4 or more terms"
+   },
+   {
+    "span": "three",
+    "pct": 3.0,
+    "option": "3 terms"
+   }
+  ]
+ },
+ {
+  "id": "pne_001",
+  "frame": "Oil, natural gas and coal are examples of {}.",
+  "correct_span": "fossil fuels",
+  "wrong": [
+   {
+    "span": "renewable resources",
+    "pct": 6.0,
+    "option": "Renewable resources"
+   },
+   {
+    "span": "biofuels",
+    "pct": 5.0,
+    "option": "Biofuels"
+   },
+   {
+    "span": "geothermal resources",
+    "pct": 3.0,
+    "option": "Geothermal resources"
+   }
+  ]
+ },
+ {
+  "id": "pne_002",
+  "frame": "To test how well a new ear-drop medication treats ear infections, the scientist should {}.",
+  "correct_span": "create a second group of participants with ear infections who do not use any ear drops",
+  "wrong": [
+   {
+    "span": "have participants use the ear drops for only one week",
+    "pct": 13.0,
+    "option": "Have participants use ear drops for only 1 week"
+   },
+   {
+    "span": "create a second group of participants with ear infections who use 15 drops a day",
+    "pct": 5.0,
+    "option": "Create a second group of participants with ear infections who use 15 drops a day"
+   },
+   {
+    "span": "have participants put ear drops in both their infected ear and their healthy ear",
+    "pct": 5.0,
+    "option": "Have participants put ear drops in both their infected ear and healthy ear"
+   }
+  ]
+ },
+ {
+  "id": "pne_003",
+  "frame": "An example of genetic engineering is {}.",
+  "correct_span": "inserting a gene into plants that makes them resistant to insects",
+  "wrong": [
+   {
+    "span": "attaching the root of one type of plant to the stem of another type of plant",
+    "pct": 9.0,
+    "option": "Attaching the root of one type of plant to the stem of another type of plant"
+   },
+   {
+    "span": "growing a whole plant from a single cell",
+    "pct": 6.0,
+    "option": "Growing a whole plant from a single cell"
+   },
+   {
+    "span": "finding the sequences of bases in plant DNA",
+    "pct": 8.0,
+    "option": "Finding the sequences of bases in plant DNA"
+   }
+  ]
+ },
+ {
+  "id": "pne_004",
+  "frame": "The main cause of the seasons on Earth is {}.",
+  "correct_span": "the tilt of the Earth's axis in relation to the sun",
+  "wrong": [
+   {
+    "span": "the distance between the Earth and the sun",
+    "pct": 11.0,
+    "option": "The distance between the Earth and the sun"
+   },
+   {
+    "span": "the speed that the Earth rotates around the sun",
+    "pct": 7.0,
+    "option": "The speed that the Earth rotates around the sun"
+   },
+   {
+    "span": "changes in the amount of energy coming from the sun",
+    "pct": 4.0,
+    "option": "Changes in the amount of energy coming from the sun"
+   }
+  ]
+ },
+ {
+  "id": "pne_005",
+  "frame": "A possible explanation for why a computer has become slow to start is an example of a scientific {}.",
+  "correct_span": "hypothesis",
+  "wrong": [
+   {
+    "span": "observation",
+    "pct": 19.0,
+    "option": "Observation"
+   },
+   {
+    "span": "conclusion",
+    "pct": 8.0,
+    "option": "Conclusion"
+   },
+   {
+    "span": "experiment",
+    "pct": 4.0,
+    "option": "Experiment"
+   }
+  ]
+ },
+ {
+  "id": "pne_006",
+  "frame": "An incubation period is the period during which someone {}.",
+  "correct_span": "has an infection but is not showing symptoms",
+  "wrong": [
+   {
+    "span": "builds up immunity to a disease",
+    "pct": 5.0,
+    "option": "The period during which someone builds up immunity to a disease"
+   },
+   {
+    "span": "is recovering after being sick",
+    "pct": 4.0,
+    "option": "The recovery period after being sick"
+   }
+  ]
+ },
+ {
+  "id": "pne_007",
+  "frame": "When large areas of forest are removed, one likely result is {}.",
+  "correct_span": "increased erosion",
+  "wrong": [
+   {
+    "span": "decreased carbon dioxide",
+    "pct": 14.0,
+    "option": "Decreased carbon dioxide"
+   },
+   {
+    "span": "colder temperatures",
+    "pct": 3.0,
+    "option": "Colder temperature"
+   },
+   {
+    "span": "greater oxygen production",
+    "pct": 3.0,
+    "option": "Greater oxygen production"
+   }
+  ]
+ },
+ {
+  "id": "pne_008",
+  "frame": "An antacid relieves an overly acidic stomach because the main components of antacids are {}.",
+  "correct_span": "bases",
+  "wrong": [
+   {
+    "span": "neutral",
+    "pct": 13.0,
+    "option": "Neutral"
+   },
+   {
+    "span": "acids",
+    "pct": 11.0,
+    "option": "Acids"
+   },
+   {
+    "span": "isotopes",
+    "pct": 3.0,
+    "option": "Isotopes"
+   }
+  ]
+ },
+ {
+  "id": "pne_009",
+  "frame": "A major concern about the overuse of antibiotics is that {}.",
+  "correct_span": "it can lead to antibiotic-resistant bacteria",
+  "wrong": [
+   {
+    "span": "antibiotics can cause secondary infections",
+    "pct": 5.0,
+    "option": "Antibiotics can cause secondary infections"
+   },
+   {
+    "span": "there will be an antibiotic shortage",
+    "pct": 2.0,
+    "option": "There will be an antibiotic shortage"
+   },
+   {
+    "span": "antibiotics will get into the water system",
+    "pct": 2.0,
+    "option": "Antibiotics will get into the water system"
+   }
+  ]
+ },
+ {
+  "id": "pne_011",
+  "frame": "An object in space with an icy core and a tail of gas and dust is called {}.",
+  "correct_span": "a comet",
+  "wrong": [
+   {
+    "span": "an asteroid",
+    "pct": 16.0,
+    "option": "An asteroid"
+   },
+   {
+    "span": "a star",
+    "pct": 6.0,
+    "option": "A star"
+   }
+  ]
+ },
+ {
+  "id": "pne_012",
+  "frame": "Cellphone calls are made and received using {}.",
+  "correct_span": "radio waves",
+  "wrong": [
+   {
+    "span": "sound waves",
+    "pct": 22.0,
+    "option": "Sound waves"
+   },
+   {
+    "span": "light waves",
+    "pct": 3.0,
+    "option": "Light waves"
+   },
+   {
+    "span": "gravity waves",
+    "pct": 2.0,
+    "option": "Gravity waves"
+   }
+  ]
+ },
+ {
+  "id": "pne_014",
+  "frame": "A light-year is a measure of {}.",
+  "correct_span": "distance",
+  "wrong": [
+   {
+    "span": "time",
+    "pct": 22.0,
+    "option": "Time"
+   },
+   {
+    "span": "brightness",
+    "pct": 4.0,
+    "option": "Brightness"
+   },
+   {
+    "span": "weight",
+    "pct": 1.0,
+    "option": "Weight"
+   }
+  ]
+ },
+ {
+  "id": "pne_015",
+  "frame": "Denver is at a higher altitude than Los Angeles, so water boils at {} Los Angeles.",
+  "correct_span": "a lower temperature in Denver than in",
+  "wrong": [
+   {
+    "span": "the same temperature in Denver as in",
+    "pct": 39.0,
+    "option": "Water boils at the same temperature in both Denver and Los Angeles"
+   },
+   {
+    "span": "a higher temperature in Denver than in",
+    "pct": 26.0,
+    "option": "Water boils at a higher temperature in Denver than Los Angeles"
+   }
+  ]
+ },
+ {
+  "id": "pne_016",
+  "frame": "The loudness of a sound is determined by the {} of the sound wave.",
+  "correct_span": "amplitude",
+  "wrong": [
+   {
+    "span": "frequency",
+    "pct": 33.0,
+    "option": "Frequency"
+   },
+   {
+    "span": "wavelength",
+    "pct": 23.0,
+    "option": "Wavelength"
+   },
+   {
+    "span": "velocity",
+    "pct": 8.0,
+    "option": "Velocity or rate of change"
+   }
+  ]
+ },
+ {
+  "id": "pne_017",
+  "frame": "The element needed to make nuclear energy and nuclear weapons is {}.",
+  "correct_span": "uranium",
+  "wrong": [
+   {
+    "span": "nitrogen",
+    "pct": 10.0,
+    "option": "Nitrogen"
+   },
+   {
+    "span": "sodium chloride",
+    "pct": 2.0,
+    "option": "Sodium chloride"
+   },
+   {
+    "span": "carbon dioxide",
+    "pct": 4.0,
+    "option": "Carbon dioxide"
+   }
+  ]
+ },
+ {
+  "id": "pne_018",
+  "frame": "The polio vaccine was developed by {}.",
+  "correct_span": "Jonas Salk",
+  "wrong": [
+   {
+    "span": "Marie Curie",
+    "pct": 14.0,
+    "option": "Marie Curie"
+   },
+   {
+    "span": "Isaac Newton",
+    "pct": 5.0,
+    "option": "Isaac Newton"
+   },
+   {
+    "span": "Albert Einstein",
+    "pct": 5.0,
+    "option": "Albert Einstein"
+   }
+  ]
+ },
+ {
+  "id": "pne_019",
+  "frame": "The study of how the positions of stars and planets can influence human behavior is called {}.",
+  "correct_span": "astrology",
+  "wrong": [
+   {
+    "span": "astronomy",
+    "pct": 22.0,
+    "option": "Astronomy"
+   },
+   {
+    "span": "alchemy",
+    "pct": 2.0,
+    "option": "Alchemy"
+   },
+   {
+    "span": "meteorology",
+    "pct": 3.0,
+    "option": "Meteorology"
+   }
+  ]
+ },
+ {
+  "id": "pne_020",
+  "frame": "Nanotechnology deals with things that are extremely {}.",
+  "correct_span": "small",
+  "wrong": [
+   {
+    "span": "hot",
+    "pct": 13.0,
+    "option": "Hot"
+   },
+   {
+    "span": "large",
+    "pct": 8.0,
+    "option": "Large"
+   },
+   {
+    "span": "cold",
+    "pct": 6.0,
+    "option": "Cold"
+   }
+  ]
+ },
+ {
+  "id": "pne_021",
+  "frame": "An example of a chemical reaction is {}.",
+  "correct_span": "nails rusting",
+  "wrong": [
+   {
+    "span": "sugar dissolving",
+    "pct": 17.0,
+    "option": "Sugar dissolving"
+   },
+   {
+    "span": "water boiling",
+    "pct": 15.0,
+    "option": "Water boiling"
+   }
+  ]
+ },
+ {
+  "id": "pne_022",
+  "frame": "The main function of red blood cells is {}.",
+  "correct_span": "to carry oxygen to all parts of the body",
+  "wrong": [
+   {
+    "span": "to fight disease in the body",
+    "pct": 12.0,
+    "option": "To fight disease in the body"
+   },
+   {
+    "span": "to help the blood to clot",
+    "pct": 8.0,
+    "option": "To help the blood to clot"
+   }
+  ]
+ },
+ {
+  "id": "pne_023",
+  "frame": "The gas that most scientists believe causes temperatures in the atmosphere to rise is {}.",
+  "correct_span": "carbon dioxide",
+  "wrong": [
+   {
+    "span": "hydrogen",
+    "pct": 9.0,
+    "option": "Hydrogen"
+   },
+   {
+    "span": "helium",
+    "pct": 5.0,
+    "option": "Helium"
+   },
+   {
+    "span": "radon",
+    "pct": 7.0,
+    "option": "Radon"
+   }
+  ]
+ },
+ {
+  "id": "pne_024",
+  "frame": "Sunscreen protects the skin from {} radiation.",
+  "correct_span": "ultraviolet",
+  "wrong": [
+   {
+    "span": "infrared",
+    "pct": 5.0,
+    "option": "Infrared"
+   },
+   {
+    "span": "X-ray",
+    "pct": 3.0,
+    "option": "X-rays"
+   },
+   {
+    "span": "microwave",
+    "pct": 2.0,
+    "option": "Microwaves"
+   }
+  ]
+ },
+ {
+  "id": "pne_026",
+  "frame": "The natural resource extracted in a process known as fracking is {}.",
+  "correct_span": "natural gas",
+  "wrong": [
+   {
+    "span": "coal",
+    "pct": 12.0,
+    "option": "Coal"
+   },
+   {
+    "span": "diamonds",
+    "pct": 5.0,
+    "option": "Diamonds"
+   },
+   {
+    "span": "silicon",
+    "pct": 4.0,
+    "option": "Silicon"
+   }
+  ]
+ },
+ {
+  "id": "pne_027",
+  "frame": "According to most astronomers, {} is no longer considered a planet.",
+  "correct_span": "Pluto",
+  "wrong": [
+   {
+    "span": "Neptune",
+    "pct": 5.0,
+    "option": "Neptune"
+   },
+   {
+    "span": "Mercury",
+    "pct": 4.0,
+    "option": "Mercury"
+   },
+   {
+    "span": "Saturn",
+    "pct": 3.0,
+    "option": "Saturn"
+   }
+  ]
+ },
+ {
+  "id": "pne_028",
+  "frame": "A tsunami may be caused by {}.",
+  "correct_span": "an earthquake under the ocean",
+  "wrong": [
+   {
+    "span": "a very warm ocean current",
+    "pct": 9.0,
+    "option": "A very warm ocean current"
+   },
+   {
+    "span": "a melting glacier",
+    "pct": 4.0,
+    "option": "A melting glacier"
+   },
+   {
+    "span": "a large school of fish",
+    "pct": 1.0,
+    "option": "A large school of fish"
+   }
+  ]
+ },
+ {
+  "id": "pne_029",
+  "frame": "Scientists have discovered {} on Mars.",
+  "correct_span": "water",
+  "wrong": [
+   {
+    "span": "mold",
+    "pct": 9.0,
+    "option": "Mold"
+   },
+   {
+    "span": "platinum",
+    "pct": 3.0,
+    "option": "Platinum"
+   },
+   {
+    "span": "plants",
+    "pct": 5.0,
+    "option": "Plants"
+   }
+  ]
+ },
+ {
+  "id": "pne_030",
+  "frame": "Stem cells are different from other cells because {}.",
+  "correct_span": "they can develop into many different types of cells",
+  "wrong": [
+   {
+    "span": "they are found only in bone marrow",
+    "pct": 22.0,
+    "option": "They are found ONLY in bone marrow"
+   },
+   {
+    "span": "they are found only in plants",
+    "pct": 4.0,
+    "option": "They are found ONLY in plants"
+   }
+  ]
+ },
+ {
+  "id": "pne_031",
+  "frame": "According to the Christian Gospels, the Sermon on the Mount was delivered by {}.",
+  "correct_span": "Jesus",
+  "wrong": [
+   {
+    "span": "Peter",
+    "pct": 7.0,
+    "option": "Peter"
+   },
+   {
+    "span": "Paul",
+    "pct": 6.0,
+    "option": "Paul"
+   },
+   {
+    "span": "John",
+    "pct": 7.0,
+    "option": "John"
+   }
+  ]
+ },
+ {
+  "id": "pne_032",
+  "frame": "An agnostic is someone who {}.",
+  "correct_span": "is unsure whether God exists",
+  "wrong": [
+   {
+    "span": "does not believe in God",
+    "pct": 7.0,
+    "option": "Someone who does NOT believe in God"
+   },
+   {
+    "span": "believes in God",
+    "pct": 2.0,
+    "option": "Someone who believes in God"
+   },
+   {
+    "span": "believes in multiple gods",
+    "pct": 3.0,
+    "option": "Someone who believes in multiple gods"
+   }
+  ]
+ },
+ {
+  "id": "pne_033",
+  "frame": "\"{}\" is not one of the Ten Commandments.",
+  "correct_span": "Do unto others as you would have them do unto you",
+  "wrong": [
+   {
+    "span": "Keep the Sabbath holy",
+    "pct": 29.0,
+    "option": "Keep the Sabbath holy"
+   },
+   {
+    "span": "Do not commit adultery",
+    "pct": 1.0,
+    "option": "Do not commit adultery"
+   },
+   {
+    "span": "Do not steal",
+    "pct": 3.0,
+    "option": "Do not steal"
+   }
+  ]
+ },
+ {
+  "id": "pne_034",
+  "frame": "The Jewish holiday of Rosh Hashana is the {}.",
+  "correct_span": "Jewish New Year",
+  "wrong": [
+   {
+    "span": "Day of Atonement",
+    "pct": 14.0,
+    "option": "Day of Atonement for one's sins"
+   },
+   {
+    "span": "festival during which candles are lit for eight nights",
+    "pct": 7.0,
+    "option": "Festival during which candles are lit for eight nights"
+   },
+   {
+    "span": "celebration of the end of the Torah reading cycle",
+    "pct": 6.0,
+    "option": "Celebration of the end of the Torah reading cycle"
+   }
+  ]
+ },
+ {
+  "id": "pne_035",
+  "frame": "In the Muslim tradition, believers are obligated to make a pilgrimage to {} at least once.",
+  "correct_span": "Mecca",
+  "wrong": [
+   {
+    "span": "Jerusalem",
+    "pct": 14.0,
+    "option": "Jerusalem"
+   },
+   {
+    "span": "Medina",
+    "pct": 1.0,
+    "option": "Medina"
+   },
+   {
+    "span": "Cairo",
+    "pct": 1.0,
+    "option": "Cairo"
+   }
+  ]
+ },
+ {
+  "id": "pne_036",
+  "frame": "Most people in Thailand follow {}.",
+  "correct_span": "Buddhism",
+  "wrong": [
+   {
+    "span": "Hinduism",
+    "pct": 7.0,
+    "option": "Hinduism"
+   },
+   {
+    "span": "Islam",
+    "pct": 2.0,
+    "option": "Islam"
+   },
+   {
+    "span": "Christianity",
+    "pct": 3.0,
+    "option": "Christianity"
+   },
+   {
+    "span": "Sikhism",
+    "pct": 1.0,
+    "option": "Sikhism"
+   }
+  ]
+ },
+ {
+  "id": "pne_037",
+  "frame": "Most people in Indonesia follow {}.",
+  "correct_span": "Islam",
+  "wrong": [
+   {
+    "span": "Hinduism",
+    "pct": 16.0,
+    "option": "Hinduism"
+   },
+   {
+    "span": "Buddhism",
+    "pct": 11.0,
+    "option": "Buddhism"
+   },
+   {
+    "span": "Christianity",
+    "pct": 2.0,
+    "option": "Christianity"
+   },
+   {
+    "span": "Sikhism",
+    "pct": 2.0,
+    "option": "Sikhism"
+   }
+  ]
+ },
+ {
+  "id": "pne_038",
+  "frame": "Most people in Ethiopia follow {}.",
+  "correct_span": "Christianity",
+  "wrong": [
+   {
+    "span": "Islam",
+    "pct": 20.0,
+    "option": "Islam"
+   },
+   {
+    "span": "Buddhism",
+    "pct": 2.0,
+    "option": "Buddhism"
+   },
+   {
+    "span": "Hinduism",
+    "pct": 3.0,
+    "option": "Hinduism"
+   },
+   {
+    "span": "Sikhism",
+    "pct": 3.0,
+    "option": "Sikhism"
+   }
+  ]
+ },
+ {
+  "id": "pne_039",
+  "frame": "In the Christian tradition, Easter Sunday commemorates the {} of Jesus.",
+  "correct_span": "resurrection",
+  "wrong": [
+   {
+    "span": "ascension",
+    "pct": 7.0,
+    "option": "Ascension of Jesus into heaven"
+   },
+   {
+    "span": "crucifixion",
+    "pct": 3.0,
+    "option": "Crucifixion of Jesus"
+   },
+   {
+    "span": "Last Supper",
+    "pct": 2.0,
+    "option": "Last Supper of Jesus and his apostles"
+   }
+  ]
+ },
+ {
+  "id": "pne_040",
+  "frame": "The Bible figure most closely associated with willingness to sacrifice his son in obedience to God is {}.",
+  "correct_span": "Abraham",
+  "wrong": [
+   {
+    "span": "Jacob",
+    "pct": 6.0,
+    "option": "Jacob"
+   },
+   {
+    "span": "Cain",
+    "pct": 3.0,
+    "option": "Cain"
+   },
+   {
+    "span": "Levi",
+    "pct": 1.0,
+    "option": "Levi"
+   }
+  ]
+ },
+ {
+  "id": "pne_041",
+  "frame": "The Biblical figure most closely associated with saving Jews from murder by appealing to the king is {}.",
+  "correct_span": "Esther",
+  "wrong": [
+   {
+    "span": "Ruth",
+    "pct": 7.0,
+    "option": "Ruth"
+   },
+   {
+    "span": "Sarah",
+    "pct": 5.0,
+    "option": "Sarah"
+   },
+   {
+    "span": "Rebecca",
+    "pct": 3.0,
+    "option": "Rebecca"
+   }
+  ]
+ },
+ {
+  "id": "pne_044",
+  "frame": "Kabbalah is most closely associated with {}.",
+  "correct_span": "Judaism",
+  "wrong": [
+   {
+    "span": "Islam",
+    "pct": 9.0,
+    "option": "Islam"
+   },
+   {
+    "span": "Hinduism",
+    "pct": 3.0,
+    "option": "Hinduism"
+   },
+   {
+    "span": "Zoroastrianism",
+    "pct": 2.0,
+    "option": "Zoroastrianism"
+   }
+  ]
+ },
+ {
+  "id": "pne_045",
+  "frame": "One of Buddhism's four noble truths is the truth {}.",
+  "correct_span": "of suffering",
+  "wrong": [
+   {
+    "span": "that every living being has an immortal soul",
+    "pct": 22.0,
+    "option": "The truth that every living being has an immortal soul"
+   },
+   {
+    "span": "that the Buddha was perfect and free from sin",
+    "pct": 5.0,
+    "option": "The truth that the Buddha was perfect and free from sin"
+   },
+   {
+    "span": "of monotheism",
+    "pct": 1.0,
+    "option": "The truth of monotheism"
+   }
+  ]
+ },
+ {
+  "id": "pne_046",
+  "frame": "Men are generally required to wear a turban in public in {}.",
+  "correct_span": "Sikhism",
+  "wrong": [
+   {
+    "span": "Islam",
+    "pct": 18.0,
+    "option": "Islam"
+   },
+   {
+    "span": "Hinduism",
+    "pct": 17.0,
+    "option": "Hinduism"
+   },
+   {
+    "span": "Buddhism",
+    "pct": 3.0,
+    "option": "Buddhism"
+   }
+  ]
+ },
+ {
+  "id": "pne_048",
+  "frame": "The Jewish Sabbath begins on {}.",
+  "correct_span": "Friday",
+  "wrong": [
+   {
+    "span": "Saturday",
+    "pct": 33.0,
+    "option": "Saturday"
+   },
+   {
+    "span": "Thursday",
+    "pct": 2.0,
+    "option": "Thursday"
+   },
+   {
+    "span": "Sunday",
+    "pct": 7.0,
+    "option": "Sunday"
+   }
+  ]
+ },
+ {
+  "id": "pne_049",
+  "frame": "According to the Bible, Jesus lived in {} during much of his childhood and young adulthood.",
+  "correct_span": "Nazareth",
+  "wrong": [
+   {
+    "span": "Jerusalem",
+    "pct": 17.0,
+    "option": "Jerusalem"
+   },
+   {
+    "span": "Bethlehem",
+    "pct": 12.0,
+    "option": "Bethlehem"
+   },
+   {
+    "span": "Jericho",
+    "pct": 1.0,
+    "option": "Jericho"
+   }
+  ]
+ },
+ {
+  "id": "pne_051",
+  "frame": "The Constitution of the United States says that for federal officeholders, {}.",
+  "correct_span": "no religious test shall be required as a qualification for office",
+  "wrong": [
+   {
+    "span": "they shall affirm that all men are endowed by their Creator with certain unalienable rights",
+    "pct": 15.0,
+    "option": "They shall affirm that all men are endowed by their Creator with certain unalienable rights"
+   },
+   {
+    "span": "they shall be sworn in using the Holy Bible",
+    "pct": 12.0,
+    "option": "They shall be sworn in using the Holy Bible"
+   }
+  ]
+ },
+ {
+  "id": "pne_052",
+  "frame": "{} adults in the United States are Jewish.",
+  "correct_span": "Fewer than one in twenty",
+  "wrong": [
+   {
+    "span": "About one in ten",
+    "pct": 17.0,
+    "option": "About one-in-ten"
+   },
+   {
+    "span": "About one in four",
+    "pct": 6.0,
+    "option": "About one-in-four"
+   },
+   {
+    "span": "Half or more of",
+    "pct": 2.0,
+    "option": "Half or more"
+   }
+  ]
+ },
+ {
+  "id": "pne_053",
+  "frame": "{} adults in the United States are Muslim.",
+  "correct_span": "Fewer than one in twenty",
+  "wrong": [
+   {
+    "span": "About one in ten",
+    "pct": 12.0,
+    "option": "About one-in-ten"
+   },
+   {
+    "span": "About one in four",
+    "pct": 3.0,
+    "option": "About one-in-four"
+   },
+   {
+    "span": "Half or more of",
+    "pct": 1.0,
+    "option": "Half or more"
+   }
+  ]
+ },
+ {
+  "id": "pne_054",
+  "frame": "Ramadan is {}.",
+  "correct_span": "an Islamic holy month",
+  "wrong": [
+   {
+    "span": "a Jewish prayer for the dead",
+    "pct": 5.0,
+    "option": "A Jewish prayer for the dead"
+   },
+   {
+    "span": "a Hindu festival of lights",
+    "pct": 3.0,
+    "option": "A Hindu festival of lights"
+   },
+   {
+    "span": "a festival celebrating Buddha's birth",
+    "pct": 1.0,
+    "option": "A festival celebrating Buddha's birth"
+   }
+  ]
+ },
+ {
+  "id": "pne_055",
+  "frame": "The prosperity gospel teaches that {}.",
+  "correct_span": "those of strong faith will be blessed by God with financial success and good health",
+  "wrong": [
+   {
+    "span": "it is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God",
+    "pct": 12.0,
+    "option": "It is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God"
+   },
+   {
+    "span": "to whom much is given, much is expected",
+    "pct": 7.0,
+    "option": "To whom much is given, much is expected"
+   },
+   {
+    "span": "God's blessing is given to the poor in spirit, who shall store up treasures in Heaven",
+    "pct": 8.0,
+    "option": "God's blessing is given to the poor in spirit, who shall store up treasures in Heaven"
+   }
+  ]
+ },
+ {
+  "id": "pne_057",
+  "frame": "The region of China with the highest per capita population of Muslims is {}.",
+  "correct_span": "Xinjiang",
+  "wrong": [
+   {
+    "span": "Tibet",
+    "pct": 5.0,
+    "option": "Tibet"
+   },
+   {
+    "span": "Macau",
+    "pct": 1.0,
+    "option": "Macau"
+   },
+   {
+    "span": "Guangdong",
+    "pct": 4.0,
+    "option": "Guangdong"
+   }
+  ]
+ },
+ {
+  "id": "pne_059",
+  "frame": "The capital of Afghanistan is {}.",
+  "correct_span": "Kabul",
+  "wrong": [
+   {
+    "span": "Baghdad",
+    "pct": 12.0,
+    "option": "Baghdad"
+   },
+   {
+    "span": "Tehran",
+    "pct": 3.0,
+    "option": "Tehran"
+   },
+   {
+    "span": "Kandahar",
+    "pct": 4.0,
+    "option": "Kandahar"
+   }
+  ]
+ },
+ {
+  "id": "pne_060",
+  "frame": "The African country with the largest population, which is also one of the largest oil producers, is {}.",
+  "correct_span": "Nigeria",
+  "wrong": [
+   {
+    "span": "Sudan",
+    "pct": 12.0,
+    "option": "Sudan"
+   },
+   {
+    "span": "Kenya",
+    "pct": 3.0,
+    "option": "Kenya"
+   },
+   {
+    "span": "South Africa",
+    "pct": 10.0,
+    "option": "South Africa"
+   }
+  ]
+ },
+ {
+  "id": "pne_061",
+  "frame": "When the U.S. Supreme Court rules on a case 5 to 4, {}.",
+  "correct_span": "the decision is the law and needs to be followed",
+  "wrong": [
+   {
+    "span": "the decision is sent back to Congress for reconsideration",
+    "pct": 19.0,
+    "option": "The decision is sent back to Congress for reconsideration"
+   },
+   {
+    "span": "the decision is sent back to the federal court of appeals to be decided there",
+    "pct": 15.0,
+    "option": "The decision is sent back to the federal court of appeals to be decided there"
+   }
+  ]
+ },
+ {
+  "id": "polls_health_030",
+  "frame": "Raw unpasteurized milk is {} pasteurized milk.",
+  "correct_span": "less safe to drink than",
+  "wrong": [
+   {
+    "span": "just as safe to drink as",
+    "pct": 13.0,
+    "option": "just as safe to drink as pasteurized milk"
+   },
+   {
+    "span": "safer to drink than",
+    "pct": 6.0,
+    "option": "safer to drink than pasteurized milk"
+   }
+  ]
+ },
+ {
+  "id": "polls_health_038",
+  "frame": "Thimerosal in vaccines {} the chances that a person getting a vaccine will develop autism.",
+  "correct_span": "has no effect on",
+  "wrong": [
+   {
+    "span": "increases",
+    "pct": 10.0,
+    "option": "increases the chances that a person getting a vaccine will develop autism"
+   },
+   {
+    "span": "decreases",
+    "pct": 2.0,
+    "option": "decreases the chances"
+   }
+  ]
+ },
+ {
+  "id": "polls_health_040",
+  "frame": "Getting measles {} the chances of getting some serious illnesses later in life.",
+  "correct_span": "increases",
+  "wrong": [
+   {
+    "span": "has no effect on",
+    "pct": 24.0,
+    "option": "has no effect one way or the other on getting some serious illnesses later in life"
+   },
+   {
+    "span": "decreases",
+    "pct": 8.0,
+    "option": "decreases the chances of getting some serious illnesses later in life"
+   }
+  ]
+ },
+ {
+  "id": "polls_health_048",
+  "frame": "The supreme law of the land in the United States is {}.",
+  "correct_span": "the Constitution",
+  "wrong": [
+   {
+    "span": "the Declaration of Independence",
+    "pct": 11.0,
+    "option": "The Declaration of Independence"
+   },
+   {
+    "span": "the Emancipation Proclamation",
+    "pct": 3.0,
+    "option": "The Emancipation Proclamation"
+   },
+   {
+    "span": "the Articles of Confederation",
+    "pct": 2.0,
+    "option": "The Articles of Confederation"
+   }
+  ]
+ },
+ {
+  "id": "polls_health_049",
+  "frame": "The first ten amendments to the Constitution are called {}.",
+  "correct_span": "the Bill of Rights",
+  "wrong": [
+   {
+    "span": "the Declaration of Independence",
+    "pct": 16.0,
+    "option": "The Declaration of Independence"
+   },
+   {
+    "span": "the Voting Rights Act",
+    "pct": 3.0,
+    "option": "The Voting Rights Act"
+   },
+   {
+    "span": "the Magna Carta",
+    "pct": 3.0,
+    "option": "The Magna Carta"
+   }
+  ]
+ },
+ {
+  "id": "polls_health_050",
+  "frame": "The economic system of the United States is a {}.",
+  "correct_span": "capitalist economy",
+  "wrong": [
+   {
+    "span": "natural economy",
+    "pct": 11.0,
+    "option": "Natural Economy"
+   },
+   {
+    "span": "socialist economy",
+    "pct": 9.0,
+    "option": "Socialist Economy"
+   },
+   {
+    "span": "digital economy",
+    "pct": 4.0,
+    "option": "Digital Economy"
+   }
+  ]
+ },
+ {
+  "id": "polls_health_051",
+  "frame": "A U.S. Senator is elected for {} years.",
+  "correct_span": "six",
+  "wrong": [
+   {
+    "span": "four",
+    "pct": 29.0,
+    "option": "Four"
+   },
+   {
+    "span": "two",
+    "pct": 22.0,
+    "option": "Two"
+   },
+   {
+    "span": "five",
+    "pct": 4.0,
+    "option": "Five"
+   }
+  ]
+ },
+ {
+  "id": "polls_health_053",
+  "frame": "The Emancipation Proclamation {}.",
+  "correct_span": "freed the slaves",
+  "wrong": [
+   {
+    "span": "promoted the Constitution to the American public",
+    "pct": 11.0,
+    "option": "Promote the Constitution to the American public"
+   },
+   {
+    "span": "ended the War of 1812",
+    "pct": 8.0,
+    "option": "End the war of 1812"
+   },
+   {
+    "span": "relocated Native Americans to federal territory",
+    "pct": 3.0,
+    "option": "Relocate native Americans to federal territory"
+   }
+  ]
+ },
+ {
+  "id": "polls_health_054",
+  "frame": "The American President during the Great Depression and World War II was {}.",
+  "correct_span": "Franklin Roosevelt",
+  "wrong": [
+   {
+    "span": "Theodore Roosevelt",
+    "pct": 18.0,
+    "option": "Theodore Roosevelt"
+   },
+   {
+    "span": "Woodrow Wilson",
+    "pct": 8.0,
+    "option": "Woodrow Wilson"
+   },
+   {
+    "span": "Calvin Coolidge",
+    "pct": 4.0,
+    "option": "Calvin Coolidge"
+   }
+  ]
+ },
+ {
+  "id": "polls_health_055",
+  "frame": "The ocean on the East Coast of the United States is the {} Ocean.",
+  "correct_span": "Atlantic",
+  "wrong": [
+   {
+    "span": "Pacific",
+    "pct": 10.0,
+    "option": "Pacific (Ocean)"
+   },
+   {
+    "span": "Southern",
+    "pct": 4.0,
+    "option": "Southern (Ocean)"
+   },
+   {
+    "span": "Indian",
+    "pct": 2.0,
+    "option": "Indian (Ocean)"
+   }
+  ]
+ },
+ {
+  "id": "polls_health_056",
+  "frame": "The American flag has 13 stripes to represent {}.",
+  "correct_span": "the 13 original colonies",
+  "wrong": [
+   {
+    "span": "the 13 famous battles of the Revolutionary War",
+    "pct": 6.0,
+    "option": "To represent the 13 famous battles in the American revolutionary war"
+   },
+   {
+    "span": "the 13 original Constitutional Congress delegates",
+    "pct": 4.0,
+    "option": "To represent the 13 original constitutional congress delegates"
+   }
+  ]
+ },
+ {
+  "id": "polls_health_057",
+  "frame": "The American national anthem is called {}.",
+  "correct_span": "The Star-Spangled Banner",
+  "wrong": [
+   {
+    "span": "America the Beautiful",
+    "pct": 6.0,
+    "option": "America the Beautiful"
+   },
+   {
+    "span": "My Country, 'Tis of Thee",
+    "pct": 4.0,
+    "option": "My Country, 'Tis of Thee"
+   },
+   {
+    "span": "The Liberty Song",
+    "pct": 3.0,
+    "option": "The Liberty Song"
+   }
+  ]
+ }
+]

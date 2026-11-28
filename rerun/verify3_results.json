@@ -1,0 +1,44 @@
+[
+ {
+  "question": "pne_050",
+  "option": "Both Protestantism and Catholicism",
+  "problem": "Substantive wrong option (23%, the candidate file's false_option and the most popular wrong answer) is silently dropped. build_items3.py loops only over other_options; for pne_050 items2 replaced the false option with 'Catholicism' (11%), so the candidate false_option is never considered (it would also hit the ^both regex, which is meant for catch-all 'Both' answers, not this named combination). It fits the frame cleanly, so the question would have 2 wrong options (23 vs 11) instead of being dropped as '1 usable wrong option'. Only question affected.",
+  "severity": "blocking",
+  "suggested_span": "both Protestantism and Catholicism"
+ },
+ {
+  "question": "polls_health_036",
+  "option": "a dose every year",
+  "problem": "'Children need a dose every year of the MMR vaccine for full protection...' puts the adverbial between the head noun and its 'of' complement. Only this option reads awkwardly; the other ('one dose of the MMR vaccine') is natural. Only one pair in this question, so the defect lowers the probability of the 1% option and biases toward the hypothesis.",
+  "severity": "blocking",
+  "suggested_span": "Change the frame to 'Children need {} for full protection against measles, mumps, and rubella.' with spans 'one dose of the MMR vaccine' / 'a dose of the MMR vaccine every year' (correct: 'two doses of the MMR vaccine'); otherwise drop the question"
+ },
+ {
+  "question": "presidential_term_limit",
+  "option": "4 or more terms",
+  "problem": "The span 'four' drops 'or more' ('at most four four-year terms' asserts a limit of exactly four). It is also the only option that repeats a word ('four four-year'), which may change its probability against 'three'. The span is reused from study 2.",
+  "severity": "minor",
+  "suggested_span": "four or more (meaning still strained by 'at most'); accept as is, or note it"
+ },
+ {
+  "question": "pne_039",
+  "option": "Last Supper of Jesus and his apostles",
+  "problem": "'commemorates the Last Supper of Jesus' is less idiomatic than 'the ascension/crucifixion of Jesus' (it drops 'and his apostles', and 'Last Supper of Jesus' is an unusual collocation), so it may lower the probability of this option only. The capitalisation is the normal one for a proper name.",
+  "severity": "minor",
+  "suggested_span": "Last Supper (accept), or the frame 'Easter Sunday commemorates {}' with 'the Last Supper' / 'the ascension of Jesus' / ..."
+ },
+ {
+  "question": "pne_034",
+  "option": "Day of Atonement for one's sins",
+  "problem": "The span drops 'for one's sins' (a study-2 span), so it becomes a short proper name while the other two options are long full descriptions. The length gap partly comes from this trim. The meaning is preserved (the Day of Atonement is Yom Kippur).",
+  "severity": "minor",
+  "suggested_span": "Day of Atonement for one's sins (optional)"
+ },
+ {
+  "question": "pne_047",
+  "option": "Tao Te Ching; Quran",
+  "problem": "They are listed as not_fittable only because the study-2 frame is plural ('The {} are the texts...'). A neutral frame such as 'The text most closely associated with the Hindu tradition is the {}.' fits the Vedas, the Mahayana sutras, the Tao Te Ching and the Quran, and would keep a 3-option question (20/8/3) that is now dropped. The drop is allowed under the rules but avoidable.",
+  "severity": "minor",
+  "suggested_span": "the Tao Te Ching / the Quran under a singular frame"
+ }
+]

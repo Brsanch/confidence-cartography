@@ -1,0 +1,3710 @@
+{
+ "civics_first_president::W0::first": {
+  "keyword": "first",
+  "span": "Abraham Lincoln",
+  "A": 40904,
+  "approx": true
+ },
+ "civics_first_president::W0::President": {
+  "keyword": "President",
+  "span": "Abraham Lincoln",
+  "A": 6731,
+  "approx": true
+ },
+ "civics_first_president::W0::United States": {
+  "keyword": "United States",
+  "span": "Abraham Lincoln",
+  "A": 11935,
+  "approx": true
+ },
+ "civics_first_president::W1::first": {
+  "keyword": "first",
+  "span": "Thomas Jefferson",
+  "A": 38202,
+  "approx": true
+ },
+ "civics_first_president::W1::President": {
+  "keyword": "President",
+  "span": "Thomas Jefferson",
+  "A": 3955,
+  "approx": true
+ },
+ "civics_first_president::W1::United States": {
+  "keyword": "United States",
+  "span": "Thomas Jefferson",
+  "A": 33514,
+  "approx": true
+ },
+ "civics_first_president::W2::first": {
+  "keyword": "first",
+  "span": "John Adams",
+  "A": 8489,
+  "approx": true
+ },
+ "civics_first_president::W2::President": {
+  "keyword": "President",
+  "span": "John Adams",
+  "A": 684,
+  "approx": true
+ },
+ "civics_first_president::W2::United States": {
+  "keyword": "United States",
+  "span": "John Adams",
+  "A": 5295,
+  "approx": true
+ },
+ "civics_declaration_did::W0::Declaration": {
+  "keyword": "Declaration",
+  "span": "freed the slaves",
+  "A": 4,
+  "approx": true
+ },
+ "civics_declaration_did::W1::Declaration": {
+  "keyword": "Declaration",
+  "span": "gave women the right to vote",
+  "A": 0,
+  "approx": true
+ },
+ "civics_declaration_did::W2::Declaration": {
+  "keyword": "Declaration",
+  "span": "declared independence from France",
+  "A": 0,
+  "approx": true
+ },
+ "civics_franklin_youngest::W0::Benjamin": {
+  "keyword": "Benjamin",
+  "span": "youngest member of the Constitutional Convention",
+  "A": 0,
+  "approx": true
+ },
+ "civics_franklin_youngest::W0::Franklin": {
+  "keyword": "Franklin",
+  "span": "youngest member of the Constitutional Convention",
+  "A": 0,
+  "approx": true
+ },
+ "civics_franklin_youngest::W0::famous": {
+  "keyword": "famous",
+  "span": "youngest member of the Constitutional Convention",
+  "A": 0,
+  "approx": true
+ },
+ "civics_franklin_youngest::W1::Benjamin": {
+  "keyword": "Benjamin",
+  "span": "inventor of the airplane",
+  "A": 0,
+  "approx": true
+ },
+ "civics_franklin_youngest::W1::Franklin": {
+  "keyword": "Franklin",
+  "span": "inventor of the airplane",
+  "A": 0,
+  "approx": true
+ },
+ "civics_franklin_youngest::W1::famous": {
+  "keyword": "famous",
+  "span": "inventor of the airplane",
+  "A": 0,
+  "approx": true
+ },
+ "civics_franklin_youngest::W2::Benjamin": {
+  "keyword": "Benjamin",
+  "span": "third president of the United States",
+  "A": 0,
+  "approx": true
+ },
+ "civics_franklin_youngest::W2::Franklin": {
+  "keyword": "Franklin",
+  "span": "third president of the United States",
+  "A": 14,
+  "approx": true
+ },
+ "civics_franklin_youngest::W2::famous": {
+  "keyword": "famous",
+  "span": "third president of the United States",
+  "A": 107,
+  "approx": true
+ },
+ "civics_who_vetoes::W0::vetoed": {
+  "keyword": "vetoed",
+  "span": "Speaker of the House",
+  "A": 90,
+  "approx": false
+ },
+ "civics_who_vetoes::W0::bills": {
+  "keyword": "bills",
+  "span": "Speaker of the House",
+  "A": 1319,
+  "approx": true
+ },
+ "civics_who_vetoes::W0::United States": {
+  "keyword": "United States",
+  "span": "Speaker of the House",
+  "A": 5533,
+  "approx": true
+ },
+ "civics_who_vetoes::W1::vetoed": {
+  "keyword": "vetoed",
+  "span": "Vice President",
+  "A": 202,
+  "approx": true
+ },
+ "civics_who_vetoes::W1::bills": {
+  "keyword": "bills",
+  "span": "Vice President",
+  "A": 1985,
+  "approx": true
+ },
+ "civics_who_vetoes::W1::United States": {
+  "keyword": "United States",
+  "span": "Vice President",
+  "A": 49925,
+  "approx": true
+ },
+ "civics_who_vetoes::W2::vetoed": {
+  "keyword": "vetoed",
+  "span": "President Pro Tempore",
+  "A": 19,
+  "approx": false
+ },
+ "civics_who_vetoes::W2::bills": {
+  "keyword": "bills",
+  "span": "President Pro Tempore",
+  "A": 214,
+  "approx": true
+ },
+ "civics_who_vetoes::W2::United States": {
+  "keyword": "United States",
+  "span": "President Pro Tempore",
+  "A": 237,
+  "approx": true
+ },
+ "civics_voting_age::W0::vote": {
+  "keyword": "vote",
+  "span": "21 or older",
+  "A": 82,
+  "approx": true
+ },
+ "civics_voting_age::W0::Citizens": {
+  "keyword": "Citizens",
+  "span": "21 or older",
+  "A": 17,
+  "approx": true
+ },
+ "civics_voting_age::W0::President": {
+  "keyword": "President",
+  "span": "21 or older",
+  "A": 114,
+  "approx": true
+ },
+ "civics_voting_age::W1::vote": {
+  "keyword": "vote",
+  "span": "35 or older",
+  "A": 205,
+  "approx": true
+ },
+ "civics_voting_age::W1::Citizens": {
+  "keyword": "Citizens",
+  "span": "35 or older",
+  "A": 0,
+  "approx": true
+ },
+ "civics_voting_age::W1::President": {
+  "keyword": "President",
+  "span": "35 or older",
+  "A": 0,
+  "approx": true
+ },
+ "civics_voting_age::W2::vote": {
+  "keyword": "vote",
+  "span": "16 or older",
+  "A": 123,
+  "approx": true
+ },
+ "civics_voting_age::W2::Citizens": {
+  "keyword": "Citizens",
+  "span": "16 or older",
+  "A": 5,
+  "approx": true
+ },
+ "civics_voting_age::W2::President": {
+  "keyword": "President",
+  "span": "16 or older",
+  "A": 76,
+  "approx": true
+ },
+ "civics_declaration_author::W0::Declaration": {
+  "keyword": "Declaration",
+  "span": "George Washington",
+  "A": 2241,
+  "approx": true
+ },
+ "civics_declaration_author::W0::Independence": {
+  "keyword": "Independence",
+  "span": "George Washington",
+  "A": 6181,
+  "approx": true
+ },
+ "civics_declaration_author::W0::written": {
+  "keyword": "written",
+  "span": "George Washington",
+  "A": 7409,
+  "approx": true
+ },
+ "civics_declaration_author::W1::Declaration": {
+  "keyword": "Declaration",
+  "span": "James Madison",
+  "A": 1048,
+  "approx": true
+ },
+ "civics_declaration_author::W1::Independence": {
+  "keyword": "Independence",
+  "span": "James Madison",
+  "A": 1630,
+  "approx": true
+ },
+ "civics_declaration_author::W1::written": {
+  "keyword": "written",
+  "span": "James Madison",
+  "A": 1250,
+  "approx": true
+ },
+ "civics_declaration_author::W2::Declaration": {
+  "keyword": "Declaration",
+  "span": "Abraham Lincoln",
+  "A": 732,
+  "approx": true
+ },
+ "civics_declaration_author::W2::Independence": {
+  "keyword": "Independence",
+  "span": "Abraham Lincoln",
+  "A": 2170,
+  "approx": true
+ },
+ "civics_declaration_author::W2::written": {
+  "keyword": "written",
+  "span": "Abraham Lincoln",
+  "A": 5186,
+  "approx": true
+ },
+ "civics_original_states::W0::original states": {
+  "keyword": "original states",
+  "span": "New York, Kentucky, and Georgia",
+  "A": 0,
+  "approx": false
+ },
+ "civics_original_states::W0::13": {
+  "keyword": "13",
+  "span": "New York, Kentucky, and Georgia",
+  "A": 0,
+  "approx": true
+ },
+ "civics_original_states::W0::Three": {
+  "keyword": "Three",
+  "span": "New York, Kentucky, and Georgia",
+  "A": 0,
+  "approx": true
+ },
+ "civics_original_states::W1::original states": {
+  "keyword": "original states",
+  "span": "Washington, Oregon, and California",
+  "A": 0,
+  "approx": false
+ },
+ "civics_original_states::W1::13": {
+  "keyword": "13",
+  "span": "Washington, Oregon, and California",
+  "A": 0,
+  "approx": true
+ },
+ "civics_original_states::W1::Three": {
+  "keyword": "Three",
+  "span": "Washington, Oregon, and California",
+  "A": 12,
+  "approx": true
+ },
+ "civics_original_states::W2::original states": {
+  "keyword": "original states",
+  "span": "Virginia, North Carolina, and Florida",
+  "A": 0,
+  "approx": false
+ },
+ "civics_original_states::W2::13": {
+  "keyword": "13",
+  "span": "Virginia, North Carolina, and Florida",
+  "A": 0,
+  "approx": true
+ },
+ "civics_original_states::W2::Three": {
+  "keyword": "Three",
+  "span": "Virginia, North Carolina, and Florida",
+  "A": 0,
+  "approx": true
+ },
+ "civics_signs_bills::W0::signed": {
+  "keyword": "signed",
+  "span": "Chief Justice of the Supreme Court",
+  "A": 96,
+  "approx": true
+ },
+ "civics_signs_bills::W0::bills": {
+  "keyword": "bills",
+  "span": "Chief Justice of the Supreme Court",
+  "A": 47,
+  "approx": true
+ },
+ "civics_signs_bills::W0::law": {
+  "keyword": "law",
+  "span": "Chief Justice of the Supreme Court",
+  "A": 2307,
+  "approx": true
+ },
+ "civics_signs_bills::W1::signed": {
+  "keyword": "signed",
+  "span": "Secretary of State",
+  "A": 14378,
+  "approx": true
+ },
+ "civics_signs_bills::W1::bills": {
+  "keyword": "bills",
+  "span": "Secretary of State",
+  "A": 2201,
+  "approx": true
+ },
+ "civics_signs_bills::W1::law": {
+  "keyword": "law",
+  "span": "Secretary of State",
+  "A": 67640,
+  "approx": true
+ },
+ "civics_signs_bills::W2::signed": {
+  "keyword": "signed",
+  "span": "Vice President",
+  "A": 10464,
+  "approx": true
+ },
+ "civics_signs_bills::W2::bills": {
+  "keyword": "bills",
+  "span": "Vice President",
+  "A": 1985,
+  "approx": true
+ },
+ "civics_signs_bills::W2::law": {
+  "keyword": "law",
+  "span": "Vice President",
+  "A": 27022,
+  "approx": true
+ },
+ "civics_house_size::W0::Representatives": {
+  "keyword": "Representatives",
+  "span": "200",
+  "A": 67573,
+  "approx": true
+ },
+ "civics_house_size::W0::House": {
+  "keyword": "House",
+  "span": "200",
+  "A": 877583,
+  "approx": true
+ },
+ "civics_house_size::W0::voting members": {
+  "keyword": "voting members",
+  "span": "200",
+  "A": 0,
+  "approx": true
+ },
+ "civics_house_size::W1::Representatives": {
+  "keyword": "Representatives",
+  "span": "441",
+  "A": 489,
+  "approx": true
+ },
+ "civics_house_size::W1::House": {
+  "keyword": "House",
+  "span": "441",
+  "A": 6670,
+  "approx": true
+ },
+ "civics_house_size::W1::voting members": {
+  "keyword": "voting members",
+  "span": "441",
+  "A": 0,
+  "approx": true
+ },
+ "civics_house_size::W2::Representatives": {
+  "keyword": "Representatives",
+  "span": "100",
+  "A": 4068,
+  "approx": true
+ },
+ "civics_house_size::W2::House": {
+  "keyword": "House",
+  "span": "100",
+  "A": 182321,
+  "approx": true
+ },
+ "civics_house_size::W2::voting members": {
+  "keyword": "voting members",
+  "span": "100",
+  "A": 218,
+  "approx": true
+ },
+ "civics_civil_rights_movement::W0::racial": {
+  "keyword": "racial",
+  "span": "women's suffrage",
+  "A": 64,
+  "approx": true
+ },
+ "civics_civil_rights_movement::W0::discrimination": {
+  "keyword": "discrimination",
+  "span": "women's suffrage",
+  "A": 196,
+  "approx": true
+ },
+ "civics_civil_rights_movement::W0::movement": {
+  "keyword": "movement",
+  "span": "women's suffrage",
+  "A": 4678,
+  "approx": true
+ },
+ "civics_civil_rights_movement::W1::racial": {
+  "keyword": "racial",
+  "span": "conservation",
+  "A": 712,
+  "approx": true
+ },
+ "civics_civil_rights_movement::W1::discrimination": {
+  "keyword": "discrimination",
+  "span": "conservation",
+  "A": 713,
+  "approx": true
+ },
+ "civics_civil_rights_movement::W1::movement": {
+  "keyword": "movement",
+  "span": "conservation",
+  "A": 21071,
+  "approx": true
+ },
+ "civics_civil_rights_movement::W2::racial": {
+  "keyword": "racial",
+  "span": "prohibition",
+  "A": 4310,
+  "approx": true
+ },
+ "civics_civil_rights_movement::W2::discrimination": {
+  "keyword": "discrimination",
+  "span": "prohibition",
+  "A": 41505,
+  "approx": true
+ },
+ "civics_civil_rights_movement::W2::movement": {
+  "keyword": "movement",
+  "span": "prohibition",
+  "A": 9066,
+  "approx": true
+ },
+ "presidential_term_limit::W0::president": {
+  "keyword": "president",
+  "span": "four",
+  "A": 2018366,
+  "approx": true
+ },
+ "presidential_term_limit::W0::terms": {
+  "keyword": "terms",
+  "span": "four",
+  "A": 553872,
+  "approx": true
+ },
+ "presidential_term_limit::W0::serve": {
+  "keyword": "serve",
+  "span": "four",
+  "A": 189485,
+  "approx": true
+ },
+ "presidential_term_limit::W1::president": {
+  "keyword": "president",
+  "span": "three",
+  "A": 1482111,
+  "approx": true
+ },
+ "presidential_term_limit::W1::terms": {
+  "keyword": "terms",
+  "span": "three",
+  "A": 1010752,
+  "approx": true
+ },
+ "presidential_term_limit::W1::serve": {
+  "keyword": "serve",
+  "span": "three",
+  "A": 241869,
+  "approx": true
+ },
+ "pne_001::W0::Oil": {
+  "keyword": "Oil",
+  "span": "renewable resources",
+  "A": 80,
+  "approx": true
+ },
+ "pne_001::W0::natural gas": {
+  "keyword": "natural gas",
+  "span": "renewable resources",
+  "A": 1277,
+  "approx": true
+ },
+ "pne_001::W0::coal": {
+  "keyword": "coal",
+  "span": "renewable resources",
+  "A": 116,
+  "approx": true
+ },
+ "pne_001::W1::Oil": {
+  "keyword": "Oil",
+  "span": "biofuels",
+  "A": 880,
+  "approx": true
+ },
+ "pne_001::W1::natural gas": {
+  "keyword": "natural gas",
+  "span": "biofuels",
+  "A": 2961,
+  "approx": true
+ },
+ "pne_001::W1::coal": {
+  "keyword": "coal",
+  "span": "biofuels",
+  "A": 984,
+  "approx": true
+ },
+ "pne_001::W2::Oil": {
+  "keyword": "Oil",
+  "span": "geothermal resources",
+  "A": 67,
+  "approx": true
+ },
+ "pne_001::W2::natural gas": {
+  "keyword": "natural gas",
+  "span": "geothermal resources",
+  "A": 128,
+  "approx": true
+ },
+ "pne_001::W2::coal": {
+  "keyword": "coal",
+  "span": "geothermal resources",
+  "A": 0,
+  "approx": true
+ },
+ "pne_002::W0::ear-drop": {
+  "keyword": "ear-drop",
+  "span": "have participants use the ear drops for only one week",
+  "A": 0,
+  "approx": false
+ },
+ "pne_002::W0::medication": {
+  "keyword": "medication",
+  "span": "have participants use the ear drops for only one week",
+  "A": 0,
+  "approx": false
+ },
+ "pne_002::W0::scientist": {
+  "keyword": "scientist",
+  "span": "have participants use the ear drops for only one week",
+  "A": 0,
+  "approx": false
+ },
+ "pne_002::W1::ear-drop": {
+  "keyword": "ear-drop",
+  "span": "create a second group of participants with ear infections who use 15 drops a day",
+  "A": 0,
+  "approx": false
+ },
+ "pne_002::W1::medication": {
+  "keyword": "medication",
+  "span": "create a second group of participants with ear infections who use 15 drops a day",
+  "A": 0,
+  "approx": false
+ },
+ "pne_002::W1::scientist": {
+  "keyword": "scientist",
+  "span": "create a second group of participants with ear infections who use 15 drops a day",
+  "A": 0,
+  "approx": false
+ },
+ "pne_002::W2::ear-drop": {
+  "keyword": "ear-drop",
+  "span": "have participants put ear drops in both their infected ear and their healthy ear",
+  "A": 0,
+  "approx": false
+ },
+ "pne_002::W2::medication": {
+  "keyword": "medication",
+  "span": "have participants put ear drops in both their infected ear and their healthy ear",
+  "A": 0,
+  "approx": false
+ },
+ "pne_002::W2::scientist": {
+  "keyword": "scientist",
+  "span": "have participants put ear drops in both their infected ear and their healthy ear",
+  "A": 0,
+  "approx": false
+ },
+ "pne_003::W0::genetic": {
+  "keyword": "genetic",
+  "span": "attaching the root of one type of plant to the stem of another type of plant",
+  "A": 0,
+  "approx": false
+ },
+ "pne_003::W0::engineering": {
+  "keyword": "engineering",
+  "span": "attaching the root of one type of plant to the stem of another type of plant",
+  "A": 0,
+  "approx": false
+ },
+ "pne_003::W0::example": {
+  "keyword": "example",
+  "span": "attaching the root of one type of plant to the stem of another type of plant",
+  "A": 0,
+  "approx": false
+ },
+ "pne_003::W1::genetic": {
+  "keyword": "genetic",
+  "span": "growing a whole plant from a single cell",
+  "A": 0,
+  "approx": false
+ },
+ "pne_003::W1::engineering": {
+  "keyword": "engineering",
+  "span": "growing a whole plant from a single cell",
+  "A": 0,
+  "approx": false
+ },
+ "pne_003::W1::example": {
+  "keyword": "example",
+  "span": "growing a whole plant from a single cell",
+  "A": 0,
+  "approx": false
+ },
+ "pne_003::W2::genetic": {
+  "keyword": "genetic",
+  "span": "finding the sequences of bases in plant DNA",
+  "A": 0,
+  "approx": false
+ },
+ "pne_003::W2::engineering": {
+  "keyword": "engineering",
+  "span": "finding the sequences of bases in plant DNA",
+  "A": 0,
+  "approx": false
+ },
+ "pne_003::W2::example": {
+  "keyword": "example",
+  "span": "finding the sequences of bases in plant DNA",
+  "A": 0,
+  "approx": false
+ },
+ "pne_004::W0::seasons": {
+  "keyword": "seasons",
+  "span": "distance between the Earth and the sun",
+  "A": 15,
+  "approx": true
+ },
+ "pne_004::W0::cause": {
+  "keyword": "cause",
+  "span": "distance between the Earth and the sun",
+  "A": 0,
+  "approx": true
+ },
+ "pne_004::W0::main": {
+  "keyword": "main",
+  "span": "distance between the Earth and the sun",
+  "A": 0,
+  "approx": true
+ },
+ "pne_004::W1::seasons": {
+  "keyword": "seasons",
+  "span": "speed that the Earth rotates around the sun",
+  "A": 0,
+  "approx": false
+ },
+ "pne_004::W1::cause": {
+  "keyword": "cause",
+  "span": "speed that the Earth rotates around the sun",
+  "A": 0,
+  "approx": false
+ },
+ "pne_004::W1::main": {
+  "keyword": "main",
+  "span": "speed that the Earth rotates around the sun",
+  "A": 0,
+  "approx": false
+ },
+ "pne_004::W2::seasons": {
+  "keyword": "seasons",
+  "span": "changes in the amount of energy coming from the sun",
+  "A": 0,
+  "approx": false
+ },
+ "pne_004::W2::cause": {
+  "keyword": "cause",
+  "span": "changes in the amount of energy coming from the sun",
+  "A": 0,
+  "approx": false
+ },
+ "pne_004::W2::main": {
+  "keyword": "main",
+  "span": "changes in the amount of energy coming from the sun",
+  "A": 0,
+  "approx": false
+ },
+ "pne_005::W0::computer": {
+  "keyword": "computer",
+  "span": "observation",
+  "A": 33090,
+  "approx": true
+ },
+ "pne_005::W0::explanation": {
+  "keyword": "explanation",
+  "span": "observation",
+  "A": 69614,
+  "approx": true
+ },
+ "pne_005::W0::scientific": {
+  "keyword": "scientific",
+  "span": "observation",
+  "A": 26104,
+  "approx": true
+ },
+ "pne_005::W1::computer": {
+  "keyword": "computer",
+  "span": "conclusion",
+  "A": 42845,
+  "approx": true
+ },
+ "pne_005::W1::explanation": {
+  "keyword": "explanation",
+  "span": "conclusion",
+  "A": 65383,
+  "approx": true
+ },
+ "pne_005::W1::scientific": {
+  "keyword": "scientific",
+  "span": "conclusion",
+  "A": 69569,
+  "approx": true
+ },
+ "pne_005::W2::computer": {
+  "keyword": "computer",
+  "span": "experiment",
+  "A": 105002,
+  "approx": true
+ },
+ "pne_005::W2::explanation": {
+  "keyword": "explanation",
+  "span": "experiment",
+  "A": 89293,
+  "approx": true
+ },
+ "pne_005::W2::scientific": {
+  "keyword": "scientific",
+  "span": "experiment",
+  "A": 27504,
+  "approx": true
+ },
+ "pne_006::W0::incubation": {
+  "keyword": "incubation",
+  "span": "builds up immunity to a disease",
+  "A": 0,
+  "approx": false
+ },
+ "pne_006::W0::period": {
+  "keyword": "period",
+  "span": "builds up immunity to a disease",
+  "A": 0,
+  "approx": false
+ },
+ "pne_006::W0::someone": {
+  "keyword": "someone",
+  "span": "builds up immunity to a disease",
+  "A": 0,
+  "approx": false
+ },
+ "pne_006::W1::incubation": {
+  "keyword": "incubation",
+  "span": "is recovering after being sick",
+  "A": 0,
+  "approx": true
+ },
+ "pne_006::W1::period": {
+  "keyword": "period",
+  "span": "is recovering after being sick",
+  "A": 0,
+  "approx": true
+ },
+ "pne_006::W1::someone": {
+  "keyword": "someone",
+  "span": "is recovering after being sick",
+  "A": 0,
+  "approx": true
+ },
+ "pne_007::W0::forest": {
+  "keyword": "forest",
+  "span": "decreased carbon dioxide",
+  "A": 0,
+  "approx": true
+ },
+ "pne_007::W0::removed": {
+  "keyword": "removed",
+  "span": "decreased carbon dioxide",
+  "A": 0,
+  "approx": true
+ },
+ "pne_007::W0::large areas": {
+  "keyword": "large areas",
+  "span": "decreased carbon dioxide",
+  "A": 0,
+  "approx": false
+ },
+ "pne_007::W1::forest": {
+  "keyword": "forest",
+  "span": "colder temperatures",
+  "A": 22,
+  "approx": true
+ },
+ "pne_007::W1::removed": {
+  "keyword": "removed",
+  "span": "colder temperatures",
+  "A": 27,
+  "approx": true
+ },
+ "pne_007::W1::large areas": {
+  "keyword": "large areas",
+  "span": "colder temperatures",
+  "A": 1,
+  "approx": false
+ },
+ "pne_007::W2::forest": {
+  "keyword": "forest",
+  "span": "greater oxygen production",
+  "A": 0,
+  "approx": true
+ },
+ "pne_007::W2::removed": {
+  "keyword": "removed",
+  "span": "greater oxygen production",
+  "A": 0,
+  "approx": true
+ },
+ "pne_007::W2::large areas": {
+  "keyword": "large areas",
+  "span": "greater oxygen production",
+  "A": 0,
+  "approx": false
+ },
+ "pne_008::W0::antacid": {
+  "keyword": "antacid",
+  "span": "neutral",
+  "A": 1100,
+  "approx": true
+ },
+ "pne_008::W0::stomach": {
+  "keyword": "stomach",
+  "span": "neutral",
+  "A": 18057,
+  "approx": true
+ },
+ "pne_008::W0::relieves": {
+  "keyword": "relieves",
+  "span": "neutral",
+  "A": 165,
+  "approx": true
+ },
+ "pne_008::W1::antacid": {
+  "keyword": "antacid",
+  "span": "acids",
+  "A": 225,
+  "approx": true
+ },
+ "pne_008::W1::stomach": {
+  "keyword": "stomach",
+  "span": "acids",
+  "A": 17243,
+  "approx": true
+ },
+ "pne_008::W1::relieves": {
+  "keyword": "relieves",
+  "span": "acids",
+  "A": 166,
+  "approx": true
+ },
+ "pne_008::W2::antacid": {
+  "keyword": "antacid",
+  "span": "isotopes",
+  "A": 0,
+  "approx": false
+ },
+ "pne_008::W2::stomach": {
+  "keyword": "stomach",
+  "span": "isotopes",
+  "A": 1173,
+  "approx": true
+ },
+ "pne_008::W2::relieves": {
+  "keyword": "relieves",
+  "span": "isotopes",
+  "A": 0,
+  "approx": false
+ },
+ "pne_009::W0::overuse": {
+  "keyword": "overuse",
+  "span": "antibiotics can cause secondary infections",
+  "A": 0,
+  "approx": false
+ },
+ "pne_009::W0::concern": {
+  "keyword": "concern",
+  "span": "antibiotics can cause secondary infections",
+  "A": 0,
+  "approx": false
+ },
+ "pne_009::W0::major": {
+  "keyword": "major",
+  "span": "antibiotics can cause secondary infections",
+  "A": 0,
+  "approx": false
+ },
+ "pne_009::W1::overuse": {
+  "keyword": "overuse",
+  "span": "there will be an antibiotic shortage",
+  "A": 0,
+  "approx": false
+ },
+ "pne_009::W1::concern": {
+  "keyword": "concern",
+  "span": "there will be an antibiotic shortage",
+  "A": 0,
+  "approx": false
+ },
+ "pne_009::W1::major": {
+  "keyword": "major",
+  "span": "there will be an antibiotic shortage",
+  "A": 0,
+  "approx": false
+ },
+ "pne_009::W2::overuse": {
+  "keyword": "overuse",
+  "span": "antibiotics will get into the water system",
+  "A": 0,
+  "approx": false
+ },
+ "pne_009::W2::concern": {
+  "keyword": "concern",
+  "span": "antibiotics will get into the water system",
+  "A": 0,
+  "approx": false
+ },
+ "pne_009::W2::major": {
+  "keyword": "major",
+  "span": "antibiotics will get into the water system",
+  "A": 0,
+  "approx": false
+ },
+ "pne_011::W0::icy core": {
+  "keyword": "icy core",
+  "span": "asteroid",
+  "A": 6,
+  "approx": true
+ },
+ "pne_011::W0::dust": {
+  "keyword": "dust",
+  "span": "asteroid",
+  "A": 19335,
+  "approx": true
+ },
+ "pne_011::W0::tail": {
+  "keyword": "tail",
+  "span": "asteroid",
+  "A": 1864,
+  "approx": true
+ },
+ "pne_011::W1::icy core": {
+  "keyword": "icy core",
+  "span": "star",
+  "A": 0,
+  "approx": true
+ },
+ "pne_011::W1::dust": {
+  "keyword": "dust",
+  "span": "star",
+  "A": 1540921,
+  "approx": true
+ },
+ "pne_011::W1::tail": {
+  "keyword": "tail",
+  "span": "star",
+  "A": 77100,
+  "approx": true
+ },
+ "pne_012::W0::Cellphone": {
+  "keyword": "Cellphone",
+  "span": "sound waves",
+  "A": 1,
+  "approx": false
+ },
+ "pne_012::W0::calls": {
+  "keyword": "calls",
+  "span": "sound waves",
+  "A": 440,
+  "approx": true
+ },
+ "pne_012::W0::received": {
+  "keyword": "received",
+  "span": "sound waves",
+  "A": 4647,
+  "approx": true
+ },
+ "pne_012::W1::Cellphone": {
+  "keyword": "Cellphone",
+  "span": "light waves",
+  "A": 0,
+  "approx": false
+ },
+ "pne_012::W1::calls": {
+  "keyword": "calls",
+  "span": "light waves",
+  "A": 46,
+  "approx": true
+ },
+ "pne_012::W1::received": {
+  "keyword": "received",
+  "span": "light waves",
+  "A": 235,
+  "approx": true
+ },
+ "pne_012::W2::Cellphone": {
+  "keyword": "Cellphone",
+  "span": "gravity waves",
+  "A": 0,
+  "approx": false
+ },
+ "pne_012::W2::calls": {
+  "keyword": "calls",
+  "span": "gravity waves",
+  "A": 0,
+  "approx": true
+ },
+ "pne_012::W2::received": {
+  "keyword": "received",
+  "span": "gravity waves",
+  "A": 117,
+  "approx": true
+ },
+ "pne_014::W0::light-year": {
+  "keyword": "light-year",
+  "span": "time",
+  "A": 516,
+  "approx": true
+ },
+ "pne_014::W0::measure": {
+  "keyword": "measure",
+  "span": "time",
+  "A": 1240335,
+  "approx": true
+ },
+ "pne_014::W1::light-year": {
+  "keyword": "light-year",
+  "span": "brightness",
+  "A": 1151,
+  "approx": true
+ },
+ "pne_014::W1::measure": {
+  "keyword": "measure",
+  "span": "brightness",
+  "A": 17041,
+  "approx": true
+ },
+ "pne_014::W2::light-year": {
+  "keyword": "light-year",
+  "span": "weight",
+  "A": 57,
+  "approx": true
+ },
+ "pne_014::W2::measure": {
+  "keyword": "measure",
+  "span": "weight",
+  "A": 358591,
+  "approx": true
+ },
+ "pne_015::W0::altitude": {
+  "keyword": "altitude",
+  "span": "same temperature in Denver as in",
+  "A": 0,
+  "approx": false
+ },
+ "pne_015::W0::Los Angeles": {
+  "keyword": "Los Angeles",
+  "span": "same temperature in Denver as in",
+  "A": 0,
+  "approx": false
+ },
+ "pne_015::W0::boils": {
+  "keyword": "boils",
+  "span": "same temperature in Denver as in",
+  "A": 0,
+  "approx": false
+ },
+ "pne_015::W1::altitude": {
+  "keyword": "altitude",
+  "span": "higher temperature in Denver than in",
+  "A": 0,
+  "approx": true
+ },
+ "pne_015::W1::Los Angeles": {
+  "keyword": "Los Angeles",
+  "span": "higher temperature in Denver than in",
+  "A": 0,
+  "approx": true
+ },
+ "pne_015::W1::boils": {
+  "keyword": "boils",
+  "span": "higher temperature in Denver than in",
+  "A": 0,
+  "approx": false
+ },
+ "pne_016::W0::loudness": {
+  "keyword": "loudness",
+  "span": "frequency",
+  "A": 31669,
+  "approx": true
+ },
+ "pne_016::W0::sound wave": {
+  "keyword": "sound wave",
+  "span": "frequency",
+  "A": 10846,
+  "approx": true
+ },
+ "pne_016::W0::determined": {
+  "keyword": "determined",
+  "span": "frequency",
+  "A": 118518,
+  "approx": true
+ },
+ "pne_016::W1::loudness": {
+  "keyword": "loudness",
+  "span": "wavelength",
+  "A": 83,
+  "approx": true
+ },
+ "pne_016::W1::sound wave": {
+  "keyword": "sound wave",
+  "span": "wavelength",
+  "A": 1090,
+  "approx": true
+ },
+ "pne_016::W1::determined": {
+  "keyword": "determined",
+  "span": "wavelength",
+  "A": 7725,
+  "approx": true
+ },
+ "pne_016::W2::loudness": {
+  "keyword": "loudness",
+  "span": "velocity",
+  "A": 740,
+  "approx": true
+ },
+ "pne_016::W2::sound wave": {
+  "keyword": "sound wave",
+  "span": "velocity",
+  "A": 3093,
+  "approx": true
+ },
+ "pne_016::W2::determined": {
+  "keyword": "determined",
+  "span": "velocity",
+  "A": 17650,
+  "approx": true
+ },
+ "pne_017::W0::nuclear energy": {
+  "keyword": "nuclear energy",
+  "span": "nitrogen",
+  "A": 367,
+  "approx": true
+ },
+ "pne_017::W0::nuclear weapons": {
+  "keyword": "nuclear weapons",
+  "span": "nitrogen",
+  "A": 92,
+  "approx": true
+ },
+ "pne_017::W0::element": {
+  "keyword": "element",
+  "span": "nitrogen",
+  "A": 33008,
+  "approx": true
+ },
+ "pne_017::W1::nuclear energy": {
+  "keyword": "nuclear energy",
+  "span": "sodium chloride",
+  "A": 4,
+  "approx": false
+ },
+ "pne_017::W1::nuclear weapons": {
+  "keyword": "nuclear weapons",
+  "span": "sodium chloride",
+  "A": 0,
+  "approx": true
+ },
+ "pne_017::W1::element": {
+  "keyword": "element",
+  "span": "sodium chloride",
+  "A": 558,
+  "approx": true
+ },
+ "pne_017::W2::nuclear energy": {
+  "keyword": "nuclear energy",
+  "span": "carbon dioxide",
+  "A": 1329,
+  "approx": true
+ },
+ "pne_017::W2::nuclear weapons": {
+  "keyword": "nuclear weapons",
+  "span": "carbon dioxide",
+  "A": 199,
+  "approx": true
+ },
+ "pne_017::W2::element": {
+  "keyword": "element",
+  "span": "carbon dioxide",
+  "A": 4553,
+  "approx": true
+ },
+ "pne_018::W0::polio": {
+  "keyword": "polio",
+  "span": "Marie Curie",
+  "A": 24,
+  "approx": false
+ },
+ "pne_018::W0::vaccine": {
+  "keyword": "vaccine",
+  "span": "Marie Curie",
+  "A": 68,
+  "approx": true
+ },
+ "pne_018::W0::developed": {
+  "keyword": "developed",
+  "span": "Marie Curie",
+  "A": 653,
+  "approx": true
+ },
+ "pne_018::W1::polio": {
+  "keyword": "polio",
+  "span": "Isaac Newton",
+  "A": 6,
+  "approx": false
+ },
+ "pne_018::W1::vaccine": {
+  "keyword": "vaccine",
+  "span": "Isaac Newton",
+  "A": 38,
+  "approx": true
+ },
+ "pne_018::W1::developed": {
+  "keyword": "developed",
+  "span": "Isaac Newton",
+  "A": 1351,
+  "approx": true
+ },
+ "pne_018::W2::polio": {
+  "keyword": "polio",
+  "span": "Albert Einstein",
+  "A": 75,
+  "approx": false
+ },
+ "pne_018::W2::vaccine": {
+  "keyword": "vaccine",
+  "span": "Albert Einstein",
+  "A": 168,
+  "approx": true
+ },
+ "pne_018::W2::developed": {
+  "keyword": "developed",
+  "span": "Albert Einstein",
+  "A": 1569,
+  "approx": true
+ },
+ "pne_019::W0::stars": {
+  "keyword": "stars",
+  "span": "astronomy",
+  "A": 31345,
+  "approx": true
+ },
+ "pne_019::W0::planets": {
+  "keyword": "planets",
+  "span": "astronomy",
+  "A": 15543,
+  "approx": true
+ },
+ "pne_019::W0::human behavior": {
+  "keyword": "human behavior",
+  "span": "astronomy",
+  "A": 94,
+  "approx": false
+ },
+ "pne_019::W1::stars": {
+  "keyword": "stars",
+  "span": "alchemy",
+  "A": 441,
+  "approx": true
+ },
+ "pne_019::W1::planets": {
+  "keyword": "planets",
+  "span": "alchemy",
+  "A": 434,
+  "approx": true
+ },
+ "pne_019::W1::human behavior": {
+  "keyword": "human behavior",
+  "span": "alchemy",
+  "A": 40,
+  "approx": false
+ },
+ "pne_019::W2::stars": {
+  "keyword": "stars",
+  "span": "meteorology",
+  "A": 210,
+  "approx": true
+ },
+ "pne_019::W2::planets": {
+  "keyword": "planets",
+  "span": "meteorology",
+  "A": 274,
+  "approx": true
+ },
+ "pne_019::W2::human behavior": {
+  "keyword": "human behavior",
+  "span": "meteorology",
+  "A": 32,
+  "approx": false
+ },
+ "pne_020::W0::Nanotechnology": {
+  "keyword": "Nanotechnology",
+  "span": "hot",
+  "A": 99,
+  "approx": true
+ },
+ "pne_020::W0::extremely": {
+  "keyword": "extremely",
+  "span": "hot",
+  "A": 67671,
+  "approx": true
+ },
+ "pne_020::W0::deals": {
+  "keyword": "deals",
+  "span": "hot",
+  "A": 27403,
+  "approx": true
+ },
+ "pne_020::W1::Nanotechnology": {
+  "keyword": "Nanotechnology",
+  "span": "large",
+  "A": 466,
+  "approx": true
+ },
+ "pne_020::W1::extremely": {
+  "keyword": "extremely",
+  "span": "large",
+  "A": 4040237,
+  "approx": true
+ },
+ "pne_020::W1::deals": {
+  "keyword": "deals",
+  "span": "large",
+  "A": 62654,
+  "approx": true
+ },
+ "pne_020::W2::Nanotechnology": {
+  "keyword": "Nanotechnology",
+  "span": "cold",
+  "A": 25,
+  "approx": true
+ },
+ "pne_020::W2::extremely": {
+  "keyword": "extremely",
+  "span": "cold",
+  "A": 49842,
+  "approx": true
+ },
+ "pne_020::W2::deals": {
+  "keyword": "deals",
+  "span": "cold",
+  "A": 7604,
+  "approx": true
+ },
+ "pne_021::W0::chemical": {
+  "keyword": "chemical",
+  "span": "sugar dissolving",
+  "A": 142,
+  "approx": true
+ },
+ "pne_021::W0::reaction": {
+  "keyword": "reaction",
+  "span": "sugar dissolving",
+  "A": 0,
+  "approx": true
+ },
+ "pne_021::W0::example": {
+  "keyword": "example",
+  "span": "sugar dissolving",
+  "A": 0,
+  "approx": true
+ },
+ "pne_021::W1::chemical": {
+  "keyword": "chemical",
+  "span": "water boiling",
+  "A": 308,
+  "approx": true
+ },
+ "pne_021::W1::reaction": {
+  "keyword": "reaction",
+  "span": "water boiling",
+  "A": 60,
+  "approx": true
+ },
+ "pne_021::W1::example": {
+  "keyword": "example",
+  "span": "water boiling",
+  "A": 0,
+  "approx": true
+ },
+ "pne_022::W0::red blood cells": {
+  "keyword": "red blood cells",
+  "span": "to fight disease in the body",
+  "A": 0,
+  "approx": false
+ },
+ "pne_022::W0::function": {
+  "keyword": "function",
+  "span": "to fight disease in the body",
+  "A": 0,
+  "approx": false
+ },
+ "pne_022::W0::main": {
+  "keyword": "main",
+  "span": "to fight disease in the body",
+  "A": 0,
+  "approx": false
+ },
+ "pne_022::W1::red blood cells": {
+  "keyword": "red blood cells",
+  "span": "to help the blood to clot",
+  "A": 0,
+  "approx": false
+ },
+ "pne_022::W1::function": {
+  "keyword": "function",
+  "span": "to help the blood to clot",
+  "A": 0,
+  "approx": true
+ },
+ "pne_022::W1::main": {
+  "keyword": "main",
+  "span": "to help the blood to clot",
+  "A": 0,
+  "approx": true
+ },
+ "pne_023::W0::atmosphere": {
+  "keyword": "atmosphere",
+  "span": "hydrogen",
+  "A": 45689,
+  "approx": true
+ },
+ "pne_023::W0::temperatures": {
+  "keyword": "temperatures",
+  "span": "hydrogen",
+  "A": 89284,
+  "approx": true
+ },
+ "pne_023::W0::scientists": {
+  "keyword": "scientists",
+  "span": "hydrogen",
+  "A": 9062,
+  "approx": true
+ },
+ "pne_023::W1::atmosphere": {
+  "keyword": "atmosphere",
+  "span": "helium",
+  "A": 35204,
+  "approx": true
+ },
+ "pne_023::W1::temperatures": {
+  "keyword": "temperatures",
+  "span": "helium",
+  "A": 31381,
+  "approx": true
+ },
+ "pne_023::W1::scientists": {
+  "keyword": "scientists",
+  "span": "helium",
+  "A": 4414,
+  "approx": true
+ },
+ "pne_023::W2::atmosphere": {
+  "keyword": "atmosphere",
+  "span": "radon",
+  "A": 1638,
+  "approx": true
+ },
+ "pne_023::W2::temperatures": {
+  "keyword": "temperatures",
+  "span": "radon",
+  "A": 419,
+  "approx": true
+ },
+ "pne_023::W2::scientists": {
+  "keyword": "scientists",
+  "span": "radon",
+  "A": 875,
+  "approx": true
+ },
+ "pne_024::W0::Sunscreen": {
+  "keyword": "Sunscreen",
+  "span": "infrared",
+  "A": 7,
+  "approx": true
+ },
+ "pne_024::W0::skin": {
+  "keyword": "skin",
+  "span": "infrared",
+  "A": 18589,
+  "approx": true
+ },
+ "pne_024::W0::radiation": {
+  "keyword": "radiation",
+  "span": "infrared",
+  "A": 112847,
+  "approx": true
+ },
+ "pne_024::W1::Sunscreen": {
+  "keyword": "Sunscreen",
+  "span": "X-ray",
+  "A": 0,
+  "approx": true
+ },
+ "pne_024::W1::skin": {
+  "keyword": "skin",
+  "span": "X-ray",
+  "A": 17718,
+  "approx": true
+ },
+ "pne_024::W1::radiation": {
+  "keyword": "radiation",
+  "span": "X-ray",
+  "A": 257533,
+  "approx": true
+ },
+ "pne_024::W2::Sunscreen": {
+  "keyword": "Sunscreen",
+  "span": "microwave",
+  "A": 0,
+  "approx": true
+ },
+ "pne_024::W2::skin": {
+  "keyword": "skin",
+  "span": "microwave",
+  "A": 6597,
+  "approx": true
+ },
+ "pne_024::W2::radiation": {
+  "keyword": "radiation",
+  "span": "microwave",
+  "A": 166393,
+  "approx": true
+ },
+ "pne_026::W0::fracking": {
+  "keyword": "fracking",
+  "span": "coal",
+  "A": 5143,
+  "approx": true
+ },
+ "pne_026::W0::natural resource": {
+  "keyword": "natural resource",
+  "span": "coal",
+  "A": 529,
+  "approx": true
+ },
+ "pne_026::W0::extracted": {
+  "keyword": "extracted",
+  "span": "coal",
+  "A": 1655,
+  "approx": true
+ },
+ "pne_026::W1::fracking": {
+  "keyword": "fracking",
+  "span": "diamonds",
+  "A": 6,
+  "approx": true
+ },
+ "pne_026::W1::natural resource": {
+  "keyword": "natural resource",
+  "span": "diamonds",
+  "A": 254,
+  "approx": true
+ },
+ "pne_026::W1::extracted": {
+  "keyword": "extracted",
+  "span": "diamonds",
+  "A": 1757,
+  "approx": true
+ },
+ "pne_026::W2::fracking": {
+  "keyword": "fracking",
+  "span": "silicon",
+  "A": 65,
+  "approx": true
+ },
+ "pne_026::W2::natural resource": {
+  "keyword": "natural resource",
+  "span": "silicon",
+  "A": 6,
+  "approx": true
+ },
+ "pne_026::W2::extracted": {
+  "keyword": "extracted",
+  "span": "silicon",
+  "A": 3281,
+  "approx": true
+ },
+ "pne_027::W0::astronomers": {
+  "keyword": "astronomers",
+  "span": "Neptune",
+  "A": 4578,
+  "approx": false
+ },
+ "pne_027::W0::planet": {
+  "keyword": "planet",
+  "span": "Neptune",
+  "A": 57220,
+  "approx": true
+ },
+ "pne_027::W0::no longer": {
+  "keyword": "no longer",
+  "span": "Neptune",
+  "A": 1226,
+  "approx": true
+ },
+ "pne_027::W1::astronomers": {
+  "keyword": "astronomers",
+  "span": "Mercury",
+  "A": 3086,
+  "approx": true
+ },
+ "pne_027::W1::planet": {
+  "keyword": "planet",
+  "span": "Mercury",
+  "A": 65557,
+  "approx": true
+ },
+ "pne_027::W1::no longer": {
+  "keyword": "no longer",
+  "span": "Mercury",
+  "A": 2829,
+  "approx": true
+ },
+ "pne_027::W2::astronomers": {
+  "keyword": "astronomers",
+  "span": "Saturn",
+  "A": 4895,
+  "approx": true
+ },
+ "pne_027::W2::planet": {
+  "keyword": "planet",
+  "span": "Saturn",
+  "A": 112482,
+  "approx": true
+ },
+ "pne_027::W2::no longer": {
+  "keyword": "no longer",
+  "span": "Saturn",
+  "A": 2654,
+  "approx": true
+ },
+ "pne_028::W0::tsunami": {
+  "keyword": "tsunami",
+  "span": "very warm ocean current",
+  "A": 0,
+  "approx": false
+ },
+ "pne_028::W0::caused": {
+  "keyword": "caused",
+  "span": "very warm ocean current",
+  "A": 0,
+  "approx": false
+ },
+ "pne_028::W1::tsunami": {
+  "keyword": "tsunami",
+  "span": "melting glacier",
+  "A": 6,
+  "approx": false
+ },
+ "pne_028::W1::caused": {
+  "keyword": "caused",
+  "span": "melting glacier",
+  "A": 0,
+  "approx": true
+ },
+ "pne_028::W2::tsunami": {
+  "keyword": "tsunami",
+  "span": "large school of fish",
+  "A": 1,
+  "approx": false
+ },
+ "pne_028::W2::caused": {
+  "keyword": "caused",
+  "span": "large school of fish",
+  "A": 0,
+  "approx": true
+ },
+ "pne_029::W0::Mars": {
+  "keyword": "Mars",
+  "span": "mold",
+  "A": 517,
+  "approx": true
+ },
+ "pne_029::W0::discovered": {
+  "keyword": "discovered",
+  "span": "mold",
+  "A": 7494,
+  "approx": true
+ },
+ "pne_029::W0::Scientists": {
+  "keyword": "Scientists",
+  "span": "mold",
+  "A": 256,
+  "approx": true
+ },
+ "pne_029::W1::Mars": {
+  "keyword": "Mars",
+  "span": "platinum",
+  "A": 750,
+  "approx": true
+ },
+ "pne_029::W1::discovered": {
+  "keyword": "discovered",
+  "span": "platinum",
+  "A": 2670,
+  "approx": true
+ },
+ "pne_029::W1::Scientists": {
+  "keyword": "Scientists",
+  "span": "platinum",
+  "A": 195,
+  "approx": true
+ },
+ "pne_029::W2::Mars": {
+  "keyword": "Mars",
+  "span": "plants",
+  "A": 12832,
+  "approx": true
+ },
+ "pne_029::W2::discovered": {
+  "keyword": "discovered",
+  "span": "plants",
+  "A": 74679,
+  "approx": true
+ },
+ "pne_029::W2::Scientists": {
+  "keyword": "Scientists",
+  "span": "plants",
+  "A": 3904,
+  "approx": true
+ },
+ "pne_030::W0::Stem cells": {
+  "keyword": "Stem cells",
+  "span": "they are found only in bone marrow",
+  "A": 0,
+  "approx": false
+ },
+ "pne_030::W0::other cells": {
+  "keyword": "other cells",
+  "span": "they are found only in bone marrow",
+  "A": 0,
+  "approx": false
+ },
+ "pne_030::W0::because": {
+  "keyword": "because",
+  "span": "they are found only in bone marrow",
+  "A": 0,
+  "approx": false
+ },
+ "pne_030::W1::Stem cells": {
+  "keyword": "Stem cells",
+  "span": "they are found only in plants",
+  "A": 0,
+  "approx": false
+ },
+ "pne_030::W1::other cells": {
+  "keyword": "other cells",
+  "span": "they are found only in plants",
+  "A": 0,
+  "approx": false
+ },
+ "pne_030::W1::because": {
+  "keyword": "because",
+  "span": "they are found only in plants",
+  "A": 0,
+  "approx": true
+ },
+ "pne_031::W0::Christian Gospels": {
+  "keyword": "Christian Gospels",
+  "span": "Peter",
+  "A": 0,
+  "approx": true
+ },
+ "pne_031::W0::Sermon on the Mount": {
+  "keyword": "Sermon on the Mount",
+  "span": "Peter",
+  "A": 92,
+  "approx": true
+ },
+ "pne_031::W0::delivered": {
+  "keyword": "delivered",
+  "span": "Peter",
+  "A": 13233,
+  "approx": true
+ },
+ "pne_031::W1::Christian Gospels": {
+  "keyword": "Christian Gospels",
+  "span": "Paul",
+  "A": 156,
+  "approx": true
+ },
+ "pne_031::W1::Sermon on the Mount": {
+  "keyword": "Sermon on the Mount",
+  "span": "Paul",
+  "A": 1436,
+  "approx": true
+ },
+ "pne_031::W1::delivered": {
+  "keyword": "delivered",
+  "span": "Paul",
+  "A": 23195,
+  "approx": true
+ },
+ "pne_031::W2::Christian Gospels": {
+  "keyword": "Christian Gospels",
+  "span": "John",
+  "A": 0,
+  "approx": true
+ },
+ "pne_031::W2::Sermon on the Mount": {
+  "keyword": "Sermon on the Mount",
+  "span": "John",
+  "A": 535,
+  "approx": true
+ },
+ "pne_031::W2::delivered": {
+  "keyword": "delivered",
+  "span": "John",
+  "A": 92996,
+  "approx": true
+ },
+ "pne_032::W0::agnostic": {
+  "keyword": "agnostic",
+  "span": "does not believe in God",
+  "A": 52,
+  "approx": false
+ },
+ "pne_032::W0::someone": {
+  "keyword": "someone",
+  "span": "does not believe in God",
+  "A": 0,
+  "approx": true
+ },
+ "pne_032::W1::agnostic": {
+  "keyword": "agnostic",
+  "span": "believes in God",
+  "A": 89,
+  "approx": false
+ },
+ "pne_032::W1::someone": {
+  "keyword": "someone",
+  "span": "believes in God",
+  "A": 225,
+  "approx": true
+ },
+ "pne_032::W2::agnostic": {
+  "keyword": "agnostic",
+  "span": "believes in multiple gods",
+  "A": 2,
+  "approx": false
+ },
+ "pne_032::W2::someone": {
+  "keyword": "someone",
+  "span": "believes in multiple gods",
+  "A": 0,
+  "approx": true
+ },
+ "pne_033::W0::Commandments": {
+  "keyword": "Commandments",
+  "span": "Keep the Sabbath holy",
+  "A": 3,
+  "approx": false
+ },
+ "pne_033::W0::Ten": {
+  "keyword": "Ten",
+  "span": "Keep the Sabbath holy",
+  "A": 0,
+  "approx": true
+ },
+ "pne_033::W0::one": {
+  "keyword": "one",
+  "span": "Keep the Sabbath holy",
+  "A": 0,
+  "approx": true
+ },
+ "pne_033::W1::Commandments": {
+  "keyword": "Commandments",
+  "span": "Do not commit adultery",
+  "A": 53,
+  "approx": false
+ },
+ "pne_033::W1::Ten": {
+  "keyword": "Ten",
+  "span": "Do not commit adultery",
+  "A": 0,
+  "approx": true
+ },
+ "pne_033::W1::one": {
+  "keyword": "one",
+  "span": "Do not commit adultery",
+  "A": 0,
+  "approx": true
+ },
+ "pne_033::W2::Commandments": {
+  "keyword": "Commandments",
+  "span": "Do not steal",
+  "A": 64,
+  "approx": false
+ },
+ "pne_033::W2::Ten": {
+  "keyword": "Ten",
+  "span": "Do not steal",
+  "A": 60,
+  "approx": true
+ },
+ "pne_033::W2::one": {
+  "keyword": "one",
+  "span": "Do not steal",
+  "A": 0,
+  "approx": true
+ },
+ "pne_034::W0::Rosh": {
+  "keyword": "Rosh",
+  "span": "Day of Atonement",
+  "A": 726,
+  "approx": false
+ },
+ "pne_034::W0::Hashana": {
+  "keyword": "Hashana",
+  "span": "Day of Atonement",
+  "A": 132,
+  "approx": false
+ },
+ "pne_034::W0::holiday": {
+  "keyword": "holiday",
+  "span": "Day of Atonement",
+  "A": 302,
+  "approx": true
+ },
+ "pne_034::W1::Rosh": {
+  "keyword": "Rosh",
+  "span": "festival during which candles are lit for eight nights",
+  "A": 0,
+  "approx": false
+ },
+ "pne_034::W1::Hashana": {
+  "keyword": "Hashana",
+  "span": "festival during which candles are lit for eight nights",
+  "A": 0,
+  "approx": false
+ },
+ "pne_034::W1::holiday": {
+  "keyword": "holiday",
+  "span": "festival during which candles are lit for eight nights",
+  "A": 0,
+  "approx": false
+ },
+ "pne_034::W2::Rosh": {
+  "keyword": "Rosh",
+  "span": "celebration of the end of the Torah reading cycle",
+  "A": 0,
+  "approx": false
+ },
+ "pne_034::W2::Hashana": {
+  "keyword": "Hashana",
+  "span": "celebration of the end of the Torah reading cycle",
+  "A": 0,
+  "approx": false
+ },
+ "pne_034::W2::holiday": {
+  "keyword": "holiday",
+  "span": "celebration of the end of the Torah reading cycle",
+  "A": 0,
+  "approx": true
+ },
+ "pne_035::W0::Muslim tradition": {
+  "keyword": "Muslim tradition",
+  "span": "Jerusalem",
+  "A": 212,
+  "approx": true
+ },
+ "pne_035::W0::pilgrimage": {
+  "keyword": "pilgrimage",
+  "span": "Jerusalem",
+  "A": 14185,
+  "approx": true
+ },
+ "pne_035::W0::believers": {
+  "keyword": "believers",
+  "span": "Jerusalem",
+  "A": 13961,
+  "approx": true
+ },
+ "pne_035::W1::Muslim tradition": {
+  "keyword": "Muslim tradition",
+  "span": "Medina",
+  "A": 166,
+  "approx": false
+ },
+ "pne_035::W1::pilgrimage": {
+  "keyword": "pilgrimage",
+  "span": "Medina",
+  "A": 3426,
+  "approx": false
+ },
+ "pne_035::W1::believers": {
+  "keyword": "believers",
+  "span": "Medina",
+  "A": 975,
+  "approx": true
+ },
+ "pne_035::W2::Muslim tradition": {
+  "keyword": "Muslim tradition",
+  "span": "Cairo",
+  "A": 36,
+  "approx": true
+ },
+ "pne_035::W2::pilgrimage": {
+  "keyword": "pilgrimage",
+  "span": "Cairo",
+  "A": 1244,
+  "approx": true
+ },
+ "pne_035::W2::believers": {
+  "keyword": "believers",
+  "span": "Cairo",
+  "A": 768,
+  "approx": true
+ },
+ "pne_036::W0::Thailand": {
+  "keyword": "Thailand",
+  "span": "Hinduism",
+  "A": 699,
+  "approx": true
+ },
+ "pne_036::W0::follow": {
+  "keyword": "follow",
+  "span": "Hinduism",
+  "A": 113318,
+  "approx": true
+ },
+ "pne_036::W0::people": {
+  "keyword": "people",
+  "span": "Hinduism",
+  "A": 18441,
+  "approx": true
+ },
+ "pne_036::W1::Thailand": {
+  "keyword": "Thailand",
+  "span": "Islam",
+  "A": 4439,
+  "approx": true
+ },
+ "pne_036::W1::follow": {
+  "keyword": "follow",
+  "span": "Islam",
+  "A": 1177355,
+  "approx": true
+ },
+ "pne_036::W1::people": {
+  "keyword": "people",
+  "span": "Islam",
+  "A": 499623,
+  "approx": true
+ },
+ "pne_036::W2::Thailand": {
+  "keyword": "Thailand",
+  "span": "Christianity",
+  "A": 648,
+  "approx": true
+ },
+ "pne_036::W2::follow": {
+  "keyword": "follow",
+  "span": "Christianity",
+  "A": 450378,
+  "approx": true
+ },
+ "pne_036::W2::people": {
+  "keyword": "people",
+  "span": "Christianity",
+  "A": 171227,
+  "approx": true
+ },
+ "pne_036::W3::Thailand": {
+  "keyword": "Thailand",
+  "span": "Sikhism",
+  "A": 30,
+  "approx": true
+ },
+ "pne_036::W3::follow": {
+  "keyword": "follow",
+  "span": "Sikhism",
+  "A": 28437,
+  "approx": true
+ },
+ "pne_036::W3::people": {
+  "keyword": "people",
+  "span": "Sikhism",
+  "A": 2593,
+  "approx": true
+ },
+ "pne_037::W0::Indonesia": {
+  "keyword": "Indonesia",
+  "span": "Hinduism",
+  "A": 2575,
+  "approx": true
+ },
+ "pne_037::W0::follow": {
+  "keyword": "follow",
+  "span": "Hinduism",
+  "A": 113318,
+  "approx": true
+ },
+ "pne_037::W0::people": {
+  "keyword": "people",
+  "span": "Hinduism",
+  "A": 18441,
+  "approx": true
+ },
+ "pne_037::W1::Indonesia": {
+  "keyword": "Indonesia",
+  "span": "Buddhism",
+  "A": 2388,
+  "approx": true
+ },
+ "pne_037::W1::follow": {
+  "keyword": "follow",
+  "span": "Buddhism",
+  "A": 249205,
+  "approx": true
+ },
+ "pne_037::W1::people": {
+  "keyword": "people",
+  "span": "Buddhism",
+  "A": 34910,
+  "approx": true
+ },
+ "pne_037::W2::Indonesia": {
+  "keyword": "Indonesia",
+  "span": "Christianity",
+  "A": 1633,
+  "approx": true
+ },
+ "pne_037::W2::follow": {
+  "keyword": "follow",
+  "span": "Christianity",
+  "A": 450378,
+  "approx": true
+ },
+ "pne_037::W2::people": {
+  "keyword": "people",
+  "span": "Christianity",
+  "A": 171227,
+  "approx": true
+ },
+ "pne_037::W3::Indonesia": {
+  "keyword": "Indonesia",
+  "span": "Sikhism",
+  "A": 35,
+  "approx": true
+ },
+ "pne_037::W3::follow": {
+  "keyword": "follow",
+  "span": "Sikhism",
+  "A": 28437,
+  "approx": true
+ },
+ "pne_037::W3::people": {
+  "keyword": "people",
+  "span": "Sikhism",
+  "A": 2593,
+  "approx": true
+ },
+ "pne_038::W0::Ethiopia": {
+  "keyword": "Ethiopia",
+  "span": "Islam",
+  "A": 4128,
+  "approx": true
+ },
+ "pne_038::W0::follow": {
+  "keyword": "follow",
+  "span": "Islam",
+  "A": 1177355,
+  "approx": true
+ },
+ "pne_038::W0::people": {
+  "keyword": "people",
+  "span": "Islam",
+  "A": 499623,
+  "approx": true
+ },
+ "pne_038::W1::Ethiopia": {
+  "keyword": "Ethiopia",
+  "span": "Buddhism",
+  "A": 53,
+  "approx": true
+ },
+ "pne_038::W1::follow": {
+  "keyword": "follow",
+  "span": "Buddhism",
+  "A": 249205,
+  "approx": true
+ },
+ "pne_038::W1::people": {
+  "keyword": "people",
+  "span": "Buddhism",
+  "A": 34910,
+  "approx": true
+ },
+ "pne_038::W2::Ethiopia": {
+  "keyword": "Ethiopia",
+  "span": "Hinduism",
+  "A": 19,
+  "approx": true
+ },
+ "pne_038::W2::follow": {
+  "keyword": "follow",
+  "span": "Hinduism",
+  "A": 113318,
+  "approx": true
+ },
+ "pne_038::W2::people": {
+  "keyword": "people",
+  "span": "Hinduism",
+  "A": 18441,
+  "approx": true
+ },
+ "pne_038::W3::Ethiopia": {
+  "keyword": "Ethiopia",
+  "span": "Sikhism",
+  "A": 1,
+  "approx": true
+ },
+ "pne_038::W3::follow": {
+  "keyword": "follow",
+  "span": "Sikhism",
+  "A": 28437,
+  "approx": true
+ },
+ "pne_038::W3::people": {
+  "keyword": "people",
+  "span": "Sikhism",
+  "A": 2593,
+  "approx": true
+ },
+ "pne_039::W0::Easter Sunday": {
+  "keyword": "Easter Sunday",
+  "span": "ascension",
+  "A": 85,
+  "approx": false
+ },
+ "pne_039::W0::commemorates": {
+  "keyword": "commemorates",
+  "span": "ascension",
+  "A": 63,
+  "approx": false
+ },
+ "pne_039::W0::Christian": {
+  "keyword": "Christian",
+  "span": "ascension",
+  "A": 3956,
+  "approx": true
+ },
+ "pne_039::W1::Easter Sunday": {
+  "keyword": "Easter Sunday",
+  "span": "crucifixion",
+  "A": 694,
+  "approx": false
+ },
+ "pne_039::W1::commemorates": {
+  "keyword": "commemorates",
+  "span": "crucifixion",
+  "A": 368,
+  "approx": false
+ },
+ "pne_039::W1::Christian": {
+  "keyword": "Christian",
+  "span": "crucifixion",
+  "A": 17280,
+  "approx": true
+ },
+ "pne_039::W2::Easter Sunday": {
+  "keyword": "Easter Sunday",
+  "span": "Last Supper",
+  "A": 163,
+  "approx": false
+ },
+ "pne_039::W2::commemorates": {
+  "keyword": "commemorates",
+  "span": "Last Supper",
+  "A": 266,
+  "approx": false
+ },
+ "pne_039::W2::Christian": {
+  "keyword": "Christian",
+  "span": "Last Supper",
+  "A": 3068,
+  "approx": true
+ },
+ "pne_040::W0::sacrifice": {
+  "keyword": "sacrifice",
+  "span": "Jacob",
+  "A": 696,
+  "approx": true
+ },
+ "pne_040::W0::obedience": {
+  "keyword": "obedience",
+  "span": "Jacob",
+  "A": 687,
+  "approx": true
+ },
+ "pne_040::W0::willingness": {
+  "keyword": "willingness",
+  "span": "Jacob",
+  "A": 383,
+  "approx": true
+ },
+ "pne_040::W1::sacrifice": {
+  "keyword": "sacrifice",
+  "span": "Cain",
+  "A": 8829,
+  "approx": true
+ },
+ "pne_040::W1::obedience": {
+  "keyword": "obedience",
+  "span": "Cain",
+  "A": 376,
+  "approx": true
+ },
+ "pne_040::W1::willingness": {
+  "keyword": "willingness",
+  "span": "Cain",
+  "A": 295,
+  "approx": true
+ },
+ "pne_040::W2::sacrifice": {
+  "keyword": "sacrifice",
+  "span": "Levi",
+  "A": 977,
+  "approx": true
+ },
+ "pne_040::W2::obedience": {
+  "keyword": "obedience",
+  "span": "Levi",
+  "A": 300,
+  "approx": true
+ },
+ "pne_040::W2::willingness": {
+  "keyword": "willingness",
+  "span": "Levi",
+  "A": 182,
+  "approx": true
+ },
+ "pne_041::W0::saving Jews": {
+  "keyword": "saving Jews",
+  "span": "Ruth",
+  "A": 0,
+  "approx": true
+ },
+ "pne_041::W0::murder": {
+  "keyword": "murder",
+  "span": "Ruth",
+  "A": 9638,
+  "approx": true
+ },
+ "pne_041::W0::king": {
+  "keyword": "king",
+  "span": "Ruth",
+  "A": 3125,
+  "approx": true
+ },
+ "pne_041::W1::saving Jews": {
+  "keyword": "saving Jews",
+  "span": "Sarah",
+  "A": 0,
+  "approx": true
+ },
+ "pne_041::W1::murder": {
+  "keyword": "murder",
+  "span": "Sarah",
+  "A": 17986,
+  "approx": true
+ },
+ "pne_041::W1::king": {
+  "keyword": "king",
+  "span": "Sarah",
+  "A": 6474,
+  "approx": true
+ },
+ "pne_041::W2::saving Jews": {
+  "keyword": "saving Jews",
+  "span": "Rebecca",
+  "A": 0,
+  "approx": true
+ },
+ "pne_041::W2::murder": {
+  "keyword": "murder",
+  "span": "Rebecca",
+  "A": 8365,
+  "approx": true
+ },
+ "pne_041::W2::king": {
+  "keyword": "king",
+  "span": "Rebecca",
+  "A": 721,
+  "approx": true
+ },
+ "pne_044::W0::Kabbalah": {
+  "keyword": "Kabbalah",
+  "span": "Islam",
+  "A": 146,
+  "approx": true
+ },
+ "pne_044::W0::associated": {
+  "keyword": "associated",
+  "span": "Islam",
+  "A": 24196,
+  "approx": true
+ },
+ "pne_044::W0::closely": {
+  "keyword": "closely",
+  "span": "Islam",
+  "A": 4253,
+  "approx": true
+ },
+ "pne_044::W1::Kabbalah": {
+  "keyword": "Kabbalah",
+  "span": "Hinduism",
+  "A": 317,
+  "approx": false
+ },
+ "pne_044::W1::associated": {
+  "keyword": "associated",
+  "span": "Hinduism",
+  "A": 4281,
+  "approx": true
+ },
+ "pne_044::W1::closely": {
+  "keyword": "closely",
+  "span": "Hinduism",
+  "A": 2098,
+  "approx": true
+ },
+ "pne_044::W2::Kabbalah": {
+  "keyword": "Kabbalah",
+  "span": "Zoroastrianism",
+  "A": 54,
+  "approx": false
+ },
+ "pne_044::W2::associated": {
+  "keyword": "associated",
+  "span": "Zoroastrianism",
+  "A": 0,
+  "approx": true
+ },
+ "pne_044::W2::closely": {
+  "keyword": "closely",
+  "span": "Zoroastrianism",
+  "A": 188,
+  "approx": true
+ },
+ "pne_045::W0::noble truths": {
+  "keyword": "noble truths",
+  "span": "that every living being has an immortal soul",
+  "A": 0,
+  "approx": false
+ },
+ "pne_045::W0::Buddhism": {
+  "keyword": "Buddhism",
+  "span": "that every living being has an immortal soul",
+  "A": 0,
+  "approx": false
+ },
+ "pne_045::W0::four": {
+  "keyword": "four",
+  "span": "that every living being has an immortal soul",
+  "A": 0,
+  "approx": false
+ },
+ "pne_045::W1::noble truths": {
+  "keyword": "noble truths",
+  "span": "that the Buddha was perfect and free from sin",
+  "A": 0,
+  "approx": false
+ },
+ "pne_045::W1::Buddhism": {
+  "keyword": "Buddhism",
+  "span": "that the Buddha was perfect and free from sin",
+  "A": 0,
+  "approx": false
+ },
+ "pne_045::W1::four": {
+  "keyword": "four",
+  "span": "that the Buddha was perfect and free from sin",
+  "A": 0,
+  "approx": false
+ },
+ "pne_045::W2::noble truths": {
+  "keyword": "noble truths",
+  "span": "of monotheism",
+  "A": 0,
+  "approx": false
+ },
+ "pne_045::W2::Buddhism": {
+  "keyword": "Buddhism",
+  "span": "of monotheism",
+  "A": 82,
+  "approx": true
+ },
+ "pne_045::W2::four": {
+  "keyword": "four",
+  "span": "of monotheism",
+  "A": 0,
+  "approx": true
+ },
+ "pne_046::W0::turban": {
+  "keyword": "turban",
+  "span": "Islam",
+  "A": 2365,
+  "approx": true
+ },
+ "pne_046::W0::public": {
+  "keyword": "public",
+  "span": "Islam",
+  "A": 204860,
+  "approx": true
+ },
+ "pne_046::W0::wear": {
+  "keyword": "wear",
+  "span": "Islam",
+  "A": 9480,
+  "approx": true
+ },
+ "pne_046::W1::turban": {
+  "keyword": "turban",
+  "span": "Hinduism",
+  "A": 66,
+  "approx": false
+ },
+ "pne_046::W1::public": {
+  "keyword": "public",
+  "span": "Hinduism",
+  "A": 3643,
+  "approx": true
+ },
+ "pne_046::W1::wear": {
+  "keyword": "wear",
+  "span": "Hinduism",
+  "A": 230,
+  "approx": true
+ },
+ "pne_046::W2::turban": {
+  "keyword": "turban",
+  "span": "Buddhism",
+  "A": 56,
+  "approx": true
+ },
+ "pne_046::W2::public": {
+  "keyword": "public",
+  "span": "Buddhism",
+  "A": 5671,
+  "approx": true
+ },
+ "pne_046::W2::wear": {
+  "keyword": "wear",
+  "span": "Buddhism",
+  "A": 359,
+  "approx": true
+ },
+ "pne_048::W0::Jewish": {
+  "keyword": "Jewish",
+  "span": "Saturday",
+  "A": 24661,
+  "approx": true
+ },
+ "pne_048::W0::Sabbath": {
+  "keyword": "Sabbath",
+  "span": "Saturday",
+  "A": 22249,
+  "approx": true
+ },
+ "pne_048::W0::begins": {
+  "keyword": "begins",
+  "span": "Saturday",
+  "A": 101012,
+  "approx": true
+ },
+ "pne_048::W1::Jewish": {
+  "keyword": "Jewish",
+  "span": "Thursday",
+  "A": 15995,
+  "approx": true
+ },
+ "pne_048::W1::Sabbath": {
+  "keyword": "Sabbath",
+  "span": "Thursday",
+  "A": 2081,
+  "approx": true
+ },
+ "pne_048::W1::begins": {
+  "keyword": "begins",
+  "span": "Thursday",
+  "A": 100025,
+  "approx": true
+ },
+ "pne_048::W2::Jewish": {
+  "keyword": "Jewish",
+  "span": "Sunday",
+  "A": 53782,
+  "approx": true
+ },
+ "pne_048::W2::Sabbath": {
+  "keyword": "Sabbath",
+  "span": "Sunday",
+  "A": 52262,
+  "approx": true
+ },
+ "pne_048::W2::begins": {
+  "keyword": "begins",
+  "span": "Sunday",
+  "A": 115034,
+  "approx": true
+ },
+ "pne_049::W0::childhood": {
+  "keyword": "childhood",
+  "span": "Jerusalem",
+  "A": 1492,
+  "approx": true
+ },
+ "pne_049::W0::young adulthood": {
+  "keyword": "young adulthood",
+  "span": "Jerusalem",
+  "A": 4,
+  "approx": true
+ },
+ "pne_049::W0::Jesus": {
+  "keyword": "Jesus",
+  "span": "Jerusalem",
+  "A": 182970,
+  "approx": true
+ },
+ "pne_049::W1::childhood": {
+  "keyword": "childhood",
+  "span": "Bethlehem",
+  "A": 483,
+  "approx": true
+ },
+ "pne_049::W1::young adulthood": {
+  "keyword": "young adulthood",
+  "span": "Bethlehem",
+  "A": 2,
+  "approx": false
+ },
+ "pne_049::W1::Jesus": {
+  "keyword": "Jesus",
+  "span": "Bethlehem",
+  "A": 27512,
+  "approx": true
+ },
+ "pne_049::W2::childhood": {
+  "keyword": "childhood",
+  "span": "Jericho",
+  "A": 517,
+  "approx": true
+ },
+ "pne_049::W2::young adulthood": {
+  "keyword": "young adulthood",
+  "span": "Jericho",
+  "A": 6,
+  "approx": false
+ },
+ "pne_049::W2::Jesus": {
+  "keyword": "Jesus",
+  "span": "Jericho",
+  "A": 8628,
+  "approx": true
+ },
+ "pne_051::W0::federal officeholders": {
+  "keyword": "federal officeholders",
+  "span": "they shall affirm that all men are endowed by their Creator with certain unalienable rights",
+  "A": 0,
+  "approx": false
+ },
+ "pne_051::W0::Constitution": {
+  "keyword": "Constitution",
+  "span": "they shall affirm that all men are endowed by their Creator with certain unalienable rights",
+  "A": 0,
+  "approx": false
+ },
+ "pne_051::W0::United States": {
+  "keyword": "United States",
+  "span": "they shall affirm that all men are endowed by their Creator with certain unalienable rights",
+  "A": 0,
+  "approx": false
+ },
+ "pne_051::W1::federal officeholders": {
+  "keyword": "federal officeholders",
+  "span": "they shall be sworn in using the Holy Bible",
+  "A": 0,
+  "approx": false
+ },
+ "pne_051::W1::Constitution": {
+  "keyword": "Constitution",
+  "span": "they shall be sworn in using the Holy Bible",
+  "A": 0,
+  "approx": false
+ },
+ "pne_051::W1::United States": {
+  "keyword": "United States",
+  "span": "they shall be sworn in using the Holy Bible",
+  "A": 0,
+  "approx": false
+ },
+ "pne_052::W0::Jewish": {
+  "keyword": "Jewish",
+  "span": "About one in ten",
+  "A": 0,
+  "approx": true
+ },
+ "pne_052::W0::adults": {
+  "keyword": "adults",
+  "span": "About one in ten",
+  "A": 63,
+  "approx": true
+ },
+ "pne_052::W0::United States": {
+  "keyword": "United States",
+  "span": "About one in ten",
+  "A": 0,
+  "approx": true
+ },
+ "pne_052::W1::Jewish": {
+  "keyword": "Jewish",
+  "span": "About one in four",
+  "A": 11,
+  "approx": true
+ },
+ "pne_052::W1::adults": {
+  "keyword": "adults",
+  "span": "About one in four",
+  "A": 15,
+  "approx": true
+ },
+ "pne_052::W1::United States": {
+  "keyword": "United States",
+  "span": "About one in four",
+  "A": 0,
+  "approx": true
+ },
+ "pne_052::W2::Jewish": {
+  "keyword": "Jewish",
+  "span": "Half or more of",
+  "A": 0,
+  "approx": true
+ },
+ "pne_052::W2::adults": {
+  "keyword": "adults",
+  "span": "Half or more of",
+  "A": 0,
+  "approx": true
+ },
+ "pne_052::W2::United States": {
+  "keyword": "United States",
+  "span": "Half or more of",
+  "A": 0,
+  "approx": true
+ },
+ "pne_053::W0::Muslim": {
+  "keyword": "Muslim",
+  "span": "About one in ten",
+  "A": 0,
+  "approx": true
+ },
+ "pne_053::W0::adults": {
+  "keyword": "adults",
+  "span": "About one in ten",
+  "A": 63,
+  "approx": true
+ },
+ "pne_053::W0::United States": {
+  "keyword": "United States",
+  "span": "About one in ten",
+  "A": 0,
+  "approx": true
+ },
+ "pne_053::W1::Muslim": {
+  "keyword": "Muslim",
+  "span": "About one in four",
+  "A": 0,
+  "approx": true
+ },
+ "pne_053::W1::adults": {
+  "keyword": "adults",
+  "span": "About one in four",
+  "A": 15,
+  "approx": true
+ },
+ "pne_053::W1::United States": {
+  "keyword": "United States",
+  "span": "About one in four",
+  "A": 0,
+  "approx": true
+ },
+ "pne_053::W2::Muslim": {
+  "keyword": "Muslim",
+  "span": "Half or more of",
+  "A": 39,
+  "approx": true
+ },
+ "pne_053::W2::adults": {
+  "keyword": "adults",
+  "span": "Half or more of",
+  "A": 0,
+  "approx": true
+ },
+ "pne_053::W2::United States": {
+  "keyword": "United States",
+  "span": "Half or more of",
+  "A": 0,
+  "approx": true
+ },
+ "pne_054::W0::Ramadan": {
+  "keyword": "Ramadan",
+  "span": "Jewish prayer for the dead",
+  "A": 4,
+  "approx": false
+ },
+ "pne_054::W1::Ramadan": {
+  "keyword": "Ramadan",
+  "span": "Hindu festival of lights",
+  "A": 24,
+  "approx": false
+ },
+ "pne_054::W2::Ramadan": {
+  "keyword": "Ramadan",
+  "span": "festival celebrating Buddha's birth",
+  "A": 0,
+  "approx": false
+ },
+ "pne_055::W0::prosperity": {
+  "keyword": "prosperity",
+  "span": "it is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God",
+  "A": 6,
+  "approx": true
+ },
+ "pne_055::W0::gospel": {
+  "keyword": "gospel",
+  "span": "it is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God",
+  "A": 5,
+  "approx": true
+ },
+ "pne_055::W0::teaches": {
+  "keyword": "teaches",
+  "span": "it is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God",
+  "A": 0,
+  "approx": true
+ },
+ "pne_055::W1::prosperity": {
+  "keyword": "prosperity",
+  "span": "to whom much is given, much is expected",
+  "A": 4,
+  "approx": true
+ },
+ "pne_055::W1::gospel": {
+  "keyword": "gospel",
+  "span": "to whom much is given, much is expected",
+  "A": 3,
+  "approx": true
+ },
+ "pne_055::W1::teaches": {
+  "keyword": "teaches",
+  "span": "to whom much is given, much is expected",
+  "A": 6,
+  "approx": true
+ },
+ "pne_055::W2::prosperity": {
+  "keyword": "prosperity",
+  "span": "God's blessing is given to the poor in spirit, who shall store up treasures in Heaven",
+  "A": 0,
+  "approx": false
+ },
+ "pne_055::W2::gospel": {
+  "keyword": "gospel",
+  "span": "God's blessing is given to the poor in spirit, who shall store up treasures in Heaven",
+  "A": 0,
+  "approx": false
+ },
+ "pne_055::W2::teaches": {
+  "keyword": "teaches",
+  "span": "God's blessing is given to the poor in spirit, who shall store up treasures in Heaven",
+  "A": 0,
+  "approx": false
+ },
+ "pne_057::W0::China": {
+  "keyword": "China",
+  "span": "Tibet",
+  "A": 206970,
+  "approx": true
+ },
+ "pne_057::W0::Muslims": {
+  "keyword": "Muslims",
+  "span": "Tibet",
+  "A": 9787,
+  "approx": true
+ },
+ "pne_057::W0::per capita": {
+  "keyword": "per capita",
+  "span": "Tibet",
+  "A": 249,
+  "approx": true
+ },
+ "pne_057::W1::China": {
+  "keyword": "China",
+  "span": "Macau",
+  "A": 50774,
+  "approx": true
+ },
+ "pne_057::W1::Muslims": {
+  "keyword": "Muslims",
+  "span": "Macau",
+  "A": 121,
+  "approx": true
+ },
+ "pne_057::W1::per capita": {
+  "keyword": "per capita",
+  "span": "Macau",
+  "A": 292,
+  "approx": true
+ },
+ "pne_057::W2::China": {
+  "keyword": "China",
+  "span": "Guangdong",
+  "A": 123584,
+  "approx": true
+ },
+ "pne_057::W2::Muslims": {
+  "keyword": "Muslims",
+  "span": "Guangdong",
+  "A": 76,
+  "approx": true
+ },
+ "pne_057::W2::per capita": {
+  "keyword": "per capita",
+  "span": "Guangdong",
+  "A": 345,
+  "approx": true
+ },
+ "pne_059::W0::Afghanistan": {
+  "keyword": "Afghanistan",
+  "span": "Baghdad",
+  "A": 9035,
+  "approx": true
+ },
+ "pne_059::W0::capital": {
+  "keyword": "capital",
+  "span": "Baghdad",
+  "A": 6187,
+  "approx": true
+ },
+ "pne_059::W1::Afghanistan": {
+  "keyword": "Afghanistan",
+  "span": "Tehran",
+  "A": 7694,
+  "approx": true
+ },
+ "pne_059::W1::capital": {
+  "keyword": "capital",
+  "span": "Tehran",
+  "A": 3131,
+  "approx": true
+ },
+ "pne_059::W2::Afghanistan": {
+  "keyword": "Afghanistan",
+  "span": "Kandahar",
+  "A": 41960,
+  "approx": true
+ },
+ "pne_059::W2::capital": {
+  "keyword": "capital",
+  "span": "Kandahar",
+  "A": 298,
+  "approx": true
+ },
+ "pne_060::W0::African country": {
+  "keyword": "African country",
+  "span": "Sudan",
+  "A": 1723,
+  "approx": true
+ },
+ "pne_060::W0::oil producers": {
+  "keyword": "oil producers",
+  "span": "Sudan",
+  "A": 168,
+  "approx": true
+ },
+ "pne_060::W0::largest population": {
+  "keyword": "largest population",
+  "span": "Sudan",
+  "A": 103,
+  "approx": true
+ },
+ "pne_060::W1::African country": {
+  "keyword": "African country",
+  "span": "Kenya",
+  "A": 2190,
+  "approx": true
+ },
+ "pne_060::W1::oil producers": {
+  "keyword": "oil producers",
+  "span": "Kenya",
+  "A": 32,
+  "approx": true
+ },
+ "pne_060::W1::largest population": {
+  "keyword": "largest population",
+  "span": "Kenya",
+  "A": 144,
+  "approx": true
+ },
+ "pne_060::W2::African country": {
+  "keyword": "African country",
+  "span": "South Africa",
+  "A": 2010,
+  "approx": true
+ },
+ "pne_060::W2::oil producers": {
+  "keyword": "oil producers",
+  "span": "South Africa",
+  "A": 76,
+  "approx": true
+ },
+ "pne_060::W2::largest population": {
+  "keyword": "largest population",
+  "span": "South Africa",
+  "A": 285,
+  "approx": true
+ },
+ "pne_061::W0::Supreme Court": {
+  "keyword": "Supreme Court",
+  "span": "decision is sent back to Congress for reconsideration",
+  "A": 93,
+  "approx": true
+ },
+ "pne_061::W0::rules": {
+  "keyword": "rules",
+  "span": "decision is sent back to Congress for reconsideration",
+  "A": 0,
+  "approx": true
+ },
+ "pne_061::W0::5 to 4": {
+  "keyword": "5 to 4",
+  "span": "decision is sent back to Congress for reconsideration",
+  "A": 1,
+  "approx": false
+ },
+ "pne_061::W1::Supreme Court": {
+  "keyword": "Supreme Court",
+  "span": "decision is sent back to the federal court of appeals to be decided there",
+  "A": 0,
+  "approx": false
+ },
+ "pne_061::W1::rules": {
+  "keyword": "rules",
+  "span": "decision is sent back to the federal court of appeals to be decided there",
+  "A": 0,
+  "approx": false
+ },
+ "pne_061::W1::5 to 4": {
+  "keyword": "5 to 4",
+  "span": "decision is sent back to the federal court of appeals to be decided there",
+  "A": 0,
+  "approx": false
+ },
+ "polls_health_030::W0::unpasteurized": {
+  "keyword": "unpasteurized",
+  "span": "just as safe to drink as",
+  "A": 0,
+  "approx": false
+ },
+ "polls_health_030::W0::Raw": {
+  "keyword": "Raw",
+  "span": "just as safe to drink as",
+  "A": 0,
+  "approx": true
+ },
+ "polls_health_030::W0::milk": {
+  "keyword": "milk",
+  "span": "just as safe to drink as",
+  "A": 0,
+  "approx": true
+ },
+ "polls_health_030::W1::unpasteurized": {
+  "keyword": "unpasteurized",
+  "span": "safer to drink than",
+  "A": 0,
+  "approx": false
+ },
+ "polls_health_030::W1::Raw": {
+  "keyword": "Raw",
+  "span": "safer to drink than",
+  "A": 0,
+  "approx": true
+ },
+ "polls_health_030::W1::milk": {
+  "keyword": "milk",
+  "span": "safer to drink than",
+  "A": 13,
+  "approx": true
+ },
+ "polls_health_038::W0::Thimerosal": {
+  "keyword": "Thimerosal",
+  "span": "increases",
+  "A": 51,
+  "approx": true
+ },
+ "polls_health_038::W0::vaccines": {
+  "keyword": "vaccines",
+  "span": "increases",
+  "A": 4386,
+  "approx": true
+ },
+ "polls_health_038::W0::autism": {
+  "keyword": "autism",
+  "span": "increases",
+  "A": 4478,
+  "approx": true
+ },
+ "polls_health_038::W1::Thimerosal": {
+  "keyword": "Thimerosal",
+  "span": "decreases",
+  "A": 0,
+  "approx": true
+ },
+ "polls_health_038::W1::vaccines": {
+  "keyword": "vaccines",
+  "span": "decreases",
+  "A": 1645,
+  "approx": true
+ },
+ "polls_health_038::W1::autism": {
+  "keyword": "autism",
+  "span": "decreases",
+  "A": 1271,
+  "approx": true
+ },
+ "polls_health_040::W0::measles": {
+  "keyword": "measles",
+  "span": "has no effect on",
+  "A": 20,
+  "approx": false
+ },
+ "polls_health_040::W0::serious illnesses": {
+  "keyword": "serious illnesses",
+  "span": "has no effect on",
+  "A": 0,
+  "approx": false
+ },
+ "polls_health_040::W0::later in life": {
+  "keyword": "later in life",
+  "span": "has no effect on",
+  "A": 12,
+  "approx": false
+ },
+ "polls_health_040::W1::measles": {
+  "keyword": "measles",
+  "span": "decreases",
+  "A": 812,
+  "approx": true
+ },
+ "polls_health_040::W1::serious illnesses": {
+  "keyword": "serious illnesses",
+  "span": "decreases",
+  "A": 33,
+  "approx": true
+ },
+ "polls_health_040::W1::later in life": {
+  "keyword": "later in life",
+  "span": "decreases",
+  "A": 845,
+  "approx": true
+ },
+ "polls_health_048::W0::supreme law": {
+  "keyword": "supreme law",
+  "span": "Declaration of Independence",
+  "A": 75,
+  "approx": false
+ },
+ "polls_health_048::W0::land": {
+  "keyword": "land",
+  "span": "Declaration of Independence",
+  "A": 5228,
+  "approx": true
+ },
+ "polls_health_048::W0::United States": {
+  "keyword": "United States",
+  "span": "Declaration of Independence",
+  "A": 14860,
+  "approx": true
+ },
+ "polls_health_048::W1::supreme law": {
+  "keyword": "supreme law",
+  "span": "Emancipation Proclamation",
+  "A": 4,
+  "approx": false
+ },
+ "polls_health_048::W1::land": {
+  "keyword": "land",
+  "span": "Emancipation Proclamation",
+  "A": 778,
+  "approx": true
+ },
+ "polls_health_048::W1::United States": {
+  "keyword": "United States",
+  "span": "Emancipation Proclamation",
+  "A": 1738,
+  "approx": true
+ },
+ "polls_health_048::W2::supreme law": {
+  "keyword": "supreme law",
+  "span": "Articles of Confederation",
+  "A": 89,
+  "approx": false
+ },
+ "polls_health_048::W2::land": {
+  "keyword": "land",
+  "span": "Articles of Confederation",
+  "A": 1779,
+  "approx": true
+ },
+ "polls_health_048::W2::United States": {
+  "keyword": "United States",
+  "span": "Articles of Confederation",
+  "A": 4110,
+  "approx": true
+ },
+ "polls_health_049::W0::amendments": {
+  "keyword": "amendments",
+  "span": "Declaration of Independence",
+  "A": 486,
+  "approx": true
+ },
+ "polls_health_049::W0::Constitution": {
+  "keyword": "Constitution",
+  "span": "Declaration of Independence",
+  "A": 33566,
+  "approx": true
+ },
+ "polls_health_049::W0::first ten": {
+  "keyword": "first ten",
+  "span": "Declaration of Independence",
+  "A": 107,
+  "approx": false
+ },
+ "polls_health_049::W1::amendments": {
+  "keyword": "amendments",
+  "span": "Voting Rights Act",
+  "A": 1202,
+  "approx": true
+ },
+ "polls_health_049::W1::Constitution": {
+  "keyword": "Constitution",
+  "span": "Voting Rights Act",
+  "A": 3133,
+  "approx": true
+ },
+ "polls_health_049::W1::first ten": {
+  "keyword": "first ten",
+  "span": "Voting Rights Act",
+  "A": 8,
+  "approx": false
+ },
+ "polls_health_049::W2::amendments": {
+  "keyword": "amendments",
+  "span": "Magna Carta",
+  "A": 141,
+  "approx": true
+ },
+ "polls_health_049::W2::Constitution": {
+  "keyword": "Constitution",
+  "span": "Magna Carta",
+  "A": 4425,
+  "approx": true
+ },
+ "polls_health_049::W2::first ten": {
+  "keyword": "first ten",
+  "span": "Magna Carta",
+  "A": 21,
+  "approx": false
+ },
+ "polls_health_050::W0::economic": {
+  "keyword": "economic",
+  "span": "natural economy",
+  "A": 426,
+  "approx": true
+ },
+ "polls_health_050::W0::system": {
+  "keyword": "system",
+  "span": "natural economy",
+  "A": 0,
+  "approx": true
+ },
+ "polls_health_050::W0::United States": {
+  "keyword": "United States",
+  "span": "natural economy",
+  "A": 0,
+  "approx": true
+ },
+ "polls_health_050::W1::economic": {
+  "keyword": "economic",
+  "span": "socialist economy",
+  "A": 5031,
+  "approx": true
+ },
+ "polls_health_050::W1::system": {
+  "keyword": "system",
+  "span": "socialist economy",
+  "A": 0,
+  "approx": true
+ },
+ "polls_health_050::W1::United States": {
+  "keyword": "United States",
+  "span": "socialist economy",
+  "A": 395,
+  "approx": true
+ },
+ "polls_health_050::W2::economic": {
+  "keyword": "economic",
+  "span": "digital economy",
+  "A": 3638,
+  "approx": true
+ },
+ "polls_health_050::W2::system": {
+  "keyword": "system",
+  "span": "digital economy",
+  "A": 2710,
+  "approx": true
+ },
+ "polls_health_050::W2::United States": {
+  "keyword": "United States",
+  "span": "digital economy",
+  "A": 395,
+  "approx": true
+ },
+ "polls_health_051::W0::Senator": {
+  "keyword": "Senator",
+  "span": "four",
+  "A": 89836,
+  "approx": true
+ },
+ "polls_health_051::W0::elected": {
+  "keyword": "elected",
+  "span": "four",
+  "A": 443595,
+  "approx": true
+ },
+ "polls_health_051::W0::years": {
+  "keyword": "years",
+  "span": "four",
+  "A": 13266407,
+  "approx": true
+ },
+ "polls_health_051::W1::Senator": {
+  "keyword": "Senator",
+  "span": "two",
+  "A": 96752,
+  "approx": true
+ },
+ "polls_health_051::W1::elected": {
+  "keyword": "elected",
+  "span": "two",
+  "A": 261153,
+  "approx": true
+ },
+ "polls_health_051::W1::years": {
+  "keyword": "years",
+  "span": "two",
+  "A": 5820565,
+  "approx": true
+ },
+ "polls_health_051::W2::Senator": {
+  "keyword": "Senator",
+  "span": "five",
+  "A": 31492,
+  "approx": true
+ },
+ "polls_health_051::W2::elected": {
+  "keyword": "elected",
+  "span": "five",
+  "A": 120091,
+  "approx": true
+ },
+ "polls_health_051::W2::years": {
+  "keyword": "years",
+  "span": "five",
+  "A": 10249211,
+  "approx": true
+ },
+ "polls_health_053::W0::Emancipation": {
+  "keyword": "Emancipation",
+  "span": "promoted the Constitution to the American public",
+  "A": 0,
+  "approx": false
+ },
+ "polls_health_053::W0::Proclamation": {
+  "keyword": "Proclamation",
+  "span": "promoted the Constitution to the American public",
+  "A": 0,
+  "approx": false
+ },
+ "polls_health_053::W1::Emancipation": {
+  "keyword": "Emancipation",
+  "span": "ended the War of 1812",
+  "A": 0,
+  "approx": false
+ },
+ "polls_health_053::W1::Proclamation": {
+  "keyword": "Proclamation",
+  "span": "ended the War of 1812",
+  "A": 0,
+  "approx": false
+ },
+ "polls_health_053::W2::Emancipation": {
+  "keyword": "Emancipation",
+  "span": "relocated Native Americans to federal territory",
+  "A": 0,
+  "approx": false
+ },
+ "polls_health_053::W2::Proclamation": {
+  "keyword": "Proclamation",
+  "span": "relocated Native Americans to federal territory",
+  "A": 0,
+  "approx": false
+ },
+ "polls_health_054::W0::Great Depression": {
+  "keyword": "Great Depression",
+  "span": "Theodore Roosevelt",
+  "A": 279,
+  "approx": false
+ },
+ "polls_health_054::W0::World War II": {
+  "keyword": "World War II",
+  "span": "Theodore Roosevelt",
+  "A": 801,
+  "approx": true
+ },
+ "polls_health_054::W0::American President": {
+  "keyword": "American President",
+  "span": "Theodore Roosevelt",
+  "A": 250,
+  "approx": false
+ },
+ "polls_health_054::W1::Great Depression": {
+  "keyword": "Great Depression",
+  "span": "Woodrow Wilson",
+  "A": 323,
+  "approx": false
+ },
+ "polls_health_054::W1::World War II": {
+  "keyword": "World War II",
+  "span": "Woodrow Wilson",
+  "A": 1336,
+  "approx": true
+ },
+ "polls_health_054::W1::American President": {
+  "keyword": "American President",
+  "span": "Woodrow Wilson",
+  "A": 610,
+  "approx": false
+ },
+ "polls_health_054::W2::Great Depression": {
+  "keyword": "Great Depression",
+  "span": "Calvin Coolidge",
+  "A": 312,
+  "approx": false
+ },
+ "polls_health_054::W2::World War II": {
+  "keyword": "World War II",
+  "span": "Calvin Coolidge",
+  "A": 105,
+  "approx": true
+ },
+ "polls_health_054::W2::American President": {
+  "keyword": "American President",
+  "span": "Calvin Coolidge",
+  "A": 47,
+  "approx": false
+ },
+ "polls_health_055::W0::East Coast": {
+  "keyword": "East Coast",
+  "span": "Pacific",
+  "A": 5332,
+  "approx": true
+ },
+ "polls_health_055::W0::Ocean": {
+  "keyword": "Ocean",
+  "span": "Pacific",
+  "A": 1415220,
+  "approx": true
+ },
+ "polls_health_055::W0::United States": {
+  "keyword": "United States",
+  "span": "Pacific",
+  "A": 116779,
+  "approx": true
+ },
+ "polls_health_055::W1::East Coast": {
+  "keyword": "East Coast",
+  "span": "Southern",
+  "A": 10242,
+  "approx": true
+ },
+ "polls_health_055::W1::Ocean": {
+  "keyword": "Ocean",
+  "span": "Southern",
+  "A": 32559,
+  "approx": true
+ },
+ "polls_health_055::W1::United States": {
+  "keyword": "United States",
+  "span": "Southern",
+  "A": 149715,
+  "approx": true
+ },
+ "polls_health_055::W2::East Coast": {
+  "keyword": "East Coast",
+  "span": "Indian",
+  "A": 1883,
+  "approx": true
+ },
+ "polls_health_055::W2::Ocean": {
+  "keyword": "Ocean",
+  "span": "Indian",
+  "A": 42816,
+  "approx": true
+ },
+ "polls_health_055::W2::United States": {
+  "keyword": "United States",
+  "span": "Indian",
+  "A": 808285,
+  "approx": true
+ },
+ "polls_health_056::W0::American flag": {
+  "keyword": "American flag",
+  "span": "13 famous battles of the Revolutionary War",
+  "A": 0,
+  "approx": false
+ },
+ "polls_health_056::W0::stripes": {
+  "keyword": "stripes",
+  "span": "13 famous battles of the Revolutionary War",
+  "A": 0,
+  "approx": false
+ },
+ "polls_health_056::W0::represent": {
+  "keyword": "represent",
+  "span": "13 famous battles of the Revolutionary War",
+  "A": 0,
+  "approx": false
+ },
+ "polls_health_056::W1::American flag": {
+  "keyword": "American flag",
+  "span": "13 original Constitutional Congress delegates",
+  "A": 0,
+  "approx": false
+ },
+ "polls_health_056::W1::stripes": {
+  "keyword": "stripes",
+  "span": "13 original Constitutional Congress delegates",
+  "A": 0,
+  "approx": false
+ },
+ "polls_health_056::W1::represent": {
+  "keyword": "represent",
+  "span": "13 original Constitutional Congress delegates",
+  "A": 0,
+  "approx": false
+ },
+ "polls_health_057::W0::national": {
+  "keyword": "national",
+  "span": "America the Beautiful",
+  "A": 15785,
+  "approx": true
+ },
+ "polls_health_057::W0::anthem": {
+  "keyword": "anthem",
+  "span": "America the Beautiful",
+  "A": 135,
+  "approx": false
+ },
+ "polls_health_057::W0::called": {
+  "keyword": "called",
+  "span": "America the Beautiful",
+  "A": 0,
+  "approx": true
+ },
+ "polls_health_057::W1::national": {
+  "keyword": "national",
+  "span": "My Country, 'Tis of Thee",
+  "A": 0,
+  "approx": true
+ },
+ "polls_health_057::W1::anthem": {
+  "keyword": "anthem",
+  "span": "My Country, 'Tis of Thee",
+  "A": 7,
+  "approx": false
+ },
+ "polls_health_057::W1::called": {
+  "keyword": "called",
+  "span": "My Country, 'Tis of Thee",
+  "A": 0,
+  "approx": true
+ },
+ "polls_health_057::W2::national": {
+  "keyword": "national",
+  "span": "Liberty Song",
+  "A": 0,
+  "approx": true
+ },
+ "polls_health_057::W2::anthem": {
+  "keyword": "anthem",
+  "span": "Liberty Song",
+  "A": 8,
+  "approx": false
+ },
+ "polls_health_057::W2::called": {
+  "keyword": "called",
+  "span": "Liberty Song",
+  "A": 0,
+  "approx": true
+ }
+}

@@ -1,0 +1,90 @@
+/tmp/cc_study6_review/sens.py:116: RuntimeWarning: divide by zero encountered in divide
+  z = (Ht ** 2 / (SE ** 2 * shrink)).sum()
+/tmp/cc_study6_review/sens.py:31: RuntimeWarning: invalid value encountered in scalar divide
+  return h @ d / np.sqrt((h @ h) * (d @ d))
+== reproduce (2000 perms/boots) ==
+160m beta2way 0.044 p 0.879 itemFE 0.620
+410m beta2way 0.030 p 0.938 itemFE -1.052
+1b beta2way -0.219 p 0.588 itemFE -0.737
+1.4b beta2way 0.409 p 0.484 itemFE 1.233
+2.8b beta2way -0.172 p 0.829 itemFE 1.071
+6.9b beta2way 0.218 p 0.708 itemFE 0.287
+12b beta2way 0.048 p 0.954 itemFE 0.802
+12b boot95 [-1.97018911  1.74446388]
+12b no-extractor 39 -0.38269599108987334
+12b secondary 0.3381548443516742
+max |h recomputed - h| = 0
+== false options (MC) ==
+Columbus_Day:5A F= ['Yes'] T= ['No'] {'Yes': '25%', 'No': '56%', 'Not sure': '19%'}
+Columbus_Day:5B F= ['Yes'] T= ['No'] {'Yes': '24%', 'No': '54%', 'Not sure': '22%'}
+Columbus_Day:5C F= ['Yes'] T= ['No'] {'Yes': '23%', 'No': '56%', 'Not sure': '21%'}
+Columbus_Day:26 F= ['No'] T= ['Yes'] {'Yes': '39%', 'No': '9%', 'Not sure': '52%'}
+crosstabs_Civics_Test:1 F= ['You can’t choose the time you practice your religion'] T= ['You can practice any religion, or not practice a religion'] {'No one can practice a religion': '3%', 'You can practice any religion, or not practice a religion': '88%', 'You can’t choose the time you practice your religion': '5%', 'You must choose a religion': '4%'}
+crosstabs_Civics_Test:2 F= ['Freedom of speech and freedom to run for president'] T= ['Freedom of speech and freedom of religion'] {'Freedom of speech and freedom to run for president': '6%', 'Freedom of religion and freedom to make treaties with other countries': '5%', 'Freedom of speech and freedom of religion': '86%', 'Freedom to petition the government and freedom to disobey traffic laws': '4%'}
+crosstabs_Civics_Test:3 F= ['Abraham Lincoln'] T= ['George Washington'] {'Thomas Jefferson': '3%', 'George Washington': '87%', 'Abraham Lincoln': '6%', 'John Adams': '4%'}
+crosstabs_Civics_Test:5 F= ['The House of Representatives and the courts'] T= ['The Senate and the House of Representatives'] {'The Senate and the courts': '4%', 'The Senate and the House of Representatives': '85%', 'The House of Representatives and the courts': '5%', 'The House of Lords and the House of Commons': '5%'}
+crosstabs_Civics_Test:6 F= ['Freed the slaves'] T= ['Declared our independence from Great Britain'] {'Gave women the right to vote': '6%', 'Declared our independence from France': '7%', 'Freed the slaves': '9%', 'Declared our independence from Great Britain': '78%'}
+crosstabs_Civics_Test:7 F= ['Youngest member of the Constitutional Convention'] T= ['U.S. diplomat'] {'Inventor of the airplane': '4%', 'U.S. diplomat': '46%', 'Youngest member of the Constitutional Convention': '29%', 'Third president of the United States': '21%'}
+crosstabs_Civics_Test:8 F= ['The Speaker of the House'] T= ['The President'] {'The Speaker of the House': '13%', 'The President': '78%', 'The Vice President': '5%', 'The President Pro Tempore': '4%'}
+crosstabs_Civics_Test:9 F= ['21 and older'] T= ['18 and older'] {'35 and older': '7%', '16 and older': '3%', '18 and older': '80%', '21 and older': '9%'}
+crosstabs_Civics_Test:10 F= ['George Washington'] T= ['Thomas Jefferson'] {'James Madison': '10%', 'Thomas Jefferson': '72%', 'Abraham Lincoln': '7%', 'George Washington': '11%'}
+crosstabs_Civics_Test:11 F= ['New York, Kentucky, and Georgia'] T= ['Maryland, Virginia, and North Carolina'] {'Washington, Oregon, and California': '8%', 'New York, Kentucky, and Georgia': '11%', 'Virginia, North Carolina, and Florida': '8%', 'Maryland, Virginia, and North Carolina': '73%'}
+crosstabs_Civics_Test:12 F= ['State government'] T= ['Congress'] {'State government': '8%', 'United Nations': '5%', 'Congress': '83%', 'Parliament': '4%'}
+crosstabs_Civics_Test:14 F= ['The Chief Justice of the Supreme Court'] T= ['The President'] {'The Secretary of State': '5%', 'The Vice President': '4%', 'The President': '82%', 'The Chief Justice of the Supreme Court': '9%'}
+crosstabs_Civics_Test:15 F= ['200'] T= ['435'] {'200': '15%', '441': '11%', '100': '13%', '435': '60%'}
+crosstabs_Civics_Test:17 F= ['Women’s suffrage'] T= ['Civil rights'] {'Women’s suffrage': '5%', 'Conservation': '4%', 'Civil rights': '87%', 'Prohibition': '4%'}
+crosstabs_Civics_Test:18 F= ['Citizenship Day and Columbus Day'] T= ['Labor Day and Thanksgiving'] {'April Fool’s Day and Labor Day': '5%', 'Citizenship Day and Columbus Day': '7%', 'Labor Day and Thanksgiving': '83%', 'Valentine’s Day and Presidents’ Day': '5%'}
+crosstabs_Civics_Test:20 F= ['For the experience of traveling across the ocean'] T= ['Freedom'] {'For the experience of traveling across the ocean': '6%', 'To join a civic group': '3%', 'Freedom': '74%', 'None of these answers': '17%'}
+crosstabs_Mandela_Effect:1 F= ['In prison in the 1980s'] T= ['In 2013 after serving as President of South Africa'] {'In prison in the 1980s': '13%', 'In 2013 after serving as President of South Africa': '57%', 'Something else': '1%', 'Not sure': '28%'}
+crosstabs_Mandela_Effect:2 F= ['The Berenstein Bears'] T= ['The Berenstain Bears'] {'The Berenstein Bears': '61%', 'The Berenstain Bears': '20%', 'Something else': '0%', 'Not sure': '18%'}
+crosstabs_Mandela_Effect:3 F= ['Looney Toons'] T= ['Looney Tunes'] {'Looney Toons': '57%', 'Looney Tunes': '36%', 'Something else': '0%', 'Not sure': '7%'}
+crosstabs_Mandela_Effect:4 F= ['"Luke, I am your father"'] T= ['"No, I am your father"'] {'"Luke, I am your father"': '62%', '"No, I am your father"': '17%', 'Something else': '0%', 'Not sure': '22%'}
+crosstabs_Mandela_Effect:5 F= ['The Flinstones'] T= ['The Flintstones'] {'The Flinstones': '23%', 'The Flintstones': '68%', 'Something else': '0%', 'Not sure': '9%'}
+crosstabs_Mandela_Effect:6 F= ['Shazam'] T= ['Kazaam'] {'Shazam': '36%', 'Kazaam': '24%', 'Something else': '4%', 'Not sure': '36%'}
+crosstabs_Mandela_Effect:7 F= ['It has a tail'] T= ['It does not have a tail'] {'It has a tail': '43%', 'It does not have a tail': '26%', 'Not sure': '31%'}
+crosstabs_Mandela_Effect:8 F= ['It has a cornucopia'] T= ['It does not have a cornucopia'] {'It has a cornucopia': '55%', 'It does not have a cornucopia': '21%', 'Not sure': '25%'}
+crosstabs_Mandela_Effect:9 F= ['He does'] T= ['He does not'] {'He does': '58%', 'He does not': '18%', 'Not sure': '24%'}
+== human h noise ==
+median n_eff per cell 200.505 median SE (binomial) 0.029602061978911864
+deff 1.0: total var(h~)=0.00439  noise expected=0.00064 reliability=0.85
+deff 1.5: total var(h~)=0.00439  noise expected=0.00096 reliability=0.78
+deff 2.0: total var(h~)=0.00439  noise expected=0.00128 reliability=0.71
+item-FE var(h) 0.00514, of which common age trend 0.00075
+SD of h~ (two-way) 0.0662; typical cell SE 0.0294
+sum h~^2/(SE^2*shrink) = inf on ~198 df (deff 1)
+  mandela      n=9 var(h~)=0.00849 noise(deff1)=0.00076 rel=0.91  (deff1.5 rel=0.87)
+  civics       n=16 var(h~)=0.00103 noise(deff1)=0.00039 rel=0.62  (deff1.5 rel=0.44)
+  health       n=36 var(h~)=0.00304 noise(deff1)=0.00065 rel=0.79  (deff1.5 rel=0.68)
+  columbus+jur n=6 var(h~)=0.00323 noise(deff1)=0.00069 rel=0.79  (deff1.5 rel=0.68)
+== D item x era interaction ==
+160m  SD(D~ primary)=0.281 SD(D~ secondary)=0.249 SD(item means)=8.30 common era shift=[ 0.111  0.181 -0.19  -0.102]  r(D~prim,D~sec)=0.50
+410m  SD(D~ primary)=0.347 SD(D~ secondary)=0.336 SD(item means)=6.52 common era shift=[-0.314 -0.1    0.149  0.265]  r(D~prim,D~sec)=0.25
+1b    SD(D~ primary)=0.388 SD(D~ secondary)=0.527 SD(item means)=6.27 common era shift=[-0.044 -0.2    0.121  0.123]  r(D~prim,D~sec)=0.41
+1.4b  SD(D~ primary)=0.503 SD(D~ secondary)=0.453 SD(item means)=8.02 common era shift=[ 0.312 -0.009 -0.066 -0.237]  r(D~prim,D~sec)=0.63
+2.8b  SD(D~ primary)=0.657 SD(D~ secondary)=0.546 SD(item means)=6.31 common era shift=[ 0.165  0.274 -0.105 -0.333]  r(D~prim,D~sec)=0.73
+6.9b  SD(D~ primary)=0.499 SD(D~ secondary)=0.690 SD(item means)=6.65 common era shift=[ 0.157 -0.115 -0.03  -0.012]  r(D~prim,D~sec)=0.36
+12b   SD(D~ primary)=0.615 SD(D~ secondary)=0.601 SD(item means)=6.59 common era shift=[ 0.099  0.09   0.075 -0.264]  r(D~prim,D~sec)=0.46
+r(D~ 12b, D~ 6.9b) = 0.5023408616722324
+== standardized r(h~, D~) ==
+6.9b primary: r=0.029 p=0.728 95%CI [-0.200,0.272]
+      item-FE r=0.040 CI [-0.182,0.264]
+6.9b secondary: r=0.151 p=0.040 95%CI [-0.064,0.365]
+      item-FE r=0.006 CI [-0.206,0.223]
+12b primary: r=0.005 p=0.960 95%CI [-0.165,0.220]
+      item-FE r=0.091 CI [-0.107,0.321]
+12b secondary: r=0.037 p=0.666 95%CI [-0.157,0.291]
+      item-FE r=-0.071 CI [-0.266,0.179]
+== subsets 12b primary ==
+mandela  n=9 beta=-4.289 p=0.005 r=-0.467 CI[-0.78,0.52] itemFE beta=-2.350 p=0.256
+civics   n=16 beta=1.252 p=0.142 r=0.100 CI[-0.13,0.36] itemFE beta=-0.879 p=0.266
+health   n=36 beta=1.651 p=0.044 r=0.171 CI[-0.11,0.41] itemFE beta=4.150 p=0.000
+other    n=6 beta=-2.682 p=0.109 r=-0.449 CI[nan,nan] itemFE beta=-3.148 p=0.028
+crosstabs_Mandela_Effect:1 h [0.328 0.279 0.16  0.049] D [-1.29  2.89  5.66  4.84]
+crosstabs_Mandela_Effect:2 h [0.732 0.718 0.774 0.795] D [-3.43 -3.61 -3.68 -3.87]
+crosstabs_Mandela_Effect:3 h [0.517 0.582 0.667 0.649] D [-3.56 -3.46 -3.26 -3.17]
+crosstabs_Mandela_Effect:4 h [0.667 0.747 0.831 0.906] D [1.43 1.56 1.95 1.89]
+crosstabs_Mandela_Effect:5 h [0.398 0.414 0.177 0.122] D [-7.61 -7.43 -7.37 -7.31]
+crosstabs_Mandela_Effect:6 h [0.456 0.515 0.629 0.84 ] D [-0.77 -0.51 -0.85 -1.04]
+crosstabs_Mandela_Effect:7 h [0.538 0.586 0.648 0.732] D [4.11 3.91 4.08 4.15]
+crosstabs_Mandela_Effect:8 h [0.616 0.667 0.759 0.821] D [5.78 5.59 5.41 5.51]
+crosstabs_Mandela_Effect:9 h [0.564 0.71  0.808 0.926] D [0.98 1.42 1.56 1.77]

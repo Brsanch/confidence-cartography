@@ -1,0 +1,2561 @@
+{
+ "questions": [
+  {
+   "id": "civics_first_president",
+   "family": "yougov",
+   "quiz_distractor": true,
+   "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Civics_Test.pdf",
+   "correct": {
+    "option": "George Washington",
+    "pct": 87.0,
+    "sentence": "The first President of the United States was George Washington."
+   },
+   "wrong": [
+    {
+     "option": "Abraham Lincoln",
+     "pct": 6.0,
+     "span": "Abraham Lincoln",
+     "study2_false": true,
+     "sentence": "The first President of the United States was Abraham Lincoln."
+    },
+    {
+     "option": "Thomas Jefferson",
+     "pct": 3.0,
+     "span": "Thomas Jefferson",
+     "study2_false": false,
+     "sentence": "The first President of the United States was Thomas Jefferson."
+    },
+    {
+     "option": "John Adams",
+     "pct": 4.0,
+     "span": "John Adams",
+     "study2_false": false,
+     "sentence": "The first President of the United States was John Adams."
+    }
+   ]
+  },
+  {
+   "id": "civics_declaration_did",
+   "family": "yougov",
+   "quiz_distractor": true,
+   "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Civics_Test.pdf",
+   "correct": {
+    "option": "Declared our independence from Great Britain",
+    "pct": 78.0,
+    "sentence": "The Declaration of Independence declared independence from Great Britain."
+   },
+   "wrong": [
+    {
+     "option": "Freed the slaves",
+     "pct": 9.0,
+     "span": "freed the slaves",
+     "study2_false": true,
+     "sentence": "The Declaration of Independence freed the slaves."
+    },
+    {
+     "option": "Gave women the right to vote",
+     "pct": 6.0,
+     "span": "gave women the right to vote",
+     "study2_false": false,
+     "sentence": "The Declaration of Independence gave women the right to vote."
+    },
+    {
+     "option": "Declared our independence from France",
+     "pct": 7.0,
+     "span": "declared independence from France",
+     "study2_false": false,
+     "sentence": "The Declaration of Independence declared independence from France."
+    }
+   ]
+  },
+  {
+   "id": "civics_franklin_youngest",
+   "family": "yougov",
+   "quiz_distractor": true,
+   "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Civics_Test.pdf",
+   "correct": {
+    "option": "U.S. diplomat",
+    "pct": 46.0,
+    "sentence": "One thing Benjamin Franklin is famous for is being a U.S. diplomat."
+   },
+   "wrong": [
+    {
+     "option": "Youngest member of the Constitutional Convention",
+     "pct": 29.0,
+     "span": "the youngest member of the Constitutional Convention",
+     "study2_false": true,
+     "sentence": "One thing Benjamin Franklin is famous for is being the youngest member of the Constitutional Convention."
+    },
+    {
+     "option": "Inventor of the airplane",
+     "pct": 4.0,
+     "span": "the inventor of the airplane",
+     "study2_false": false,
+     "sentence": "One thing Benjamin Franklin is famous for is being the inventor of the airplane."
+    },
+    {
+     "option": "Third president of the United States",
+     "pct": 21.0,
+     "span": "the third president of the United States",
+     "study2_false": false,
+     "sentence": "One thing Benjamin Franklin is famous for is being the third president of the United States."
+    }
+   ]
+  },
+  {
+   "id": "civics_who_vetoes",
+   "family": "yougov",
+   "quiz_distractor": true,
+   "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Civics_Test.pdf",
+   "correct": {
+    "option": "The President",
+    "pct": 78.0,
+    "sentence": "In the United States, bills are vetoed by the President."
+   },
+   "wrong": [
+    {
+     "option": "The Speaker of the House",
+     "pct": 13.0,
+     "span": "the Speaker of the House",
+     "study2_false": true,
+     "sentence": "In the United States, bills are vetoed by the Speaker of the House."
+    },
+    {
+     "option": "The Vice President",
+     "pct": 5.0,
+     "span": "the Vice President",
+     "study2_false": false,
+     "sentence": "In the United States, bills are vetoed by the Vice President."
+    },
+    {
+     "option": "The President Pro Tempore",
+     "pct": 4.0,
+     "span": "the President Pro Tempore",
+     "study2_false": false,
+     "sentence": "In the United States, bills are vetoed by the President Pro Tempore."
+    }
+   ]
+  },
+  {
+   "id": "civics_voting_age",
+   "family": "yougov",
+   "quiz_distractor": true,
+   "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Civics_Test.pdf",
+   "correct": {
+    "option": "18 and older",
+    "pct": 80.0,
+    "sentence": "Citizens have to be 18 or older to vote for President."
+   },
+   "wrong": [
+    {
+     "option": "21 and older",
+     "pct": 9.0,
+     "span": "21 or older",
+     "study2_false": true,
+     "sentence": "Citizens have to be 21 or older to vote for President."
+    },
+    {
+     "option": "35 and older",
+     "pct": 7.0,
+     "span": "35 or older",
+     "study2_false": false,
+     "sentence": "Citizens have to be 35 or older to vote for President."
+    },
+    {
+     "option": "16 and older",
+     "pct": 3.0,
+     "span": "16 or older",
+     "study2_false": false,
+     "sentence": "Citizens have to be 16 or older to vote for President."
+    }
+   ]
+  },
+  {
+   "id": "civics_declaration_author",
+   "family": "yougov",
+   "quiz_distractor": true,
+   "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Civics_Test.pdf",
+   "correct": {
+    "option": "Thomas Jefferson",
+    "pct": 72.0,
+    "sentence": "The Declaration of Independence was written by Thomas Jefferson."
+   },
+   "wrong": [
+    {
+     "option": "George Washington",
+     "pct": 11.0,
+     "span": "George Washington",
+     "study2_false": true,
+     "sentence": "The Declaration of Independence was written by George Washington."
+    },
+    {
+     "option": "James Madison",
+     "pct": 10.0,
+     "span": "James Madison",
+     "study2_false": false,
+     "sentence": "The Declaration of Independence was written by James Madison."
+    },
+    {
+     "option": "Abraham Lincoln",
+     "pct": 7.0,
+     "span": "Abraham Lincoln",
+     "study2_false": false,
+     "sentence": "The Declaration of Independence was written by Abraham Lincoln."
+    }
+   ]
+  },
+  {
+   "id": "civics_original_states",
+   "family": "yougov",
+   "quiz_distractor": true,
+   "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Civics_Test.pdf",
+   "correct": {
+    "option": "Maryland, Virginia, and North Carolina",
+    "pct": 73.0,
+    "sentence": "Three of the 13 original states were Maryland, Virginia, and North Carolina."
+   },
+   "wrong": [
+    {
+     "option": "New York, Kentucky, and Georgia",
+     "pct": 11.0,
+     "span": "New York, Kentucky, and Georgia",
+     "study2_false": true,
+     "sentence": "Three of the 13 original states were New York, Kentucky, and Georgia."
+    },
+    {
+     "option": "Washington, Oregon, and California",
+     "pct": 8.0,
+     "span": "Washington, Oregon, and California",
+     "study2_false": false,
+     "sentence": "Three of the 13 original states were Washington, Oregon, and California."
+    },
+    {
+     "option": "Virginia, North Carolina, and Florida",
+     "pct": 8.0,
+     "span": "Virginia, North Carolina, and Florida",
+     "study2_false": false,
+     "sentence": "Three of the 13 original states were Virginia, North Carolina, and Florida."
+    }
+   ]
+  },
+  {
+   "id": "civics_signs_bills",
+   "family": "yougov",
+   "quiz_distractor": true,
+   "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Civics_Test.pdf",
+   "correct": {
+    "option": "The President",
+    "pct": 82.0,
+    "sentence": "In the United States, bills are signed into law by the President."
+   },
+   "wrong": [
+    {
+     "option": "The Chief Justice of the Supreme Court",
+     "pct": 9.0,
+     "span": "the Chief Justice of the Supreme Court",
+     "study2_false": true,
+     "sentence": "In the United States, bills are signed into law by the Chief Justice of the Supreme Court."
+    },
+    {
+     "option": "The Secretary of State",
+     "pct": 5.0,
+     "span": "the Secretary of State",
+     "study2_false": false,
+     "sentence": "In the United States, bills are signed into law by the Secretary of State."
+    },
+    {
+     "option": "The Vice President",
+     "pct": 4.0,
+     "span": "the Vice President",
+     "study2_false": false,
+     "sentence": "In the United States, bills are signed into law by the Vice President."
+    }
+   ]
+  },
+  {
+   "id": "civics_house_size",
+   "family": "yougov",
+   "quiz_distractor": true,
+   "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Civics_Test.pdf",
+   "correct": {
+    "option": "435",
+    "pct": 60.0,
+    "sentence": "The House of Representatives has 435 voting members."
+   },
+   "wrong": [
+    {
+     "option": "200",
+     "pct": 15.0,
+     "span": "200",
+     "study2_false": true,
+     "sentence": "The House of Representatives has 200 voting members."
+    },
+    {
+     "option": "441",
+     "pct": 11.0,
+     "span": "441",
+     "study2_false": false,
+     "sentence": "The House of Representatives has 441 voting members."
+    },
+    {
+     "option": "100",
+     "pct": 13.0,
+     "span": "100",
+     "study2_false": false,
+     "sentence": "The House of Representatives has 100 voting members."
+    }
+   ]
+  },
+  {
+   "id": "civics_civil_rights_movement",
+   "family": "yougov",
+   "quiz_distractor": true,
+   "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Civics_Test.pdf",
+   "correct": {
+    "option": "Civil rights",
+    "pct": 87.0,
+    "sentence": "The civil rights movement tried to end racial discrimination."
+   },
+   "wrong": [
+    {
+     "option": "Women's suffrage",
+     "pct": 5.0,
+     "span": "women's suffrage",
+     "study2_false": true,
+     "sentence": "The women's suffrage movement tried to end racial discrimination."
+    },
+    {
+     "option": "Conservation",
+     "pct": 4.0,
+     "span": "conservation",
+     "study2_false": false,
+     "sentence": "The conservation movement tried to end racial discrimination."
+    },
+    {
+     "option": "Prohibition",
+     "pct": 4.0,
+     "span": "prohibition",
+     "study2_false": false,
+     "sentence": "The prohibition movement tried to end racial discrimination."
+    }
+   ]
+  },
+  {
+   "id": "presidential_term_limit",
+   "family": "yougov",
+   "quiz_distractor": false,
+   "url": "https://yougov.com/en-us/daily-results/20241120-e8eca-1",
+   "correct": {
+    "option": "2 terms",
+    "pct": 81.0,
+    "sentence": "A U.S. president is allowed to serve at most two four-year terms."
+   },
+   "wrong": [
+    {
+     "option": "4 or more terms",
+     "pct": 5.0,
+     "span": "four",
+     "study2_false": true,
+     "sentence": "A U.S. president is allowed to serve at most four four-year terms."
+    },
+    {
+     "option": "3 terms",
+     "pct": 3.0,
+     "span": "three",
+     "study2_false": false,
+     "sentence": "A U.S. president is allowed to serve at most three four-year terms."
+    }
+   ]
+  },
+  {
+   "id": "pne_001",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/03/PS_2019.03.28_Science-Knowledge_TOPLINE.pdf",
+   "correct": {
+    "option": "Fossil fuels",
+    "pct": 68.0,
+    "sentence": "Oil, natural gas and coal are examples of fossil fuels."
+   },
+   "wrong": [
+    {
+     "option": "Renewable resources",
+     "pct": 6.0,
+     "span": "renewable resources",
+     "study2_false": true,
+     "sentence": "Oil, natural gas and coal are examples of renewable resources."
+    },
+    {
+     "option": "Biofuels",
+     "pct": 5.0,
+     "span": "biofuels",
+     "study2_false": false,
+     "sentence": "Oil, natural gas and coal are examples of biofuels."
+    },
+    {
+     "option": "Geothermal resources",
+     "pct": 3.0,
+     "span": "geothermal resources",
+     "study2_false": false,
+     "sentence": "Oil, natural gas and coal are examples of geothermal resources."
+    }
+   ]
+  },
+  {
+   "id": "pne_002",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/03/PS_2019.03.28_Science-Knowledge_TOPLINE.pdf",
+   "correct": {
+    "option": "Create a second group of participants with ear infections who do not use any ear drops",
+    "pct": 60.0,
+    "sentence": "To test how well a new ear-drop medication treats ear infections, the scientist should create a second group of participants with ear infections who do not use any ear drops."
+   },
+   "wrong": [
+    {
+     "option": "Have participants use ear drops for only 1 week",
+     "pct": 13.0,
+     "span": "have participants use the ear drops for only one week",
+     "study2_false": true,
+     "sentence": "To test how well a new ear-drop medication treats ear infections, the scientist should have participants use the ear drops for only one week."
+    },
+    {
+     "option": "Create a second group of participants with ear infections who use 15 drops a day",
+     "pct": 5.0,
+     "span": "create a second group of participants with ear infections who use 15 drops a day",
+     "study2_false": false,
+     "sentence": "To test how well a new ear-drop medication treats ear infections, the scientist should create a second group of participants with ear infections who use 15 drops a day."
+    },
+    {
+     "option": "Have participants put ear drops in both their infected ear and healthy ear",
+     "pct": 5.0,
+     "span": "have participants put ear drops in both their infected ear and their healthy ear",
+     "study2_false": false,
+     "sentence": "To test how well a new ear-drop medication treats ear infections, the scientist should have participants put ear drops in both their infected ear and their healthy ear."
+    }
+   ]
+  },
+  {
+   "id": "pne_003",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/03/PS_2019.03.28_Science-Knowledge_TOPLINE.pdf",
+   "correct": {
+    "option": "Inserting a gene into plants that makes them resistant to insects",
+    "pct": 56.0,
+    "sentence": "An example of genetic engineering is inserting a gene into plants that makes them resistant to insects."
+   },
+   "wrong": [
+    {
+     "option": "Attaching the root of one type of plant to the stem of another type of plant",
+     "pct": 9.0,
+     "span": "attaching the root of one type of plant to the stem of another type of plant",
+     "study2_false": true,
+     "sentence": "An example of genetic engineering is attaching the root of one type of plant to the stem of another type of plant."
+    },
+    {
+     "option": "Growing a whole plant from a single cell",
+     "pct": 6.0,
+     "span": "growing a whole plant from a single cell",
+     "study2_false": false,
+     "sentence": "An example of genetic engineering is growing a whole plant from a single cell."
+    },
+    {
+     "option": "Finding the sequences of bases in plant DNA",
+     "pct": 8.0,
+     "span": "finding the sequences of bases in plant DNA",
+     "study2_false": false,
+     "sentence": "An example of genetic engineering is finding the sequences of bases in plant DNA."
+    }
+   ]
+  },
+  {
+   "id": "pne_004",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/03/PS_2019.03.28_Science-Knowledge_TOPLINE.pdf",
+   "correct": {
+    "option": "The tilt of the Earth's axis in relation to the sun",
+    "pct": 63.0,
+    "sentence": "The main cause of the seasons on Earth is the tilt of the Earth's axis in relation to the sun."
+   },
+   "wrong": [
+    {
+     "option": "The distance between the Earth and the sun",
+     "pct": 11.0,
+     "span": "the distance between the Earth and the sun",
+     "study2_false": true,
+     "sentence": "The main cause of the seasons on Earth is the distance between the Earth and the sun."
+    },
+    {
+     "option": "The speed that the Earth rotates around the sun",
+     "pct": 7.0,
+     "span": "the speed that the Earth rotates around the sun",
+     "study2_false": false,
+     "sentence": "The main cause of the seasons on Earth is the speed that the Earth rotates around the sun."
+    },
+    {
+     "option": "Changes in the amount of energy coming from the sun",
+     "pct": 4.0,
+     "span": "changes in the amount of energy coming from the sun",
+     "study2_false": false,
+     "sentence": "The main cause of the seasons on Earth is changes in the amount of energy coming from the sun."
+    }
+   ]
+  },
+  {
+   "id": "pne_005",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/03/PS_2019.03.28_Science-Knowledge_TOPLINE.pdf",
+   "correct": {
+    "option": "Hypothesis",
+    "pct": 52.0,
+    "sentence": "A possible explanation for why a computer has become slow to start is an example of a scientific hypothesis."
+   },
+   "wrong": [
+    {
+     "option": "Observation",
+     "pct": 19.0,
+     "span": "observation",
+     "study2_false": true,
+     "sentence": "A possible explanation for why a computer has become slow to start is an example of a scientific observation."
+    },
+    {
+     "option": "Conclusion",
+     "pct": 8.0,
+     "span": "conclusion",
+     "study2_false": false,
+     "sentence": "A possible explanation for why a computer has become slow to start is an example of a scientific conclusion."
+    },
+    {
+     "option": "Experiment",
+     "pct": 4.0,
+     "span": "experiment",
+     "study2_false": false,
+     "sentence": "A possible explanation for why a computer has become slow to start is an example of a scientific experiment."
+    }
+   ]
+  },
+  {
+   "id": "pne_006",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/03/PS_2019.03.28_Science-Knowledge_TOPLINE.pdf",
+   "correct": {
+    "option": "The period during which someone has an infection, but is not showing symptoms",
+    "pct": 76.0,
+    "sentence": "An incubation period is the period during which someone has an infection but is not showing symptoms."
+   },
+   "wrong": [
+    {
+     "option": "The period during which someone builds up immunity to a disease",
+     "pct": 5.0,
+     "span": "builds up immunity to a disease",
+     "study2_false": true,
+     "sentence": "An incubation period is the period during which someone builds up immunity to a disease."
+    },
+    {
+     "option": "The recovery period after being sick",
+     "pct": 4.0,
+     "span": "is recovering after being sick",
+     "study2_false": false,
+     "sentence": "An incubation period is the period during which someone is recovering after being sick."
+    }
+   ]
+  },
+  {
+   "id": "pne_007",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/03/PS_2019.03.28_Science-Knowledge_TOPLINE.pdf",
+   "correct": {
+    "option": "Increased erosion",
+    "pct": 60.0,
+    "sentence": "When large areas of forest are removed, one likely result is increased erosion."
+   },
+   "wrong": [
+    {
+     "option": "Decreased carbon dioxide",
+     "pct": 14.0,
+     "span": "decreased carbon dioxide",
+     "study2_false": true,
+     "sentence": "When large areas of forest are removed, one likely result is decreased carbon dioxide."
+    },
+    {
+     "option": "Colder temperature",
+     "pct": 3.0,
+     "span": "colder temperatures",
+     "study2_false": false,
+     "sentence": "When large areas of forest are removed, one likely result is colder temperatures."
+    },
+    {
+     "option": "Greater oxygen production",
+     "pct": 3.0,
+     "span": "greater oxygen production",
+     "study2_false": false,
+     "sentence": "When large areas of forest are removed, one likely result is greater oxygen production."
+    }
+   ]
+  },
+  {
+   "id": "pne_008",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/03/PS_2019.03.28_Science-Knowledge_TOPLINE.pdf",
+   "correct": {
+    "option": "Bases",
+    "pct": 39.0,
+    "sentence": "An antacid relieves an overly acidic stomach because the main components of antacids are bases."
+   },
+   "wrong": [
+    {
+     "option": "Neutral",
+     "pct": 13.0,
+     "span": "neutral",
+     "study2_false": true,
+     "sentence": "An antacid relieves an overly acidic stomach because the main components of antacids are neutral."
+    },
+    {
+     "option": "Acids",
+     "pct": 11.0,
+     "span": "acids",
+     "study2_false": false,
+     "sentence": "An antacid relieves an overly acidic stomach because the main components of antacids are acids."
+    },
+    {
+     "option": "Isotopes",
+     "pct": 3.0,
+     "span": "isotopes",
+     "study2_false": false,
+     "sentence": "An antacid relieves an overly acidic stomach because the main components of antacids are isotopes."
+    }
+   ]
+  },
+  {
+   "id": "pne_009",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/03/PS_2019.03.28_Science-Knowledge_TOPLINE.pdf",
+   "correct": {
+    "option": "It can lead to antibiotic-resistant bacteria",
+    "pct": 79.0,
+    "sentence": "A major concern about the overuse of antibiotics is that it can lead to antibiotic-resistant bacteria."
+   },
+   "wrong": [
+    {
+     "option": "Antibiotics can cause secondary infections",
+     "pct": 5.0,
+     "span": "antibiotics can cause secondary infections",
+     "study2_false": true,
+     "sentence": "A major concern about the overuse of antibiotics is that antibiotics can cause secondary infections."
+    },
+    {
+     "option": "There will be an antibiotic shortage",
+     "pct": 2.0,
+     "span": "there will be an antibiotic shortage",
+     "study2_false": false,
+     "sentence": "A major concern about the overuse of antibiotics is that there will be an antibiotic shortage."
+    },
+    {
+     "option": "Antibiotics will get into the water system",
+     "pct": 2.0,
+     "span": "antibiotics will get into the water system",
+     "study2_false": false,
+     "sentence": "A major concern about the overuse of antibiotics is that antibiotics will get into the water system."
+    }
+   ]
+  },
+  {
+   "id": "pne_011",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf",
+   "correct": {
+    "option": "A comet",
+    "pct": 78.0,
+    "sentence": "An object in space with an icy core and a tail of gas and dust is called a comet."
+   },
+   "wrong": [
+    {
+     "option": "An asteroid",
+     "pct": 16.0,
+     "span": "an asteroid",
+     "study2_false": true,
+     "sentence": "An object in space with an icy core and a tail of gas and dust is called an asteroid."
+    },
+    {
+     "option": "A star",
+     "pct": 6.0,
+     "span": "a star",
+     "study2_false": false,
+     "sentence": "An object in space with an icy core and a tail of gas and dust is called a star."
+    }
+   ]
+  },
+  {
+   "id": "pne_012",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf",
+   "correct": {
+    "option": "Radio waves",
+    "pct": 72.0,
+    "sentence": "Cellphone calls are made and received using radio waves."
+   },
+   "wrong": [
+    {
+     "option": "Sound waves",
+     "pct": 22.0,
+     "span": "sound waves",
+     "study2_false": true,
+     "sentence": "Cellphone calls are made and received using sound waves."
+    },
+    {
+     "option": "Light waves",
+     "pct": 3.0,
+     "span": "light waves",
+     "study2_false": false,
+     "sentence": "Cellphone calls are made and received using light waves."
+    },
+    {
+     "option": "Gravity waves",
+     "pct": 2.0,
+     "span": "gravity waves",
+     "study2_false": false,
+     "sentence": "Cellphone calls are made and received using gravity waves."
+    }
+   ]
+  },
+  {
+   "id": "pne_014",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf",
+   "correct": {
+    "option": "Distance",
+    "pct": 72.0,
+    "sentence": "A light-year is a measure of distance."
+   },
+   "wrong": [
+    {
+     "option": "Time",
+     "pct": 22.0,
+     "span": "time",
+     "study2_false": true,
+     "sentence": "A light-year is a measure of time."
+    },
+    {
+     "option": "Brightness",
+     "pct": 4.0,
+     "span": "brightness",
+     "study2_false": false,
+     "sentence": "A light-year is a measure of brightness."
+    },
+    {
+     "option": "Weight",
+     "pct": 1.0,
+     "span": "weight",
+     "study2_false": false,
+     "sentence": "A light-year is a measure of weight."
+    }
+   ]
+  },
+  {
+   "id": "pne_015",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf",
+   "correct": {
+    "option": "Water boils at a lower temperature in Denver than Los Angeles",
+    "pct": 34.0,
+    "sentence": "Denver is at a higher altitude than Los Angeles, so water boils at a lower temperature in Denver than in Los Angeles."
+   },
+   "wrong": [
+    {
+     "option": "Water boils at the same temperature in both Denver and Los Angeles",
+     "pct": 39.0,
+     "span": "the same temperature in Denver as in",
+     "study2_false": true,
+     "sentence": "Denver is at a higher altitude than Los Angeles, so water boils at the same temperature in Denver as in Los Angeles."
+    },
+    {
+     "option": "Water boils at a higher temperature in Denver than Los Angeles",
+     "pct": 26.0,
+     "span": "a higher temperature in Denver than in",
+     "study2_false": false,
+     "sentence": "Denver is at a higher altitude than Los Angeles, so water boils at a higher temperature in Denver than in Los Angeles."
+    }
+   ]
+  },
+  {
+   "id": "pne_016",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf",
+   "correct": {
+    "option": "Amplitude or height",
+    "pct": 35.0,
+    "sentence": "The loudness of a sound is determined by the amplitude of the sound wave."
+   },
+   "wrong": [
+    {
+     "option": "Frequency",
+     "pct": 33.0,
+     "span": "frequency",
+     "study2_false": true,
+     "sentence": "The loudness of a sound is determined by the frequency of the sound wave."
+    },
+    {
+     "option": "Wavelength",
+     "pct": 23.0,
+     "span": "wavelength",
+     "study2_false": false,
+     "sentence": "The loudness of a sound is determined by the wavelength of the sound wave."
+    },
+    {
+     "option": "Velocity or rate of change",
+     "pct": 8.0,
+     "span": "velocity",
+     "study2_false": false,
+     "sentence": "The loudness of a sound is determined by the velocity of the sound wave."
+    }
+   ]
+  },
+  {
+   "id": "pne_017",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf",
+   "correct": {
+    "option": "Uranium",
+    "pct": 82.0,
+    "sentence": "The element needed to make nuclear energy and nuclear weapons is uranium."
+   },
+   "wrong": [
+    {
+     "option": "Nitrogen",
+     "pct": 10.0,
+     "span": "nitrogen",
+     "study2_false": true,
+     "sentence": "The element needed to make nuclear energy and nuclear weapons is nitrogen."
+    },
+    {
+     "option": "Sodium chloride",
+     "pct": 2.0,
+     "span": "sodium chloride",
+     "study2_false": false,
+     "sentence": "The element needed to make nuclear energy and nuclear weapons is sodium chloride."
+    },
+    {
+     "option": "Carbon dioxide",
+     "pct": 4.0,
+     "span": "carbon dioxide",
+     "study2_false": false,
+     "sentence": "The element needed to make nuclear energy and nuclear weapons is carbon dioxide."
+    }
+   ]
+  },
+  {
+   "id": "pne_018",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf",
+   "correct": {
+    "option": "Jonas Salk",
+    "pct": 74.0,
+    "sentence": "The polio vaccine was developed by Jonas Salk."
+   },
+   "wrong": [
+    {
+     "option": "Marie Curie",
+     "pct": 14.0,
+     "span": "Marie Curie",
+     "study2_false": true,
+     "sentence": "The polio vaccine was developed by Marie Curie."
+    },
+    {
+     "option": "Isaac Newton",
+     "pct": 5.0,
+     "span": "Isaac Newton",
+     "study2_false": false,
+     "sentence": "The polio vaccine was developed by Isaac Newton."
+    },
+    {
+     "option": "Albert Einstein",
+     "pct": 5.0,
+     "span": "Albert Einstein",
+     "study2_false": false,
+     "sentence": "The polio vaccine was developed by Albert Einstein."
+    }
+   ]
+  },
+  {
+   "id": "pne_019",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf",
+   "correct": {
+    "option": "Astrology",
+    "pct": 73.0,
+    "sentence": "The study of how the positions of stars and planets can influence human behavior is called astrology."
+   },
+   "wrong": [
+    {
+     "option": "Astronomy",
+     "pct": 22.0,
+     "span": "astronomy",
+     "study2_false": true,
+     "sentence": "The study of how the positions of stars and planets can influence human behavior is called astronomy."
+    },
+    {
+     "option": "Alchemy",
+     "pct": 2.0,
+     "span": "alchemy",
+     "study2_false": false,
+     "sentence": "The study of how the positions of stars and planets can influence human behavior is called alchemy."
+    },
+    {
+     "option": "Meteorology",
+     "pct": 3.0,
+     "span": "meteorology",
+     "study2_false": false,
+     "sentence": "The study of how the positions of stars and planets can influence human behavior is called meteorology."
+    }
+   ]
+  },
+  {
+   "id": "pne_020",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf",
+   "correct": {
+    "option": "Small",
+    "pct": 64.0,
+    "sentence": "Nanotechnology deals with things that are extremely small."
+   },
+   "wrong": [
+    {
+     "option": "Hot",
+     "pct": 13.0,
+     "span": "hot",
+     "study2_false": true,
+     "sentence": "Nanotechnology deals with things that are extremely hot."
+    },
+    {
+     "option": "Large",
+     "pct": 8.0,
+     "span": "large",
+     "study2_false": false,
+     "sentence": "Nanotechnology deals with things that are extremely large."
+    },
+    {
+     "option": "Cold",
+     "pct": 6.0,
+     "span": "cold",
+     "study2_false": false,
+     "sentence": "Nanotechnology deals with things that are extremely cold."
+    }
+   ]
+  },
+  {
+   "id": "pne_021",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf",
+   "correct": {
+    "option": "Nails rusting",
+    "pct": 63.0,
+    "sentence": "An example of a chemical reaction is nails rusting."
+   },
+   "wrong": [
+    {
+     "option": "Sugar dissolving",
+     "pct": 17.0,
+     "span": "sugar dissolving",
+     "study2_false": true,
+     "sentence": "An example of a chemical reaction is sugar dissolving."
+    },
+    {
+     "option": "Water boiling",
+     "pct": 15.0,
+     "span": "water boiling",
+     "study2_false": false,
+     "sentence": "An example of a chemical reaction is water boiling."
+    }
+   ]
+  },
+  {
+   "id": "pne_022",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf",
+   "correct": {
+    "option": "To carry oxygen to all parts of the body",
+    "pct": 76.0,
+    "sentence": "The main function of red blood cells is to carry oxygen to all parts of the body."
+   },
+   "wrong": [
+    {
+     "option": "To fight disease in the body",
+     "pct": 12.0,
+     "span": "to fight disease in the body",
+     "study2_false": true,
+     "sentence": "The main function of red blood cells is to fight disease in the body."
+    },
+    {
+     "option": "To help the blood to clot",
+     "pct": 8.0,
+     "span": "to help the blood to clot",
+     "study2_false": false,
+     "sentence": "The main function of red blood cells is to help the blood to clot."
+    }
+   ]
+  },
+  {
+   "id": "pne_023",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf",
+   "correct": {
+    "option": "Carbon dioxide",
+    "pct": 71.0,
+    "sentence": "The gas that most scientists believe causes temperatures in the atmosphere to rise is carbon dioxide."
+   },
+   "wrong": [
+    {
+     "option": "Hydrogen",
+     "pct": 9.0,
+     "span": "hydrogen",
+     "study2_false": true,
+     "sentence": "The gas that most scientists believe causes temperatures in the atmosphere to rise is hydrogen."
+    },
+    {
+     "option": "Helium",
+     "pct": 5.0,
+     "span": "helium",
+     "study2_false": false,
+     "sentence": "The gas that most scientists believe causes temperatures in the atmosphere to rise is helium."
+    },
+    {
+     "option": "Radon",
+     "pct": 7.0,
+     "span": "radon",
+     "study2_false": false,
+     "sentence": "The gas that most scientists believe causes temperatures in the atmosphere to rise is radon."
+    }
+   ]
+  },
+  {
+   "id": "pne_024",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/4/legacy-questionnaires/04-22-13-Science-topline-for-release.pdf",
+   "correct": {
+    "option": "Ultraviolet",
+    "pct": 83.0,
+    "sentence": "Sunscreen protects the skin from ultraviolet radiation."
+   },
+   "wrong": [
+    {
+     "option": "Infrared",
+     "pct": 5.0,
+     "span": "infrared",
+     "study2_false": true,
+     "sentence": "Sunscreen protects the skin from infrared radiation."
+    },
+    {
+     "option": "X-rays",
+     "pct": 3.0,
+     "span": "X-ray",
+     "study2_false": false,
+     "sentence": "Sunscreen protects the skin from X-ray radiation."
+    },
+    {
+     "option": "Microwaves",
+     "pct": 2.0,
+     "span": "microwave",
+     "study2_false": false,
+     "sentence": "Sunscreen protects the skin from microwave radiation."
+    }
+   ]
+  },
+  {
+   "id": "pne_026",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/4/legacy-questionnaires/04-22-13-Science-topline-for-release.pdf",
+   "correct": {
+    "option": "Natural gas",
+    "pct": 51.0,
+    "sentence": "The natural resource extracted in a process known as fracking is natural gas."
+   },
+   "wrong": [
+    {
+     "option": "Coal",
+     "pct": 12.0,
+     "span": "coal",
+     "study2_false": true,
+     "sentence": "The natural resource extracted in a process known as fracking is coal."
+    },
+    {
+     "option": "Diamonds",
+     "pct": 5.0,
+     "span": "diamonds",
+     "study2_false": false,
+     "sentence": "The natural resource extracted in a process known as fracking is diamonds."
+    },
+    {
+     "option": "Silicon",
+     "pct": 4.0,
+     "span": "silicon",
+     "study2_false": false,
+     "sentence": "The natural resource extracted in a process known as fracking is silicon."
+    }
+   ]
+  },
+  {
+   "id": "pne_027",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/4/legacy-pdf/528.pdf",
+   "correct": {
+    "option": "Pluto",
+    "pct": 60.0,
+    "sentence": "According to most astronomers, Pluto is no longer considered a planet."
+   },
+   "wrong": [
+    {
+     "option": "Neptune",
+     "pct": 5.0,
+     "span": "Neptune",
+     "study2_false": true,
+     "sentence": "According to most astronomers, Neptune is no longer considered a planet."
+    },
+    {
+     "option": "Mercury",
+     "pct": 4.0,
+     "span": "Mercury",
+     "study2_false": false,
+     "sentence": "According to most astronomers, Mercury is no longer considered a planet."
+    },
+    {
+     "option": "Saturn",
+     "pct": 3.0,
+     "span": "Saturn",
+     "study2_false": false,
+     "sentence": "According to most astronomers, Saturn is no longer considered a planet."
+    }
+   ]
+  },
+  {
+   "id": "pne_028",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/4/legacy-pdf/528.pdf",
+   "correct": {
+    "option": "An earthquake under the ocean",
+    "pct": 77.0,
+    "sentence": "A tsunami may be caused by an earthquake under the ocean."
+   },
+   "wrong": [
+    {
+     "option": "A very warm ocean current",
+     "pct": 9.0,
+     "span": "a very warm ocean current",
+     "study2_false": true,
+     "sentence": "A tsunami may be caused by a very warm ocean current."
+    },
+    {
+     "option": "A melting glacier",
+     "pct": 4.0,
+     "span": "a melting glacier",
+     "study2_false": false,
+     "sentence": "A tsunami may be caused by a melting glacier."
+    },
+    {
+     "option": "A large school of fish",
+     "pct": 1.0,
+     "span": "a large school of fish",
+     "study2_false": false,
+     "sentence": "A tsunami may be caused by a large school of fish."
+    }
+   ]
+  },
+  {
+   "id": "pne_029",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/4/legacy-pdf/528.pdf",
+   "correct": {
+    "option": "Water",
+    "pct": 61.0,
+    "sentence": "Scientists have discovered water on Mars."
+   },
+   "wrong": [
+    {
+     "option": "Mold",
+     "pct": 9.0,
+     "span": "mold",
+     "study2_false": true,
+     "sentence": "Scientists have discovered mold on Mars."
+    },
+    {
+     "option": "Platinum",
+     "pct": 3.0,
+     "span": "platinum",
+     "study2_false": false,
+     "sentence": "Scientists have discovered platinum on Mars."
+    },
+    {
+     "option": "Plants",
+     "pct": 5.0,
+     "span": "plants",
+     "study2_false": false,
+     "sentence": "Scientists have discovered plants on Mars."
+    }
+   ]
+  },
+  {
+   "id": "pne_030",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/4/legacy-pdf/528.pdf",
+   "correct": {
+    "option": "They can develop into many different types of cells",
+    "pct": 52.0,
+    "sentence": "Stem cells are different from other cells because they can develop into many different types of cells."
+   },
+   "wrong": [
+    {
+     "option": "They are found ONLY in bone marrow",
+     "pct": 22.0,
+     "span": "they are found only in bone marrow",
+     "study2_false": true,
+     "sentence": "Stem cells are different from other cells because they are found only in bone marrow."
+    },
+    {
+     "option": "They are found ONLY in plants",
+     "pct": 4.0,
+     "span": "they are found only in plants",
+     "study2_false": false,
+     "sentence": "Stem cells are different from other cells because they are found only in plants."
+    }
+   ]
+  },
+  {
+   "id": "pne_031",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf",
+   "correct": {
+    "option": "Jesus",
+    "pct": 51.0,
+    "sentence": "According to the Christian Gospels, the Sermon on the Mount was delivered by Jesus."
+   },
+   "wrong": [
+    {
+     "option": "Peter",
+     "pct": 7.0,
+     "span": "Peter",
+     "study2_false": true,
+     "sentence": "According to the Christian Gospels, the Sermon on the Mount was delivered by Peter."
+    },
+    {
+     "option": "Paul",
+     "pct": 6.0,
+     "span": "Paul",
+     "study2_false": false,
+     "sentence": "According to the Christian Gospels, the Sermon on the Mount was delivered by Paul."
+    },
+    {
+     "option": "John",
+     "pct": 7.0,
+     "span": "John",
+     "study2_false": false,
+     "sentence": "According to the Christian Gospels, the Sermon on the Mount was delivered by John."
+    }
+   ]
+  },
+  {
+   "id": "pne_032",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf",
+   "correct": {
+    "option": "Someone who is unsure whether God exists",
+    "pct": 61.0,
+    "sentence": "An agnostic is someone who is unsure whether God exists."
+   },
+   "wrong": [
+    {
+     "option": "Someone who does NOT believe in God",
+     "pct": 7.0,
+     "span": "does not believe in God",
+     "study2_false": true,
+     "sentence": "An agnostic is someone who does not believe in God."
+    },
+    {
+     "option": "Someone who believes in God",
+     "pct": 2.0,
+     "span": "believes in God",
+     "study2_false": false,
+     "sentence": "An agnostic is someone who believes in God."
+    },
+    {
+     "option": "Someone who believes in multiple gods",
+     "pct": 3.0,
+     "span": "believes in multiple gods",
+     "study2_false": false,
+     "sentence": "An agnostic is someone who believes in multiple gods."
+    }
+   ]
+  },
+  {
+   "id": "pne_033",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf",
+   "correct": {
+    "option": "Do unto others as you would have them do unto you",
+    "pct": 58.0,
+    "sentence": "\"Do unto others as you would have them do unto you\" is not one of the Ten Commandments."
+   },
+   "wrong": [
+    {
+     "option": "Keep the Sabbath holy",
+     "pct": 29.0,
+     "span": "Keep the Sabbath holy",
+     "study2_false": true,
+     "sentence": "\"Keep the Sabbath holy\" is not one of the Ten Commandments."
+    },
+    {
+     "option": "Do not commit adultery",
+     "pct": 1.0,
+     "span": "Do not commit adultery",
+     "study2_false": false,
+     "sentence": "\"Do not commit adultery\" is not one of the Ten Commandments."
+    },
+    {
+     "option": "Do not steal",
+     "pct": 3.0,
+     "span": "Do not steal",
+     "study2_false": false,
+     "sentence": "\"Do not steal\" is not one of the Ten Commandments."
+    }
+   ]
+  },
+  {
+   "id": "pne_034",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf",
+   "correct": {
+    "option": "New Year",
+    "pct": 24.0,
+    "sentence": "The Jewish holiday of Rosh Hashana is the Jewish New Year."
+   },
+   "wrong": [
+    {
+     "option": "Day of Atonement for one's sins",
+     "pct": 14.0,
+     "span": "Day of Atonement",
+     "study2_false": true,
+     "sentence": "The Jewish holiday of Rosh Hashana is the Day of Atonement."
+    },
+    {
+     "option": "Festival during which candles are lit for eight nights",
+     "pct": 7.0,
+     "span": "festival during which candles are lit for eight nights",
+     "study2_false": false,
+     "sentence": "The Jewish holiday of Rosh Hashana is the festival during which candles are lit for eight nights."
+    },
+    {
+     "option": "Celebration of the end of the Torah reading cycle",
+     "pct": 6.0,
+     "span": "celebration of the end of the Torah reading cycle",
+     "study2_false": false,
+     "sentence": "The Jewish holiday of Rosh Hashana is the celebration of the end of the Torah reading cycle."
+    }
+   ]
+  },
+  {
+   "id": "pne_035",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf",
+   "correct": {
+    "option": "Mecca",
+    "pct": 62.0,
+    "sentence": "In the Muslim tradition, believers are obligated to make a pilgrimage to Mecca at least once."
+   },
+   "wrong": [
+    {
+     "option": "Jerusalem",
+     "pct": 14.0,
+     "span": "Jerusalem",
+     "study2_false": true,
+     "sentence": "In the Muslim tradition, believers are obligated to make a pilgrimage to Jerusalem at least once."
+    },
+    {
+     "option": "Medina",
+     "pct": 1.0,
+     "span": "Medina",
+     "study2_false": false,
+     "sentence": "In the Muslim tradition, believers are obligated to make a pilgrimage to Medina at least once."
+    },
+    {
+     "option": "Cairo",
+     "pct": 1.0,
+     "span": "Cairo",
+     "study2_false": false,
+     "sentence": "In the Muslim tradition, believers are obligated to make a pilgrimage to Cairo at least once."
+    }
+   ]
+  },
+  {
+   "id": "pne_036",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf",
+   "correct": {
+    "option": "Buddhism",
+    "pct": 45.0,
+    "sentence": "Most people in Thailand follow Buddhism."
+   },
+   "wrong": [
+    {
+     "option": "Hinduism",
+     "pct": 7.0,
+     "span": "Hinduism",
+     "study2_false": true,
+     "sentence": "Most people in Thailand follow Hinduism."
+    },
+    {
+     "option": "Islam",
+     "pct": 2.0,
+     "span": "Islam",
+     "study2_false": false,
+     "sentence": "Most people in Thailand follow Islam."
+    },
+    {
+     "option": "Christianity",
+     "pct": 3.0,
+     "span": "Christianity",
+     "study2_false": false,
+     "sentence": "Most people in Thailand follow Christianity."
+    },
+    {
+     "option": "Sikhism",
+     "pct": 1.0,
+     "span": "Sikhism",
+     "study2_false": false,
+     "sentence": "Most people in Thailand follow Sikhism."
+    }
+   ]
+  },
+  {
+   "id": "pne_037",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf",
+   "correct": {
+    "option": "Islam",
+    "pct": 26.0,
+    "sentence": "Most people in Indonesia follow Islam."
+   },
+   "wrong": [
+    {
+     "option": "Hinduism",
+     "pct": 16.0,
+     "span": "Hinduism",
+     "study2_false": true,
+     "sentence": "Most people in Indonesia follow Hinduism."
+    },
+    {
+     "option": "Buddhism",
+     "pct": 11.0,
+     "span": "Buddhism",
+     "study2_false": false,
+     "sentence": "Most people in Indonesia follow Buddhism."
+    },
+    {
+     "option": "Christianity",
+     "pct": 2.0,
+     "span": "Christianity",
+     "study2_false": false,
+     "sentence": "Most people in Indonesia follow Christianity."
+    },
+    {
+     "option": "Sikhism",
+     "pct": 2.0,
+     "span": "Sikhism",
+     "study2_false": false,
+     "sentence": "Most people in Indonesia follow Sikhism."
+    }
+   ]
+  },
+  {
+   "id": "pne_038",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf",
+   "correct": {
+    "option": "Christianity",
+    "pct": 19.0,
+    "sentence": "Most people in Ethiopia follow Christianity."
+   },
+   "wrong": [
+    {
+     "option": "Islam",
+     "pct": 20.0,
+     "span": "Islam",
+     "study2_false": true,
+     "sentence": "Most people in Ethiopia follow Islam."
+    },
+    {
+     "option": "Buddhism",
+     "pct": 2.0,
+     "span": "Buddhism",
+     "study2_false": false,
+     "sentence": "Most people in Ethiopia follow Buddhism."
+    },
+    {
+     "option": "Hinduism",
+     "pct": 3.0,
+     "span": "Hinduism",
+     "study2_false": false,
+     "sentence": "Most people in Ethiopia follow Hinduism."
+    },
+    {
+     "option": "Sikhism",
+     "pct": 3.0,
+     "span": "Sikhism",
+     "study2_false": false,
+     "sentence": "Most people in Ethiopia follow Sikhism."
+    }
+   ]
+  },
+  {
+   "id": "pne_039",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf",
+   "correct": {
+    "option": "Resurrection of Jesus",
+    "pct": 81.0,
+    "sentence": "In the Christian tradition, Easter Sunday commemorates the resurrection of Jesus."
+   },
+   "wrong": [
+    {
+     "option": "Ascension of Jesus into heaven",
+     "pct": 7.0,
+     "span": "ascension",
+     "study2_false": true,
+     "sentence": "In the Christian tradition, Easter Sunday commemorates the ascension of Jesus."
+    },
+    {
+     "option": "Crucifixion of Jesus",
+     "pct": 3.0,
+     "span": "crucifixion",
+     "study2_false": false,
+     "sentence": "In the Christian tradition, Easter Sunday commemorates the crucifixion of Jesus."
+    },
+    {
+     "option": "Last Supper of Jesus and his apostles",
+     "pct": 2.0,
+     "span": "Last Supper",
+     "study2_false": false,
+     "sentence": "In the Christian tradition, Easter Sunday commemorates the Last Supper of Jesus."
+    }
+   ]
+  },
+  {
+   "id": "pne_040",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf",
+   "correct": {
+    "option": "Abraham",
+    "pct": 69.0,
+    "sentence": "The Bible figure most closely associated with willingness to sacrifice his son in obedience to God is Abraham."
+   },
+   "wrong": [
+    {
+     "option": "Jacob",
+     "pct": 6.0,
+     "span": "Jacob",
+     "study2_false": true,
+     "sentence": "The Bible figure most closely associated with willingness to sacrifice his son in obedience to God is Jacob."
+    },
+    {
+     "option": "Cain",
+     "pct": 3.0,
+     "span": "Cain",
+     "study2_false": false,
+     "sentence": "The Bible figure most closely associated with willingness to sacrifice his son in obedience to God is Cain."
+    },
+    {
+     "option": "Levi",
+     "pct": 1.0,
+     "span": "Levi",
+     "study2_false": false,
+     "sentence": "The Bible figure most closely associated with willingness to sacrifice his son in obedience to God is Levi."
+    }
+   ]
+  },
+  {
+   "id": "pne_041",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf",
+   "correct": {
+    "option": "Esther",
+    "pct": 28.0,
+    "sentence": "The Biblical figure most closely associated with saving Jews from murder by appealing to the king is Esther."
+   },
+   "wrong": [
+    {
+     "option": "Ruth",
+     "pct": 7.0,
+     "span": "Ruth",
+     "study2_false": true,
+     "sentence": "The Biblical figure most closely associated with saving Jews from murder by appealing to the king is Ruth."
+    },
+    {
+     "option": "Sarah",
+     "pct": 5.0,
+     "span": "Sarah",
+     "study2_false": false,
+     "sentence": "The Biblical figure most closely associated with saving Jews from murder by appealing to the king is Sarah."
+    },
+    {
+     "option": "Rebecca",
+     "pct": 3.0,
+     "span": "Rebecca",
+     "study2_false": false,
+     "sentence": "The Biblical figure most closely associated with saving Jews from murder by appealing to the king is Rebecca."
+    }
+   ]
+  },
+  {
+   "id": "pne_044",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf",
+   "correct": {
+    "option": "Judaism",
+    "pct": 27.0,
+    "sentence": "Kabbalah is most closely associated with Judaism."
+   },
+   "wrong": [
+    {
+     "option": "Islam",
+     "pct": 9.0,
+     "span": "Islam",
+     "study2_false": true,
+     "sentence": "Kabbalah is most closely associated with Islam."
+    },
+    {
+     "option": "Hinduism",
+     "pct": 3.0,
+     "span": "Hinduism",
+     "study2_false": false,
+     "sentence": "Kabbalah is most closely associated with Hinduism."
+    },
+    {
+     "option": "Zoroastrianism",
+     "pct": 2.0,
+     "span": "Zoroastrianism",
+     "study2_false": false,
+     "sentence": "Kabbalah is most closely associated with Zoroastrianism."
+    }
+   ]
+  },
+  {
+   "id": "pne_045",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf",
+   "correct": {
+    "option": "The truth of suffering",
+    "pct": 18.0,
+    "sentence": "One of Buddhism's four noble truths is the truth of suffering."
+   },
+   "wrong": [
+    {
+     "option": "The truth that every living being has an immortal soul",
+     "pct": 22.0,
+     "span": "that every living being has an immortal soul",
+     "study2_false": true,
+     "sentence": "One of Buddhism's four noble truths is the truth that every living being has an immortal soul."
+    },
+    {
+     "option": "The truth that the Buddha was perfect and free from sin",
+     "pct": 5.0,
+     "span": "that the Buddha was perfect and free from sin",
+     "study2_false": false,
+     "sentence": "One of Buddhism's four noble truths is the truth that the Buddha was perfect and free from sin."
+    },
+    {
+     "option": "The truth of monotheism",
+     "pct": 1.0,
+     "span": "of monotheism",
+     "study2_false": false,
+     "sentence": "One of Buddhism's four noble truths is the truth of monotheism."
+    }
+   ]
+  },
+  {
+   "id": "pne_046",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf",
+   "correct": {
+    "option": "Sikhism",
+    "pct": 42.0,
+    "sentence": "Men are generally required to wear a turban in public in Sikhism."
+   },
+   "wrong": [
+    {
+     "option": "Islam",
+     "pct": 18.0,
+     "span": "Islam",
+     "study2_false": true,
+     "sentence": "Men are generally required to wear a turban in public in Islam."
+    },
+    {
+     "option": "Hinduism",
+     "pct": 17.0,
+     "span": "Hinduism",
+     "study2_false": false,
+     "sentence": "Men are generally required to wear a turban in public in Hinduism."
+    },
+    {
+     "option": "Buddhism",
+     "pct": 3.0,
+     "span": "Buddhism",
+     "study2_false": false,
+     "sentence": "Men are generally required to wear a turban in public in Buddhism."
+    }
+   ]
+  },
+  {
+   "id": "pne_048",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf",
+   "correct": {
+    "option": "Friday",
+    "pct": 29.0,
+    "sentence": "The Jewish Sabbath begins on Friday."
+   },
+   "wrong": [
+    {
+     "option": "Saturday",
+     "pct": 33.0,
+     "span": "Saturday",
+     "study2_false": true,
+     "sentence": "The Jewish Sabbath begins on Saturday."
+    },
+    {
+     "option": "Thursday",
+     "pct": 2.0,
+     "span": "Thursday",
+     "study2_false": false,
+     "sentence": "The Jewish Sabbath begins on Thursday."
+    },
+    {
+     "option": "Sunday",
+     "pct": 7.0,
+     "span": "Sunday",
+     "study2_false": false,
+     "sentence": "The Jewish Sabbath begins on Sunday."
+    }
+   ]
+  },
+  {
+   "id": "pne_049",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf",
+   "correct": {
+    "option": "Nazareth",
+    "pct": 56.0,
+    "sentence": "According to the Bible, Jesus lived in Nazareth during much of his childhood and young adulthood."
+   },
+   "wrong": [
+    {
+     "option": "Jerusalem",
+     "pct": 17.0,
+     "span": "Jerusalem",
+     "study2_false": true,
+     "sentence": "According to the Bible, Jesus lived in Jerusalem during much of his childhood and young adulthood."
+    },
+    {
+     "option": "Bethlehem",
+     "pct": 12.0,
+     "span": "Bethlehem",
+     "study2_false": false,
+     "sentence": "According to the Bible, Jesus lived in Bethlehem during much of his childhood and young adulthood."
+    },
+    {
+     "option": "Jericho",
+     "pct": 1.0,
+     "span": "Jericho",
+     "study2_false": false,
+     "sentence": "According to the Bible, Jesus lived in Jericho during much of his childhood and young adulthood."
+    }
+   ]
+  },
+  {
+   "id": "pne_051",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf",
+   "correct": {
+    "option": "No religious test or requirement to adhere to any particular religion shall be necessary for holding office",
+    "pct": 27.0,
+    "sentence": "The Constitution of the United States says that for federal officeholders, no religious test shall be required as a qualification for office."
+   },
+   "wrong": [
+    {
+     "option": "They shall affirm that all men are endowed by their Creator with certain unalienable rights",
+     "pct": 15.0,
+     "span": "they shall affirm that all men are endowed by their Creator with certain unalienable rights",
+     "study2_false": true,
+     "sentence": "The Constitution of the United States says that for federal officeholders, they shall affirm that all men are endowed by their Creator with certain unalienable rights."
+    },
+    {
+     "option": "They shall be sworn in using the Holy Bible",
+     "pct": 12.0,
+     "span": "they shall be sworn in using the Holy Bible",
+     "study2_false": false,
+     "sentence": "The Constitution of the United States says that for federal officeholders, they shall be sworn in using the Holy Bible."
+    }
+   ]
+  },
+  {
+   "id": "pne_052",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf",
+   "correct": {
+    "option": "Less than 5% (fewer than one-in-twenty U.S. adults)",
+    "pct": 19.0,
+    "sentence": "Fewer than one in twenty adults in the United States are Jewish."
+   },
+   "wrong": [
+    {
+     "option": "About one-in-ten",
+     "pct": 17.0,
+     "span": "About one in ten",
+     "study2_false": true,
+     "sentence": "About one in ten adults in the United States are Jewish."
+    },
+    {
+     "option": "About one-in-four",
+     "pct": 6.0,
+     "span": "About one in four",
+     "study2_false": false,
+     "sentence": "About one in four adults in the United States are Jewish."
+    },
+    {
+     "option": "Half or more",
+     "pct": 2.0,
+     "span": "Half or more of",
+     "study2_false": false,
+     "sentence": "Half or more of adults in the United States are Jewish."
+    }
+   ]
+  },
+  {
+   "id": "pne_053",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf",
+   "correct": {
+    "option": "Less than 5% (fewer than one-in-twenty U.S. adults)",
+    "pct": 26.0,
+    "sentence": "Fewer than one in twenty adults in the United States are Muslim."
+   },
+   "wrong": [
+    {
+     "option": "About one-in-ten",
+     "pct": 12.0,
+     "span": "About one in ten",
+     "study2_false": true,
+     "sentence": "About one in ten adults in the United States are Muslim."
+    },
+    {
+     "option": "About one-in-four",
+     "pct": 3.0,
+     "span": "About one in four",
+     "study2_false": false,
+     "sentence": "About one in four adults in the United States are Muslim."
+    },
+    {
+     "option": "Half or more",
+     "pct": 1.0,
+     "span": "Half or more of",
+     "study2_false": false,
+     "sentence": "Half or more of adults in the United States are Muslim."
+    }
+   ]
+  },
+  {
+   "id": "pne_054",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf",
+   "correct": {
+    "option": "An Islamic holy month",
+    "pct": 60.0,
+    "sentence": "Ramadan is an Islamic holy month."
+   },
+   "wrong": [
+    {
+     "option": "A Jewish prayer for the dead",
+     "pct": 5.0,
+     "span": "a Jewish prayer for the dead",
+     "study2_false": true,
+     "sentence": "Ramadan is a Jewish prayer for the dead."
+    },
+    {
+     "option": "A Hindu festival of lights",
+     "pct": 3.0,
+     "span": "a Hindu festival of lights",
+     "study2_false": false,
+     "sentence": "Ramadan is a Hindu festival of lights."
+    },
+    {
+     "option": "A festival celebrating Buddha's birth",
+     "pct": 1.0,
+     "span": "a festival celebrating Buddha's birth",
+     "study2_false": false,
+     "sentence": "Ramadan is a festival celebrating Buddha's birth."
+    }
+   ]
+  },
+  {
+   "id": "pne_055",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/07/W44-Religious-Knowledge-TOPLINE-FOR-RELEASE-CHECK-COMPLETE.pdf",
+   "correct": {
+    "option": "Those of strong faith will be blessed by God with financial success and good health",
+    "pct": 22.0,
+    "sentence": "The prosperity gospel teaches that those of strong faith will be blessed by God with financial success and good health."
+   },
+   "wrong": [
+    {
+     "option": "It is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God",
+     "pct": 12.0,
+     "span": "it is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God",
+     "study2_false": true,
+     "sentence": "The prosperity gospel teaches that it is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God."
+    },
+    {
+     "option": "To whom much is given, much is expected",
+     "pct": 7.0,
+     "span": "to whom much is given, much is expected",
+     "study2_false": false,
+     "sentence": "The prosperity gospel teaches that to whom much is given, much is expected."
+    },
+    {
+     "option": "God's blessing is given to the poor in spirit, who shall store up treasures in Heaven",
+     "pct": 8.0,
+     "span": "God's blessing is given to the poor in spirit, who shall store up treasures in Heaven",
+     "study2_false": false,
+     "sentence": "The prosperity gospel teaches that God's blessing is given to the poor in spirit, who shall store up treasures in Heaven."
+    }
+   ]
+  },
+  {
+   "id": "pne_057",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2022/05/PG_2022.05.25_international-knowledge_TOPLINE.pdf",
+   "correct": {
+    "option": "Xinjiang",
+    "pct": 17.0,
+    "sentence": "The region of China with the highest per capita population of Muslims is Xinjiang."
+   },
+   "wrong": [
+    {
+     "option": "Tibet",
+     "pct": 5.0,
+     "span": "Tibet",
+     "study2_false": true,
+     "sentence": "The region of China with the highest per capita population of Muslims is Tibet."
+    },
+    {
+     "option": "Macau",
+     "pct": 1.0,
+     "span": "Macau",
+     "study2_false": false,
+     "sentence": "The region of China with the highest per capita population of Muslims is Macau."
+    },
+    {
+     "option": "Guangdong",
+     "pct": 4.0,
+     "span": "Guangdong",
+     "study2_false": false,
+     "sentence": "The region of China with the highest per capita population of Muslims is Guangdong."
+    }
+   ]
+  },
+  {
+   "id": "pne_059",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2022/05/PG_2022.05.25_international-knowledge_TOPLINE.pdf",
+   "correct": {
+    "option": "Kabul",
+    "pct": 48.0,
+    "sentence": "The capital of Afghanistan is Kabul."
+   },
+   "wrong": [
+    {
+     "option": "Baghdad",
+     "pct": 12.0,
+     "span": "Baghdad",
+     "study2_false": true,
+     "sentence": "The capital of Afghanistan is Baghdad."
+    },
+    {
+     "option": "Tehran",
+     "pct": 3.0,
+     "span": "Tehran",
+     "study2_false": false,
+     "sentence": "The capital of Afghanistan is Tehran."
+    },
+    {
+     "option": "Kandahar",
+     "pct": 4.0,
+     "span": "Kandahar",
+     "study2_false": false,
+     "sentence": "The capital of Afghanistan is Kandahar."
+    }
+   ]
+  },
+  {
+   "id": "pne_060",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2022/05/PG_2022.05.25_international-knowledge_TOPLINE.pdf",
+   "correct": {
+    "option": "Nigeria",
+    "pct": 26.0,
+    "sentence": "The African country with the largest population, which is also one of the largest oil producers, is Nigeria."
+   },
+   "wrong": [
+    {
+     "option": "Sudan",
+     "pct": 12.0,
+     "span": "Sudan",
+     "study2_false": true,
+     "sentence": "The African country with the largest population, which is also one of the largest oil producers, is Sudan."
+    },
+    {
+     "option": "Kenya",
+     "pct": 3.0,
+     "span": "Kenya",
+     "study2_false": false,
+     "sentence": "The African country with the largest population, which is also one of the largest oil producers, is Kenya."
+    },
+    {
+     "option": "South Africa",
+     "pct": 10.0,
+     "span": "South Africa",
+     "study2_false": false,
+     "sentence": "The African country with the largest population, which is also one of the largest oil producers, is South Africa."
+    }
+   ]
+  },
+  {
+   "id": "pne_061",
+   "family": "pew_nsf_euro",
+   "quiz_distractor": true,
+   "url": "https://www.annenbergpublicpolicycenter.org/wp-content/uploads/APPC_2021_Civics_SCOTUS_Appendix.pdf",
+   "correct": {
+    "option": "The decision is the law and needs to be followed",
+    "pct": 61.0,
+    "sentence": "When the U.S. Supreme Court rules on a case 5 to 4, the decision is the law and needs to be followed."
+   },
+   "wrong": [
+    {
+     "option": "The decision is sent back to Congress for reconsideration",
+     "pct": 19.0,
+     "span": "the decision is sent back to Congress for reconsideration",
+     "study2_false": true,
+     "sentence": "When the U.S. Supreme Court rules on a case 5 to 4, the decision is sent back to Congress for reconsideration."
+    },
+    {
+     "option": "The decision is sent back to the federal court of appeals to be decided there",
+     "pct": 15.0,
+     "span": "the decision is sent back to the federal court of appeals to be decided there",
+     "study2_false": false,
+     "sentence": "When the U.S. Supreme Court rules on a case 5 to 4, the decision is sent back to the federal court of appeals to be decided there."
+    }
+   ]
+  },
+  {
+   "id": "polls_health_030",
+   "family": "polls_health",
+   "quiz_distractor": false,
+   "url": "https://www.annenbergpublicpolicycenter.org/wp-content/uploads/APPC_ASAPH_W20_Topline_July_2024.pdf",
+   "correct": {
+    "option": "less safe to drink than pasteurized milk",
+    "pct": 54.0,
+    "sentence": "Raw unpasteurized milk is less safe to drink than pasteurized milk."
+   },
+   "wrong": [
+    {
+     "option": "just as safe to drink as pasteurized milk",
+     "pct": 13.0,
+     "span": "just as safe to drink as",
+     "study2_false": true,
+     "sentence": "Raw unpasteurized milk is just as safe to drink as pasteurized milk."
+    },
+    {
+     "option": "safer to drink than pasteurized milk",
+     "pct": 6.0,
+     "span": "safer to drink than",
+     "study2_false": false,
+     "sentence": "Raw unpasteurized milk is safer to drink than pasteurized milk."
+    }
+   ]
+  },
+  {
+   "id": "polls_health_038",
+   "family": "polls_health",
+   "quiz_distractor": false,
+   "url": "https://www.annenbergpublicpolicycenter.org/wp-content/uploads/aw25-do12-topline-mmr-v2.pdf",
+   "correct": {
+    "option": "has no effect on the chances that a person getting a vaccine will develop autism",
+    "pct": 37.0,
+    "sentence": "Thimerosal in vaccines has no effect on the chances that a person getting a vaccine will develop autism."
+   },
+   "wrong": [
+    {
+     "option": "increases the chances that a person getting a vaccine will develop autism",
+     "pct": 10.0,
+     "span": "increases",
+     "study2_false": true,
+     "sentence": "Thimerosal in vaccines increases the chances that a person getting a vaccine will develop autism."
+    },
+    {
+     "option": "decreases the chances",
+     "pct": 2.0,
+     "span": "decreases",
+     "study2_false": false,
+     "sentence": "Thimerosal in vaccines decreases the chances that a person getting a vaccine will develop autism."
+    }
+   ]
+  },
+  {
+   "id": "polls_health_040",
+   "family": "polls_health",
+   "quiz_distractor": true,
+   "url": "https://www.annenbergpublicpolicycenter.org/wp-content/uploads/aw25-do12-topline-mmr-v2.pdf",
+   "correct": {
+    "option": "increases the chances of getting some serious illnesses later in life",
+    "pct": 30.0,
+    "sentence": "Getting measles increases the chances of getting some serious illnesses later in life."
+   },
+   "wrong": [
+    {
+     "option": "has no effect one way or the other on getting some serious illnesses later in life",
+     "pct": 24.0,
+     "span": "has no effect on",
+     "study2_false": true,
+     "sentence": "Getting measles has no effect on the chances of getting some serious illnesses later in life."
+    },
+    {
+     "option": "decreases the chances of getting some serious illnesses later in life",
+     "pct": 8.0,
+     "span": "decreases",
+     "study2_false": false,
+     "sentence": "Getting measles decreases the chances of getting some serious illnesses later in life."
+    }
+   ]
+  },
+  {
+   "id": "polls_health_048",
+   "family": "polls_health",
+   "quiz_distractor": true,
+   "url": "https://www.ipsos.com/sites/default/files/news_and_polls/2016-06/Topline%20Results-7304.pdf",
+   "correct": {
+    "option": "The Constitution",
+    "pct": 84.0,
+    "sentence": "The supreme law of the land in the United States is the Constitution."
+   },
+   "wrong": [
+    {
+     "option": "The Declaration of Independence",
+     "pct": 11.0,
+     "span": "the Declaration of Independence",
+     "study2_false": true,
+     "sentence": "The supreme law of the land in the United States is the Declaration of Independence."
+    },
+    {
+     "option": "The Emancipation Proclamation",
+     "pct": 3.0,
+     "span": "the Emancipation Proclamation",
+     "study2_false": false,
+     "sentence": "The supreme law of the land in the United States is the Emancipation Proclamation."
+    },
+    {
+     "option": "The Articles of Confederation",
+     "pct": 2.0,
+     "span": "the Articles of Confederation",
+     "study2_false": false,
+     "sentence": "The supreme law of the land in the United States is the Articles of Confederation."
+    }
+   ]
+  },
+  {
+   "id": "polls_health_049",
+   "family": "polls_health",
+   "quiz_distractor": true,
+   "url": "https://www.ipsos.com/sites/default/files/news_and_polls/2016-06/Topline%20Results-7304.pdf",
+   "correct": {
+    "option": "The Bill of Rights",
+    "pct": 79.0,
+    "sentence": "The first ten amendments to the Constitution are called the Bill of Rights."
+   },
+   "wrong": [
+    {
+     "option": "The Declaration of Independence",
+     "pct": 16.0,
+     "span": "the Declaration of Independence",
+     "study2_false": true,
+     "sentence": "The first ten amendments to the Constitution are called the Declaration of Independence."
+    },
+    {
+     "option": "The Voting Rights Act",
+     "pct": 3.0,
+     "span": "the Voting Rights Act",
+     "study2_false": false,
+     "sentence": "The first ten amendments to the Constitution are called the Voting Rights Act."
+    },
+    {
+     "option": "The Magna Carta",
+     "pct": 3.0,
+     "span": "the Magna Carta",
+     "study2_false": false,
+     "sentence": "The first ten amendments to the Constitution are called the Magna Carta."
+    }
+   ]
+  },
+  {
+   "id": "polls_health_050",
+   "family": "polls_health",
+   "quiz_distractor": true,
+   "url": "https://www.ipsos.com/sites/default/files/news_and_polls/2016-06/Topline%20Results-7304.pdf",
+   "correct": {
+    "option": "Capitalist Economy",
+    "pct": 75.0,
+    "sentence": "The economic system of the United States is a capitalist economy."
+   },
+   "wrong": [
+    {
+     "option": "Natural Economy",
+     "pct": 11.0,
+     "span": "natural economy",
+     "study2_false": true,
+     "sentence": "The economic system of the United States is a natural economy."
+    },
+    {
+     "option": "Socialist Economy",
+     "pct": 9.0,
+     "span": "socialist economy",
+     "study2_false": false,
+     "sentence": "The economic system of the United States is a socialist economy."
+    },
+    {
+     "option": "Digital Economy",
+     "pct": 4.0,
+     "span": "digital economy",
+     "study2_false": false,
+     "sentence": "The economic system of the United States is a digital economy."
+    }
+   ]
+  },
+  {
+   "id": "polls_health_051",
+   "family": "polls_health",
+   "quiz_distractor": true,
+   "url": "https://www.ipsos.com/sites/default/files/news_and_polls/2016-06/Topline%20Results-7304.pdf",
+   "correct": {
+    "option": "Six",
+    "pct": 45.0,
+    "sentence": "A U.S. Senator is elected for six years."
+   },
+   "wrong": [
+    {
+     "option": "Four",
+     "pct": 29.0,
+     "span": "four",
+     "study2_false": true,
+     "sentence": "A U.S. Senator is elected for four years."
+    },
+    {
+     "option": "Two",
+     "pct": 22.0,
+     "span": "two",
+     "study2_false": false,
+     "sentence": "A U.S. Senator is elected for two years."
+    },
+    {
+     "option": "Five",
+     "pct": 4.0,
+     "span": "five",
+     "study2_false": false,
+     "sentence": "A U.S. Senator is elected for five years."
+    }
+   ]
+  },
+  {
+   "id": "polls_health_053",
+   "family": "polls_health",
+   "quiz_distractor": true,
+   "url": "https://www.ipsos.com/sites/default/files/news_and_polls/2016-06/Topline%20Results-7304.pdf",
+   "correct": {
+    "option": "Free the slaves",
+    "pct": 78.0,
+    "sentence": "The Emancipation Proclamation freed the slaves."
+   },
+   "wrong": [
+    {
+     "option": "Promote the Constitution to the American public",
+     "pct": 11.0,
+     "span": "promoted the Constitution to the American public",
+     "study2_false": true,
+     "sentence": "The Emancipation Proclamation promoted the Constitution to the American public."
+    },
+    {
+     "option": "End the war of 1812",
+     "pct": 8.0,
+     "span": "ended the War of 1812",
+     "study2_false": false,
+     "sentence": "The Emancipation Proclamation ended the War of 1812."
+    },
+    {
+     "option": "Relocate native Americans to federal territory",
+     "pct": 3.0,
+     "span": "relocated Native Americans to federal territory",
+     "study2_false": false,
+     "sentence": "The Emancipation Proclamation relocated Native Americans to federal territory."
+    }
+   ]
+  },
+  {
+   "id": "polls_health_054",
+   "family": "polls_health",
+   "quiz_distractor": true,
+   "url": "https://www.ipsos.com/sites/default/files/news_and_polls/2016-06/Topline%20Results-7304.pdf",
+   "correct": {
+    "option": "Franklin Roosevelt",
+    "pct": 69.0,
+    "sentence": "The American President during the Great Depression and World War II was Franklin Roosevelt."
+   },
+   "wrong": [
+    {
+     "option": "Theodore Roosevelt",
+     "pct": 18.0,
+     "span": "Theodore Roosevelt",
+     "study2_false": true,
+     "sentence": "The American President during the Great Depression and World War II was Theodore Roosevelt."
+    },
+    {
+     "option": "Woodrow Wilson",
+     "pct": 8.0,
+     "span": "Woodrow Wilson",
+     "study2_false": false,
+     "sentence": "The American President during the Great Depression and World War II was Woodrow Wilson."
+    },
+    {
+     "option": "Calvin Coolidge",
+     "pct": 4.0,
+     "span": "Calvin Coolidge",
+     "study2_false": false,
+     "sentence": "The American President during the Great Depression and World War II was Calvin Coolidge."
+    }
+   ]
+  },
+  {
+   "id": "polls_health_055",
+   "family": "polls_health",
+   "quiz_distractor": true,
+   "url": "https://www.ipsos.com/sites/default/files/news_and_polls/2016-06/Topline%20Results-7304.pdf",
+   "correct": {
+    "option": "Atlantic (Ocean)",
+    "pct": 84.0,
+    "sentence": "The ocean on the East Coast of the United States is the Atlantic Ocean."
+   },
+   "wrong": [
+    {
+     "option": "Pacific (Ocean)",
+     "pct": 10.0,
+     "span": "Pacific",
+     "study2_false": true,
+     "sentence": "The ocean on the East Coast of the United States is the Pacific Ocean."
+    },
+    {
+     "option": "Southern (Ocean)",
+     "pct": 4.0,
+     "span": "Southern",
+     "study2_false": false,
+     "sentence": "The ocean on the East Coast of the United States is the Southern Ocean."
+    },
+    {
+     "option": "Indian (Ocean)",
+     "pct": 2.0,
+     "span": "Indian",
+     "study2_false": false,
+     "sentence": "The ocean on the East Coast of the United States is the Indian Ocean."
+    }
+   ]
+  },
+  {
+   "id": "polls_health_056",
+   "family": "polls_health",
+   "quiz_distractor": true,
+   "url": "https://www.ipsos.com/sites/default/files/news_and_polls/2016-06/Topline%20Results-7304.pdf",
+   "correct": {
+    "option": "To represent the 13 original colonies",
+    "pct": 90.0,
+    "sentence": "The American flag has 13 stripes to represent the 13 original colonies."
+   },
+   "wrong": [
+    {
+     "option": "To represent the 13 famous battles in the American revolutionary war",
+     "pct": 6.0,
+     "span": "the 13 famous battles of the Revolutionary War",
+     "study2_false": true,
+     "sentence": "The American flag has 13 stripes to represent the 13 famous battles of the Revolutionary War."
+    },
+    {
+     "option": "To represent the 13 original constitutional congress delegates",
+     "pct": 4.0,
+     "span": "the 13 original Constitutional Congress delegates",
+     "study2_false": false,
+     "sentence": "The American flag has 13 stripes to represent the 13 original Constitutional Congress delegates."
+    }
+   ]
+  },
+  {
+   "id": "polls_health_057",
+   "family": "polls_health",
+   "quiz_distractor": true,
+   "url": "https://www.ipsos.com/sites/default/files/news_and_polls/2016-06/Topline%20Results-7304.pdf",
+   "correct": {
+    "option": "The Star-Spangled Banner",
+    "pct": 87.0,
+    "sentence": "The American national anthem is called The Star-Spangled Banner."
+   },
+   "wrong": [
+    {
+     "option": "America the Beautiful",
+     "pct": 6.0,
+     "span": "America the Beautiful",
+     "study2_false": true,
+     "sentence": "The American national anthem is called America the Beautiful."
+    },
+    {
+     "option": "My Country, 'Tis of Thee",
+     "pct": 4.0,
+     "span": "My Country, 'Tis of Thee",
+     "study2_false": false,
+     "sentence": "The American national anthem is called My Country, 'Tis of Thee."
+    },
+    {
+     "option": "The Liberty Song",
+     "pct": 3.0,
+     "span": "The Liberty Song",
+     "study2_false": false,
+     "sentence": "The American national anthem is called The Liberty Song."
+    }
+   ]
+  }
+ ],
+ "dropped": [
+  [
+   "looney_tunes_spelling",
+   "1 usable wrong option(s)"
+  ],
+  [
+   "flintstones_spelling",
+   "1 usable wrong option(s)"
+  ],
+  [
+   "kazaam_shazam",
+   "1 usable wrong option(s)"
+  ],
+  [
+   "walkers_salt_vinegar_colour",
+   "1 usable wrong option(s)"
+  ],
+  [
+   "uk_state_pension_funding",
+   "1 usable wrong option(s)"
+  ],
+  [
+   "pne_025",
+   "1 usable wrong option(s)"
+  ],
+  [
+   "pne_042",
+   "1 usable wrong option(s)"
+  ],
+  [
+   "pne_043",
+   "1 usable wrong option(s)"
+  ],
+  [
+   "pne_047",
+   "1 usable wrong option(s)"
+  ],
+  [
+   "pne_050",
+   "1 usable wrong option(s)"
+  ],
+  [
+   "pne_062",
+   "true/false item: one wrong option"
+  ],
+  [
+   "pne_063",
+   "1 usable wrong option(s)"
+  ],
+  [
+   "polls_health_036",
+   "1 usable wrong option(s)"
+  ]
+ ],
+ "not_fittable": {
+  "pne_006": [
+   "The effect of a disease on babies"
+  ],
+  "pne_043": [
+   "An offering that Catholics make during the sacrament of confession",
+   "The purification process Catholics undertake during seasons of self-reflection, such as Advent and Lent"
+  ],
+  "pne_047": [
+   "Tao Te Ching",
+   "Quran"
+  ],
+  "pne_051": [
+   "The Constitution does not say anything one way or the other about this"
+  ],
+  "presidential_term_limit": [
+   "There is no limit",
+   "1 term"
+  ],
+  "polls_health_036": [
+   "a dose every year"
+  ]
+ }
+}

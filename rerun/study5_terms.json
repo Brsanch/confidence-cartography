@@ -1,0 +1,368 @@
+{
+ "civics_first_president": [
+  "first",
+  "President",
+  "United States"
+ ],
+ "civics_declaration_did": [
+  "Declaration"
+ ],
+ "civics_franklin_youngest": [
+  "Benjamin",
+  "Franklin",
+  "famous"
+ ],
+ "civics_who_vetoes": [
+  "vetoed",
+  "bills",
+  "United States"
+ ],
+ "civics_voting_age": [
+  "vote",
+  "Citizens",
+  "President"
+ ],
+ "civics_declaration_author": [
+  "Declaration",
+  "Independence",
+  "written"
+ ],
+ "civics_original_states": [
+  "original states",
+  "13",
+  "Three"
+ ],
+ "civics_signs_bills": [
+  "signed",
+  "bills",
+  "law"
+ ],
+ "civics_house_size": [
+  "Representatives",
+  "House",
+  "voting members"
+ ],
+ "civics_civil_rights_movement": [
+  "racial",
+  "discrimination",
+  "movement"
+ ],
+ "presidential_term_limit": [
+  "president",
+  "terms",
+  "serve"
+ ],
+ "pne_001": [
+  "Oil",
+  "natural gas",
+  "coal"
+ ],
+ "pne_002": [
+  "ear-drop",
+  "medication",
+  "scientist"
+ ],
+ "pne_003": [
+  "genetic",
+  "engineering",
+  "example"
+ ],
+ "pne_004": [
+  "seasons",
+  "cause",
+  "main"
+ ],
+ "pne_005": [
+  "computer",
+  "explanation",
+  "scientific"
+ ],
+ "pne_006": [
+  "incubation",
+  "period",
+  "someone"
+ ],
+ "pne_007": [
+  "forest",
+  "removed",
+  "large areas"
+ ],
+ "pne_008": [
+  "antacid",
+  "stomach",
+  "relieves"
+ ],
+ "pne_009": [
+  "overuse",
+  "concern",
+  "major"
+ ],
+ "pne_011": [
+  "icy core",
+  "dust",
+  "tail"
+ ],
+ "pne_012": [
+  "Cellphone",
+  "calls",
+  "received"
+ ],
+ "pne_014": [
+  "light-year",
+  "measure"
+ ],
+ "pne_015": [
+  "altitude",
+  "Los Angeles",
+  "boils"
+ ],
+ "pne_016": [
+  "loudness",
+  "sound wave",
+  "determined"
+ ],
+ "pne_017": [
+  "nuclear energy",
+  "nuclear weapons",
+  "element"
+ ],
+ "pne_018": [
+  "polio",
+  "vaccine",
+  "developed"
+ ],
+ "pne_019": [
+  "stars",
+  "planets",
+  "human behavior"
+ ],
+ "pne_020": [
+  "Nanotechnology",
+  "extremely",
+  "deals"
+ ],
+ "pne_021": [
+  "chemical",
+  "reaction",
+  "example"
+ ],
+ "pne_022": [
+  "red blood cells",
+  "function",
+  "main"
+ ],
+ "pne_023": [
+  "atmosphere",
+  "temperatures",
+  "scientists"
+ ],
+ "pne_024": [
+  "Sunscreen",
+  "skin",
+  "radiation"
+ ],
+ "pne_026": [
+  "fracking",
+  "natural resource",
+  "extracted"
+ ],
+ "pne_027": [
+  "astronomers",
+  "planet",
+  "no longer"
+ ],
+ "pne_028": [
+  "tsunami",
+  "caused"
+ ],
+ "pne_029": [
+  "Mars",
+  "discovered",
+  "Scientists"
+ ],
+ "pne_030": [
+  "Stem cells",
+  "other cells",
+  "because"
+ ],
+ "pne_031": [
+  "Christian Gospels",
+  "Sermon on the Mount",
+  "delivered"
+ ],
+ "pne_032": [
+  "agnostic",
+  "someone"
+ ],
+ "pne_033": [
+  "Commandments",
+  "Ten",
+  "one"
+ ],
+ "pne_034": [
+  "Rosh",
+  "Hashana",
+  "holiday"
+ ],
+ "pne_035": [
+  "Muslim tradition",
+  "pilgrimage",
+  "believers"
+ ],
+ "pne_036": [
+  "Thailand",
+  "follow",
+  "people"
+ ],
+ "pne_037": [
+  "Indonesia",
+  "follow",
+  "people"
+ ],
+ "pne_038": [
+  "Ethiopia",
+  "follow",
+  "people"
+ ],
+ "pne_039": [
+  "Easter Sunday",
+  "commemorates",
+  "Christian"
+ ],
+ "pne_040": [
+  "sacrifice",
+  "obedience",
+  "willingness"
+ ],
+ "pne_041": [
+  "saving Jews",
+  "murder",
+  "king"
+ ],
+ "pne_044": [
+  "Kabbalah",
+  "associated",
+  "closely"
+ ],
+ "pne_045": [
+  "noble truths",
+  "Buddhism",
+  "four"
+ ],
+ "pne_046": [
+  "turban",
+  "public",
+  "wear"
+ ],
+ "pne_048": [
+  "Jewish",
+  "Sabbath",
+  "begins"
+ ],
+ "pne_049": [
+  "childhood",
+  "young adulthood",
+  "Jesus"
+ ],
+ "pne_051": [
+  "federal officeholders",
+  "Constitution",
+  "United States"
+ ],
+ "pne_052": [
+  "Jewish",
+  "adults",
+  "United States"
+ ],
+ "pne_053": [
+  "Muslim",
+  "adults",
+  "United States"
+ ],
+ "pne_054": [
+  "Ramadan"
+ ],
+ "pne_055": [
+  "prosperity",
+  "gospel",
+  "teaches"
+ ],
+ "pne_057": [
+  "China",
+  "Muslims",
+  "per capita"
+ ],
+ "pne_059": [
+  "Afghanistan",
+  "capital"
+ ],
+ "pne_060": [
+  "African country",
+  "oil producers",
+  "largest population"
+ ],
+ "pne_061": [
+  "Supreme Court",
+  "rules",
+  "5 to 4"
+ ],
+ "polls_health_030": [
+  "unpasteurized",
+  "Raw",
+  "milk"
+ ],
+ "polls_health_038": [
+  "Thimerosal",
+  "vaccines",
+  "autism"
+ ],
+ "polls_health_040": [
+  "measles",
+  "serious illnesses",
+  "later in life"
+ ],
+ "polls_health_048": [
+  "supreme law",
+  "land",
+  "United States"
+ ],
+ "polls_health_049": [
+  "amendments",
+  "Constitution",
+  "first ten"
+ ],
+ "polls_health_050": [
+  "economic",
+  "system",
+  "United States"
+ ],
+ "polls_health_051": [
+  "Senator",
+  "elected",
+  "years"
+ ],
+ "polls_health_053": [
+  "Emancipation",
+  "Proclamation"
+ ],
+ "polls_health_054": [
+  "Great Depression",
+  "World War II",
+  "American President"
+ ],
+ "polls_health_055": [
+  "East Coast",
+  "Ocean",
+  "United States"
+ ],
+ "polls_health_056": [
+  "American flag",
+  "stripes",
+  "represent"
+ ],
+ "polls_health_057": [
+  "national",
+  "anthem",
+  "called"
+ ]
+}

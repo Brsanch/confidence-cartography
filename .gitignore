@@ -1,0 +1,28 @@
+__pycache__/
+*.pyc
+.cache/
+models/
+*.gguf
+*.bin
+*.pt
+*.safetensors
+.huggingface/
+/data/
+.DS_Store
+.env
+*.key
+credentials*.json
+venv/
+.venv/
+*.egg-info/
+.ipynb_checkpoints/
+# LaTeX build products (the PDF is tracked)
+paper/*.aux
+paper/*.log
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.xdv
+.pytest_cache/
+
+# Third-party survey PDFs (fetch with rerun/study6_sources/fetch.sh; do not commit)
+rerun/study6_sources/*.pdf

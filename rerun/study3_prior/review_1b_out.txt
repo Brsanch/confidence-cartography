@@ -1,0 +1,14 @@
+=== size 1b
+baseline (prereg): dL ~ dp + dT                      nq= 75 pairs=208 b=+1.615 p=0.0001 CI=[+1.08,+2.18] T=-1.002
++ prior alone (span after <eot>)                     nq= 75 pairs=208 b=+1.244 p=0.0001 CI=[+0.74,+1.75] T=-0.011 Pa=+0.741
++ prior alone, leading space                         nq= 75 pairs=208 b=+1.322 p=0.0001 CI=[+0.90,+1.76] T=-0.125 Pas=+0.731
++ prior 'The answer is {span}.'                      nq= 75 pairs=208 b=+0.982 p=0.0002 CI=[+0.52,+1.48] T=+0.034 Pans=+0.793
+PMI outcome dL - dPans ~ dp + dT                     nq= 75 pairs=208 b=+0.817 p=0.0024 CI=[+0.27,+1.34] T=+0.304
+PMI outcome dL - dPas ~ dp + dT                      nq= 75 pairs=208 b=+1.214 p=0.0001 CI=[+0.74,+1.69] T=+0.198
+prior-only outcome dPans ~ dp + dT                   nq= 75 pairs=208 b=+0.798 p=0.0074 CI=[+0.24,+1.44] T=-1.306
+prior-only outcome dPas ~ dp + dT                    nq= 75 pairs=208 b=+0.401 p=0.1901 CI=[-0.11,+0.98] T=-1.200
++ sim(span, correct span) [MiniLM]                   nq= 75 pairs=208 b=+1.660 p=0.0001 CI=[+1.00,+2.48] T=-1.003 sim=-1.276
++ sim sentence [MiniLM]                              nq= 75 pairs=208 b=+1.559 p=0.0001 CI=[+0.90,+2.38] T=-0.975 simS=+3.335
++ prior(answer) + sim span                           nq= 75 pairs=208 b=+0.878 p=0.0003 CI=[+0.40,+1.36] T=+0.048 Pans=+0.801 sim=+2.797
+sim-only outcome dsim ~ dp + dT                      nq= 75 pairs=208 b=+0.035 p=0.0004 CI=[+0.02,+0.06] T=-0.001
+PMI(answer) outcome + sim                            nq= 75 pairs=208 b=+0.684 p=0.0088 CI=[+0.12,+1.20] T=+0.309 sim=+3.807

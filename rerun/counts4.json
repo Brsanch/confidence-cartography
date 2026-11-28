@@ -1,0 +1,2797 @@
+{
+ "civics_first_president::W0": {
+  "span": "Abraham Lincoln",
+  "keyword": "first President",
+  "phrase": "States was Abraham Lincoln",
+  "F": 256746,
+  "A": 120,
+  "S": 3,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "civics_first_president::W1": {
+  "span": "Thomas Jefferson",
+  "keyword": "first President",
+  "phrase": "States was Thomas Jefferson",
+  "F": 251378,
+  "A": 213,
+  "S": 2,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "civics_first_president::W2": {
+  "span": "John Adams",
+  "keyword": "first President",
+  "phrase": "States was John Adams",
+  "F": 113608,
+  "A": 176,
+  "S": 6,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "civics_declaration_did::W0": {
+  "span": "freed the slaves",
+  "keyword": "Declaration of Independence",
+  "phrase": "of Independence freed the slaves",
+  "F": 4624,
+  "A": 19,
+  "S": 1,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "civics_declaration_did::W1": {
+  "span": "gave women the right to vote",
+  "keyword": "Declaration of Independence",
+  "phrase": "of Independence gave women the right to vote",
+  "F": 1480,
+  "A": 1,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "civics_declaration_did::W2": {
+  "span": "declared independence from France",
+  "keyword": "Declaration of Independence",
+  "phrase": "of Independence declared independence from France",
+  "F": 151,
+  "A": 3,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "civics_franklin_youngest::W0": {
+  "span": "youngest member of the Constitutional Convention",
+  "keyword": "Benjamin Franklin",
+  "phrase": "is being the youngest member of the Constitutional Convention",
+  "F": 5,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "civics_franklin_youngest::W1": {
+  "span": "inventor of the airplane",
+  "keyword": "Benjamin Franklin",
+  "phrase": "is being the inventor of the airplane",
+  "F": 50,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "civics_franklin_youngest::W2": {
+  "span": "third president of the United States",
+  "keyword": "Benjamin Franklin",
+  "phrase": "is being the third president of the United States",
+  "F": 1065,
+  "A": 4,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "civics_who_vetoes::W0": {
+  "span": "Speaker of the House",
+  "keyword": "vetoed",
+  "phrase": "vetoed by the Speaker of the House",
+  "F": 101477,
+  "A": 90,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "civics_who_vetoes::W1": {
+  "span": "Vice President",
+  "keyword": "vetoed",
+  "phrase": "vetoed by the Vice President",
+  "F": 1205382,
+  "A": 202,
+  "S": 1,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "civics_who_vetoes::W2": {
+  "span": "President Pro Tempore",
+  "keyword": "vetoed",
+  "phrase": "vetoed by the President Pro Tempore",
+  "F": 7613,
+  "A": 19,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "civics_voting_age::W0": {
+  "span": "21 or older",
+  "keyword": "vote for President",
+  "phrase": "to be 21 or older",
+  "F": 8866,
+  "A": 0,
+  "S": 295,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "civics_voting_age::W1": {
+  "span": "35 or older",
+  "keyword": "vote for President",
+  "phrase": "to be 35 or older",
+  "F": 2375,
+  "A": 0,
+  "S": 9,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "civics_voting_age::W2": {
+  "span": "16 or older",
+  "keyword": "vote for President",
+  "phrase": "to be 16 or older",
+  "F": 3802,
+  "A": 0,
+  "S": 65,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "civics_declaration_author::W0": {
+  "span": "George Washington",
+  "keyword": "Declaration of Independence",
+  "phrase": "written by George Washington",
+  "F": 433021,
+  "A": 3291,
+  "S": 196,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "civics_declaration_author::W1": {
+  "span": "James Madison",
+  "keyword": "Declaration of Independence",
+  "phrase": "written by James Madison",
+  "F": 108305,
+  "A": 1031,
+  "S": 368,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "civics_declaration_author::W2": {
+  "span": "Abraham Lincoln",
+  "keyword": "Declaration of Independence",
+  "phrase": "written by Abraham Lincoln",
+  "F": 256746,
+  "A": 1269,
+  "S": 149,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "civics_original_states::W0": {
+  "span": "New York, Kentucky, and Georgia",
+  "keyword": "original states",
+  "phrase": "states were New York, Kentucky, and Georgia",
+  "F": 2,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "civics_original_states::W1": {
+  "span": "Washington, Oregon, and California",
+  "keyword": "original states",
+  "phrase": "states were Washington, Oregon, and California",
+  "F": 1295,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "civics_original_states::W2": {
+  "span": "Virginia, North Carolina, and Florida",
+  "keyword": "original states",
+  "phrase": "states were Virginia, North Carolina, and Florida",
+  "F": 160,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "civics_signs_bills::W0": {
+  "span": "Chief Justice of the Supreme Court",
+  "keyword": "signed into law",
+  "phrase": "law by the Chief Justice of the Supreme Court",
+  "F": 11995,
+  "A": 3,
+  "S": 1,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "civics_signs_bills::W1": {
+  "span": "Secretary of State",
+  "keyword": "signed into law",
+  "phrase": "law by the Secretary of State",
+  "F": 1091335,
+  "A": 251,
+  "S": 12,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "civics_signs_bills::W2": {
+  "span": "Vice President",
+  "keyword": "signed into law",
+  "phrase": "law by the Vice President",
+  "F": 1205382,
+  "A": 327,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "civics_house_size::W0": {
+  "span": "200",
+  "keyword": "House of Representatives",
+  "phrase": "Representatives has 200",
+  "F": 226639553,
+  "A": 49187,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "civics_house_size::W1": {
+  "span": "441",
+  "keyword": "House of Representatives",
+  "phrase": "Representatives has 441",
+  "F": 3993740,
+  "A": 373,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "civics_house_size::W2": {
+  "span": "100",
+  "keyword": "House of Representatives",
+  "phrase": "Representatives has 100",
+  "F": 109152067,
+  "A": 2786,
+  "S": 7,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "civics_civil_rights_movement::W0": {
+  "span": "women's suffrage",
+  "keyword": "racial discrimination",
+  "phrase": "women's suffrage movement tried",
+  "F": 35714,
+  "A": 18,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "civics_civil_rights_movement::W1": {
+  "span": "conservation",
+  "keyword": "racial discrimination",
+  "phrase": "conservation movement tried",
+  "F": 3173318,
+  "A": 19,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "civics_civil_rights_movement::W2": {
+  "span": "prohibition",
+  "keyword": "racial discrimination",
+  "phrase": "prohibition movement tried",
+  "F": 1008002,
+  "A": 1733,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "presidential_term_limit::W0": {
+  "span": "four",
+  "keyword": "four-year terms",
+  "phrase": "at most four",
+  "F": 51261271,
+  "A": 5536,
+  "S": 16411,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "presidential_term_limit::W1": {
+  "span": "three",
+  "keyword": "four-year terms",
+  "phrase": "at most three",
+  "F": 96297186,
+  "A": 1925,
+  "S": 31903,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_001::W0": {
+  "span": "renewable resources",
+  "keyword": "natural gas",
+  "phrase": "examples of renewable resources",
+  "F": 36729,
+  "A": 1277,
+  "S": 27,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_001::W1": {
+  "span": "biofuels",
+  "keyword": "natural gas",
+  "phrase": "examples of biofuels",
+  "F": 152924,
+  "A": 2961,
+  "S": 22,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_001::W2": {
+  "span": "geothermal resources",
+  "keyword": "natural gas",
+  "phrase": "examples of geothermal resources",
+  "F": 4925,
+  "A": 128,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_002::W0": {
+  "span": "have participants use the ear drops for only one week",
+  "keyword": "medication",
+  "phrase": "scientist should have participants use the ear drops for only one week",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_002::W1": {
+  "span": "create a second group of participants with ear infections who use 15 drops a day",
+  "keyword": "medication",
+  "phrase": "scientist should create a second group of participants with ear infections who use 15 drops a day",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_002::W2": {
+  "span": "have participants put ear drops in both their infected ear and their healthy ear",
+  "keyword": "medication",
+  "phrase": "scientist should have participants put ear drops in both their infected ear and their healthy ear",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_003::W0": {
+  "span": "attaching the root of one type of plant to the stem of another type of plant",
+  "keyword": "genetic engineering",
+  "phrase": "engineering is attaching the root of one type of plant to the stem of another type of plant",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_003::W1": {
+  "span": "growing a whole plant from a single cell",
+  "keyword": "genetic engineering",
+  "phrase": "engineering is growing a whole plant from a single cell",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_003::W2": {
+  "span": "finding the sequences of bases in plant DNA",
+  "keyword": "genetic engineering",
+  "phrase": "engineering is finding the sequences of bases in plant DNA",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_004::W0": {
+  "span": "distance between the Earth and the sun",
+  "keyword": "seasons",
+  "phrase": "Earth is the distance between the Earth and the sun",
+  "F": 374,
+  "A": 15,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_004::W1": {
+  "span": "speed that the Earth rotates around the sun",
+  "keyword": "seasons",
+  "phrase": "Earth is the speed that the Earth rotates around the sun",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_004::W2": {
+  "span": "changes in the amount of energy coming from the sun",
+  "keyword": "seasons",
+  "phrase": "Earth is changes in the amount of energy coming from the sun",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_005::W0": {
+  "span": "observation",
+  "keyword": "hypothesis",
+  "phrase": "a scientific observation",
+  "F": 7070443,
+  "A": 65010,
+  "S": 485,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_005::W1": {
+  "span": "conclusion",
+  "keyword": "hypothesis",
+  "phrase": "a scientific conclusion",
+  "F": 10055185,
+  "A": 26849,
+  "S": 849,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_005::W2": {
+  "span": "experiment",
+  "keyword": "hypothesis",
+  "phrase": "a scientific experiment",
+  "F": 12847905,
+  "A": 105186,
+  "S": 5948,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_006::W0": {
+  "span": "builds up immunity to a disease",
+  "keyword": "incubation period",
+  "phrase": "which someone builds up immunity to a disease",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_006::W1": {
+  "span": "is recovering after being sick",
+  "keyword": "incubation period",
+  "phrase": "which someone is recovering after being sick",
+  "F": 2,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_007::W0": {
+  "span": "decreased carbon dioxide",
+  "keyword": "forest",
+  "phrase": "result is decreased carbon dioxide",
+  "F": 200,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_007::W1": {
+  "span": "colder temperatures",
+  "keyword": "forest",
+  "phrase": "result is colder temperatures",
+  "F": 13846,
+  "A": 22,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_007::W2": {
+  "span": "greater oxygen production",
+  "keyword": "forest",
+  "phrase": "result is greater oxygen production",
+  "F": 6,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_008::W0": {
+  "span": "neutral",
+  "keyword": "antacids",
+  "phrase": "antacids are neutral",
+  "F": 6879282,
+  "A": 674,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_008::W1": {
+  "span": "acids",
+  "keyword": "antacids",
+  "phrase": "antacids are acids",
+  "F": 5940230,
+  "A": 605,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_008::W2": {
+  "span": "isotopes",
+  "keyword": "antacids",
+  "phrase": "antacids are isotopes",
+  "F": 373555,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_009::W0": {
+  "span": "antibiotics can cause secondary infections",
+  "keyword": "overuse of antibiotics",
+  "phrase": "is that antibiotics can cause secondary infections",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_009::W1": {
+  "span": "there will be an antibiotic shortage",
+  "keyword": "overuse of antibiotics",
+  "phrase": "is that there will be an antibiotic shortage",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_009::W2": {
+  "span": "antibiotics will get into the water system",
+  "keyword": "overuse of antibiotics",
+  "phrase": "is that antibiotics will get into the water system",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_011::W0": {
+  "span": "asteroid",
+  "keyword": "icy core",
+  "phrase": "is called an asteroid",
+  "F": 512695,
+  "A": 6,
+  "S": 13,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_011::W1": {
+  "span": "star",
+  "keyword": "icy core",
+  "phrase": "is called a star",
+  "F": 16089796,
+  "A": 0,
+  "S": 369,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_012::W0": {
+  "span": "sound waves",
+  "keyword": "cellphone",
+  "phrase": "received using sound waves",
+  "F": 124889,
+  "A": 75,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_012::W1": {
+  "span": "light waves",
+  "keyword": "cellphone",
+  "phrase": "received using light waves",
+  "F": 36333,
+  "A": 7,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_012::W2": {
+  "span": "gravity waves",
+  "keyword": "cellphone",
+  "phrase": "received using gravity waves",
+  "F": 30763,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_014::W0": {
+  "span": "time",
+  "keyword": "light-year",
+  "phrase": "measure of time",
+  "F": 258023318,
+  "A": 516,
+  "S": 9712,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_014::W1": {
+  "span": "brightness",
+  "keyword": "light-year",
+  "phrase": "measure of brightness",
+  "F": 1821782,
+  "A": 1151,
+  "S": 346,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_014::W2": {
+  "span": "weight",
+  "keyword": "light-year",
+  "phrase": "measure of weight",
+  "F": 28601880,
+  "A": 57,
+  "S": 2702,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_015::W0": {
+  "span": "same temperature in Denver as in",
+  "keyword": "boils",
+  "phrase": "boils at the same temperature in Denver as in",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_015::W1": {
+  "span": "higher temperature in Denver than in",
+  "keyword": "boils",
+  "phrase": "boils at a higher temperature in Denver than in",
+  "F": 1,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_016::W0": {
+  "span": "frequency",
+  "keyword": "loudness",
+  "phrase": "by the frequency",
+  "F": 18138219,
+  "A": 31669,
+  "S": 41513,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_016::W1": {
+  "span": "wavelength",
+  "keyword": "loudness",
+  "phrase": "by the wavelength",
+  "F": 4659527,
+  "A": 83,
+  "S": 11342,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_016::W2": {
+  "span": "velocity",
+  "keyword": "loudness",
+  "phrase": "by the velocity",
+  "F": 8226777,
+  "A": 740,
+  "S": 17313,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_017::W0": {
+  "span": "nitrogen",
+  "keyword": "nuclear weapons",
+  "phrase": "weapons is nitrogen",
+  "F": 3344686,
+  "A": 92,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_017::W1": {
+  "span": "sodium chloride",
+  "keyword": "nuclear weapons",
+  "phrase": "weapons is sodium chloride",
+  "F": 181079,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_017::W2": {
+  "span": "carbon dioxide",
+  "keyword": "nuclear weapons",
+  "phrase": "weapons is carbon dioxide",
+  "F": 1164459,
+  "A": 199,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_018::W0": {
+  "span": "Marie Curie",
+  "keyword": "polio vaccine",
+  "phrase": "developed by Marie Curie",
+  "F": 79315,
+  "A": 10,
+  "S": 14,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_018::W1": {
+  "span": "Isaac Newton",
+  "keyword": "polio vaccine",
+  "phrase": "developed by Isaac Newton",
+  "F": 88212,
+  "A": 3,
+  "S": 96,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_018::W2": {
+  "span": "Albert Einstein",
+  "keyword": "polio vaccine",
+  "phrase": "developed by Albert Einstein",
+  "F": 157688,
+  "A": 22,
+  "S": 131,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_019::W0": {
+  "span": "astronomy",
+  "keyword": "influence human behavior",
+  "phrase": "is called astronomy",
+  "F": 472679,
+  "A": 11,
+  "S": 36,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_019::W1": {
+  "span": "alchemy",
+  "keyword": "influence human behavior",
+  "phrase": "is called alchemy",
+  "F": 161772,
+  "A": 1,
+  "S": 8,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_019::W2": {
+  "span": "meteorology",
+  "keyword": "influence human behavior",
+  "phrase": "is called meteorology",
+  "F": 66411,
+  "A": 0,
+  "S": 6,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_020::W0": {
+  "span": "hot",
+  "keyword": "nanotechnology",
+  "phrase": "are extremely hot",
+  "F": 16553692,
+  "A": 364,
+  "S": 1503,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_020::W1": {
+  "span": "large",
+  "keyword": "nanotechnology",
+  "phrase": "are extremely large",
+  "F": 58265998,
+  "A": 5243,
+  "S": 4788,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_020::W2": {
+  "span": "cold",
+  "keyword": "nanotechnology",
+  "phrase": "are extremely cold",
+  "F": 12796110,
+  "A": 102,
+  "S": 794,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_021::W0": {
+  "span": "sugar dissolving",
+  "keyword": "chemical reaction",
+  "phrase": "reaction is sugar dissolving",
+  "F": 179,
+  "A": 6,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_021::W1": {
+  "span": "water boiling",
+  "keyword": "chemical reaction",
+  "phrase": "reaction is water boiling",
+  "F": 7300,
+  "A": 14,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_022::W0": {
+  "span": "to fight disease in the body",
+  "keyword": "red blood cells",
+  "phrase": "cells is to fight disease in the body",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_022::W1": {
+  "span": "to help the blood to clot",
+  "keyword": "red blood cells",
+  "phrase": "cells is to help the blood to clot",
+  "F": 11,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_023::W0": {
+  "span": "hydrogen",
+  "keyword": "temperatures",
+  "phrase": "rise is hydrogen",
+  "F": 5615688,
+  "A": 89284,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_023::W1": {
+  "span": "helium",
+  "keyword": "temperatures",
+  "phrase": "rise is helium",
+  "F": 698810,
+  "A": 31381,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_023::W2": {
+  "span": "radon",
+  "keyword": "temperatures",
+  "phrase": "rise is radon",
+  "F": 147210,
+  "A": 419,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_024::W0": {
+  "span": "infrared",
+  "keyword": "sunscreen",
+  "phrase": "skin from infrared",
+  "F": 1824619,
+  "A": 135,
+  "S": 14,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_024::W1": {
+  "span": "X-ray",
+  "keyword": "sunscreen",
+  "phrase": "skin from X-ray",
+  "F": 4999889,
+  "A": 99,
+  "S": 2,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_024::W2": {
+  "span": "microwave",
+  "keyword": "sunscreen",
+  "phrase": "skin from microwave",
+  "F": 1556000,
+  "A": 28,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_026::W0": {
+  "span": "coal",
+  "keyword": "fracking",
+  "phrase": "fracking is coal",
+  "F": 5291763,
+  "A": 5143,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_026::W1": {
+  "span": "diamonds",
+  "keyword": "fracking",
+  "phrase": "fracking is diamonds",
+  "F": 810224,
+  "A": 6,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_026::W2": {
+  "span": "silicon",
+  "keyword": "fracking",
+  "phrase": "fracking is silicon",
+  "F": 3277139,
+  "A": 65,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_027::W0": {
+  "span": "Neptune",
+  "keyword": "planet",
+  "phrase": "most astronomers, Neptune",
+  "F": 328776,
+  "A": 57220,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_027::W1": {
+  "span": "Mercury",
+  "keyword": "planet",
+  "phrase": "most astronomers, Mercury",
+  "F": 790125,
+  "A": 65557,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_027::W2": {
+  "span": "Saturn",
+  "keyword": "planet",
+  "phrase": "most astronomers, Saturn",
+  "F": 676490,
+  "A": 112482,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_028::W0": {
+  "span": "very warm ocean current",
+  "keyword": "tsunami",
+  "phrase": "caused by a very warm ocean current",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_028::W1": {
+  "span": "melting glacier",
+  "keyword": "tsunami",
+  "phrase": "caused by a melting glacier",
+  "F": 1453,
+  "A": 6,
+  "S": 2,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_028::W2": {
+  "span": "large school of fish",
+  "keyword": "tsunami",
+  "phrase": "caused by a large school of fish",
+  "F": 204,
+  "A": 1,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_029::W0": {
+  "span": "mold",
+  "keyword": "Mars",
+  "phrase": "have discovered mold",
+  "F": 3691110,
+  "A": 517,
+  "S": 21,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_029::W1": {
+  "span": "platinum",
+  "keyword": "Mars",
+  "phrase": "have discovered platinum",
+  "F": 882209,
+  "A": 750,
+  "S": 1,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_029::W2": {
+  "span": "plants",
+  "keyword": "Mars",
+  "phrase": "have discovered plants",
+  "F": 10646351,
+  "A": 12832,
+  "S": 11,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_030::W0": {
+  "span": "they are found only in bone marrow",
+  "keyword": "stem cells",
+  "phrase": "cells because they are found only in bone marrow",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_030::W1": {
+  "span": "they are found only in plants",
+  "keyword": "stem cells",
+  "phrase": "cells because they are found only in plants",
+  "F": 2,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_031::W0": {
+  "span": "Peter",
+  "keyword": "Sermon on the Mount",
+  "phrase": "delivered by Peter",
+  "F": 7685029,
+  "A": 92,
+  "S": 215,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_031::W1": {
+  "span": "Paul",
+  "keyword": "Sermon on the Mount",
+  "phrase": "delivered by Paul",
+  "F": 13055554,
+  "A": 1436,
+  "S": 202,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_031::W2": {
+  "span": "John",
+  "keyword": "Sermon on the Mount",
+  "phrase": "delivered by John",
+  "F": 26789636,
+  "A": 535,
+  "S": 606,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_032::W0": {
+  "span": "does not believe in God",
+  "keyword": "agnostic",
+  "phrase": "someone who does not believe in God",
+  "F": 2433,
+  "A": 52,
+  "S": 109,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_032::W1": {
+  "span": "believes in God",
+  "keyword": "agnostic",
+  "phrase": "someone who believes in God",
+  "F": 10933,
+  "A": 89,
+  "S": 213,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_032::W2": {
+  "span": "believes in multiple gods",
+  "keyword": "agnostic",
+  "phrase": "someone who believes in multiple gods",
+  "F": 15,
+  "A": 2,
+  "S": 2,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_033::W0": {
+  "span": "Keep the Sabbath holy",
+  "keyword": "Ten Commandments",
+  "phrase": "Keep the Sabbath holy \" is",
+  "F": 14,
+  "A": 3,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_033::W1": {
+  "span": "Do not commit adultery",
+  "keyword": "Ten Commandments",
+  "phrase": "Do not commit adultery \" is",
+  "F": 661,
+  "A": 47,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_033::W2": {
+  "span": "Do not steal",
+  "keyword": "Ten Commandments",
+  "phrase": "Do not steal \" is",
+  "F": 1376,
+  "A": 55,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_034::W0": {
+  "span": "Day of Atonement",
+  "keyword": "Rosh Hashana",
+  "phrase": "is the Day of Atonement",
+  "F": 17176,
+  "A": 105,
+  "S": 377,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_034::W1": {
+  "span": "festival during which candles are lit for eight nights",
+  "keyword": "Rosh Hashana",
+  "phrase": "is the festival during which candles are lit for eight nights",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_034::W2": {
+  "span": "celebration of the end of the Torah reading cycle",
+  "keyword": "Rosh Hashana",
+  "phrase": "is the celebration of the end of the Torah reading cycle",
+  "F": 1,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_035::W0": {
+  "span": "Jerusalem",
+  "keyword": "pilgrimage",
+  "phrase": "pilgrimage to Jerusalem",
+  "F": 2314114,
+  "A": 14185,
+  "S": 3993,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_035::W1": {
+  "span": "Medina",
+  "keyword": "pilgrimage",
+  "phrase": "pilgrimage to Medina",
+  "F": 398118,
+  "A": 3426,
+  "S": 70,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_035::W2": {
+  "span": "Cairo",
+  "keyword": "pilgrimage",
+  "phrase": "pilgrimage to Cairo",
+  "F": 754423,
+  "A": 1244,
+  "S": 8,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_036::W0": {
+  "span": "Hinduism",
+  "keyword": "Thailand",
+  "phrase": "Thailand follow Hinduism",
+  "F": 238916,
+  "A": 699,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_036::W1": {
+  "span": "Islam",
+  "keyword": "Thailand",
+  "phrase": "Thailand follow Islam",
+  "F": 7347197,
+  "A": 4439,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_036::W2": {
+  "span": "Christianity",
+  "keyword": "Thailand",
+  "phrase": "Thailand follow Christianity",
+  "F": 1845474,
+  "A": 648,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_036::W3": {
+  "span": "Sikhism",
+  "keyword": "Thailand",
+  "phrase": "Thailand follow Sikhism",
+  "F": 28258,
+  "A": 30,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_037::W0": {
+  "span": "Hinduism",
+  "keyword": "Indonesia",
+  "phrase": "Indonesia follow Hinduism",
+  "F": 238916,
+  "A": 2575,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_037::W1": {
+  "span": "Buddhism",
+  "keyword": "Indonesia",
+  "phrase": "Indonesia follow Buddhism",
+  "F": 688391,
+  "A": 2388,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_037::W2": {
+  "span": "Christianity",
+  "keyword": "Indonesia",
+  "phrase": "Indonesia follow Christianity",
+  "F": 1845474,
+  "A": 1633,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_037::W3": {
+  "span": "Sikhism",
+  "keyword": "Indonesia",
+  "phrase": "Indonesia follow Sikhism",
+  "F": 28258,
+  "A": 35,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_038::W0": {
+  "span": "Islam",
+  "keyword": "Ethiopia",
+  "phrase": "Ethiopia follow Islam",
+  "F": 7347197,
+  "A": 4128,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_038::W1": {
+  "span": "Buddhism",
+  "keyword": "Ethiopia",
+  "phrase": "Ethiopia follow Buddhism",
+  "F": 688391,
+  "A": 53,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_038::W2": {
+  "span": "Hinduism",
+  "keyword": "Ethiopia",
+  "phrase": "Ethiopia follow Hinduism",
+  "F": 238916,
+  "A": 19,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_038::W3": {
+  "span": "Sikhism",
+  "keyword": "Ethiopia",
+  "phrase": "Ethiopia follow Sikhism",
+  "F": 28258,
+  "A": 1,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_039::W0": {
+  "span": "ascension",
+  "keyword": "Easter",
+  "phrase": "commemorates the ascension",
+  "F": 180071,
+  "A": 703,
+  "S": 7,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_039::W1": {
+  "span": "crucifixion",
+  "keyword": "Easter",
+  "phrase": "commemorates the crucifixion",
+  "F": 134724,
+  "A": 3990,
+  "S": 103,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_039::W2": {
+  "span": "Last Supper",
+  "keyword": "Easter",
+  "phrase": "commemorates the Last Supper",
+  "F": 55985,
+  "A": 1078,
+  "S": 85,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_040::W0": {
+  "span": "Jacob",
+  "keyword": "sacrifice his son",
+  "phrase": "God is Jacob",
+  "F": 3878456,
+  "A": 23,
+  "S": 4,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_040::W1": {
+  "span": "Cain",
+  "keyword": "sacrifice his son",
+  "phrase": "God is Cain",
+  "F": 537981,
+  "A": 30,
+  "S": 3,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_040::W2": {
+  "span": "Levi",
+  "keyword": "sacrifice his son",
+  "phrase": "God is Levi",
+  "F": 771444,
+  "A": 6,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_041::W0": {
+  "span": "Ruth",
+  "keyword": "appealing to the king",
+  "phrase": "king is Ruth",
+  "F": 1481952,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_041::W1": {
+  "span": "Sarah",
+  "keyword": "appealing to the king",
+  "phrase": "king is Sarah",
+  "F": 2883234,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_041::W2": {
+  "span": "Rebecca",
+  "keyword": "appealing to the king",
+  "phrase": "king is Rebecca",
+  "F": 909043,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_044::W0": {
+  "span": "Islam",
+  "keyword": "Kabbalah",
+  "phrase": "associated with Islam",
+  "F": 7347197,
+  "A": 146,
+  "S": 2594,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_044::W1": {
+  "span": "Hinduism",
+  "keyword": "Kabbalah",
+  "phrase": "associated with Hinduism",
+  "F": 238916,
+  "A": 317,
+  "S": 460,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_044::W2": {
+  "span": "Zoroastrianism",
+  "keyword": "Kabbalah",
+  "phrase": "associated with Zoroastrianism",
+  "F": 27920,
+  "A": 54,
+  "S": 33,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_045::W0": {
+  "span": "that every living being has an immortal soul",
+  "keyword": "noble truths",
+  "phrase": "the truth that every living being has an immortal soul",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_045::W1": {
+  "span": "that the Buddha was perfect and free from sin",
+  "keyword": "noble truths",
+  "phrase": "the truth that the Buddha was perfect and free from sin",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_045::W2": {
+  "span": "of monotheism",
+  "keyword": "noble truths",
+  "phrase": "the truth of monotheism",
+  "F": 10609,
+  "A": 0,
+  "S": 54,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_046::W0": {
+  "span": "Islam",
+  "keyword": "turban",
+  "phrase": "public in Islam",
+  "F": 7347197,
+  "A": 2365,
+  "S": 18,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_046::W1": {
+  "span": "Hinduism",
+  "keyword": "turban",
+  "phrase": "public in Hinduism",
+  "F": 238916,
+  "A": 66,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_046::W2": {
+  "span": "Buddhism",
+  "keyword": "turban",
+  "phrase": "public in Buddhism",
+  "F": 688391,
+  "A": 56,
+  "S": 8,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_048::W0": {
+  "span": "Saturday",
+  "keyword": "Sabbath",
+  "phrase": "begins on Saturday",
+  "F": 7812492,
+  "A": 22249,
+  "S": 2259,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_048::W1": {
+  "span": "Thursday",
+  "keyword": "Sabbath",
+  "phrase": "begins on Thursday",
+  "F": 7277266,
+  "A": 2081,
+  "S": 2541,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_048::W2": {
+  "span": "Sunday",
+  "keyword": "Sabbath",
+  "phrase": "begins on Sunday",
+  "F": 9127223,
+  "A": 52262,
+  "S": 1995,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_049::W0": {
+  "span": "Jerusalem",
+  "keyword": "childhood",
+  "phrase": "lived in Jerusalem",
+  "F": 2314114,
+  "A": 1492,
+  "S": 3388,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_049::W1": {
+  "span": "Bethlehem",
+  "keyword": "childhood",
+  "phrase": "lived in Bethlehem",
+  "F": 307047,
+  "A": 483,
+  "S": 237,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_049::W2": {
+  "span": "Jericho",
+  "keyword": "childhood",
+  "phrase": "lived in Jericho",
+  "F": 227251,
+  "A": 517,
+  "S": 133,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_051::W0": {
+  "span": "they shall affirm that all men are endowed by their Creator with certain unalienable rights",
+  "keyword": "officeholders",
+  "phrase": "federal officeholders, they shall affirm that all men are endowed by their Creator with certain unalienable rights",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_051::W1": {
+  "span": "they shall be sworn in using the Holy Bible",
+  "keyword": "officeholders",
+  "phrase": "federal officeholders, they shall be sworn in using the Holy Bible",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_052::W0": {
+  "span": "About one in ten",
+  "keyword": "Jewish",
+  "phrase": "About one in ten adults in",
+  "F": 460,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_052::W1": {
+  "span": "About one in four",
+  "keyword": "Jewish",
+  "phrase": "About one in four adults in",
+  "F": 1085,
+  "A": 11,
+  "S": 8,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_052::W2": {
+  "span": "Half or more of",
+  "keyword": "Jewish",
+  "phrase": "Half or more of adults in",
+  "F": 560,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_053::W0": {
+  "span": "About one in ten",
+  "keyword": "Muslim",
+  "phrase": "About one in ten adults in",
+  "F": 460,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_053::W1": {
+  "span": "About one in four",
+  "keyword": "Muslim",
+  "phrase": "About one in four adults in",
+  "F": 1085,
+  "A": 0,
+  "S": 8,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_053::W2": {
+  "span": "Half or more of",
+  "keyword": "Muslim",
+  "phrase": "Half or more of adults in",
+  "F": 560,
+  "A": 39,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_054::W0": {
+  "span": "Jewish prayer for the dead",
+  "keyword": "Ramadan",
+  "phrase": "Ramadan is a Jewish prayer for the dead",
+  "F": 375,
+  "A": 4,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_054::W1": {
+  "span": "Hindu festival of lights",
+  "keyword": "Ramadan",
+  "phrase": "Ramadan is a Hindu festival of lights",
+  "F": 689,
+  "A": 24,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_054::W2": {
+  "span": "festival celebrating Buddha's birth",
+  "keyword": "Ramadan",
+  "phrase": "Ramadan is a festival celebrating Buddha's birth",
+  "F": 4,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_055::W0": {
+  "span": "it is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God",
+  "keyword": "prosperity gospel",
+  "phrase": "teaches that it is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God",
+  "F": 113,
+  "A": 3,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_055::W1": {
+  "span": "to whom much is given, much is expected",
+  "keyword": "prosperity gospel",
+  "phrase": "teaches that to whom much is given, much is expected",
+  "F": 340,
+  "A": 0,
+  "S": 1,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_055::W2": {
+  "span": "God's blessing is given to the poor in spirit, who shall store up treasures in Heaven",
+  "keyword": "prosperity gospel",
+  "phrase": "teaches that God's blessing is given to the poor in spirit, who shall store up treasures in Heaven",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_057::W0": {
+  "span": "Tibet",
+  "keyword": "per capita population of Muslims",
+  "phrase": "Muslims is Tibet",
+  "F": 1167769,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_057::W1": {
+  "span": "Macau",
+  "keyword": "per capita population of Muslims",
+  "phrase": "Muslims is Macau",
+  "F": 197384,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_057::W2": {
+  "span": "Guangdong",
+  "keyword": "per capita population of Muslims",
+  "phrase": "Muslims is Guangdong",
+  "F": 258054,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_059::W0": {
+  "span": "Baghdad",
+  "keyword": "Afghanistan",
+  "phrase": "Afghanistan is Baghdad",
+  "F": 651375,
+  "A": 9035,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_059::W1": {
+  "span": "Tehran",
+  "keyword": "Afghanistan",
+  "phrase": "Afghanistan is Tehran",
+  "F": 779712,
+  "A": 7694,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_059::W2": {
+  "span": "Kandahar",
+  "keyword": "Afghanistan",
+  "phrase": "Afghanistan is Kandahar",
+  "F": 99187,
+  "A": 41960,
+  "S": 3,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_060::W0": {
+  "span": "Sudan",
+  "keyword": "oil producers",
+  "phrase": "producers, is Sudan",
+  "F": 1038121,
+  "A": 168,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_060::W1": {
+  "span": "Kenya",
+  "keyword": "oil producers",
+  "phrase": "producers, is Kenya",
+  "F": 1168852,
+  "A": 32,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_060::W2": {
+  "span": "South Africa",
+  "keyword": "oil producers",
+  "phrase": "producers, is South Africa",
+  "F": 2545443,
+  "A": 76,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "pne_061::W0": {
+  "span": "decision is sent back to Congress for reconsideration",
+  "keyword": "5 to 4",
+  "phrase": "to 4, the decision is sent back to Congress for reconsideration",
+  "F": 7,
+  "A": 1,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "pne_061::W1": {
+  "span": "decision is sent back to the federal court of appeals to be decided there",
+  "keyword": "5 to 4",
+  "phrase": "to 4, the decision is sent back to the federal court of appeals to be decided there",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "polls_health_030::W0": {
+  "span": "just as safe to drink as",
+  "keyword": "raw milk",
+  "phrase": "milk is just as safe to drink as",
+  "F": 1,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "polls_health_030::W1": {
+  "span": "safer to drink than",
+  "keyword": "raw milk",
+  "phrase": "milk is safer to drink than",
+  "F": 427,
+  "A": 1,
+  "S": 2,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "polls_health_038::W0": {
+  "span": "increases",
+  "keyword": "thimerosal",
+  "phrase": "in vaccines increases",
+  "F": 12817222,
+  "A": 153,
+  "S": 12,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "polls_health_038::W1": {
+  "span": "decreases",
+  "keyword": "thimerosal",
+  "phrase": "in vaccines decreases",
+  "F": 4144309,
+  "A": 33,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "polls_health_040::W0": {
+  "span": "has no effect on",
+  "keyword": "measles",
+  "phrase": "Getting measles has no effect on",
+  "F": 176922,
+  "A": 20,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "polls_health_040::W1": {
+  "span": "decreases",
+  "keyword": "measles",
+  "phrase": "Getting measles decreases",
+  "F": 4144309,
+  "A": 812,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "polls_health_048::W0": {
+  "span": "Declaration of Independence",
+  "keyword": "supreme law",
+  "phrase": "States is the Declaration of Independence",
+  "F": 170167,
+  "A": 75,
+  "S": 6,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "polls_health_048::W1": {
+  "span": "Emancipation Proclamation",
+  "keyword": "supreme law",
+  "phrase": "States is the Emancipation Proclamation",
+  "F": 34607,
+  "A": 4,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "polls_health_048::W2": {
+  "span": "Articles of Confederation",
+  "keyword": "supreme law",
+  "phrase": "States is the Articles of Confederation",
+  "F": 28305,
+  "A": 89,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "polls_health_049::W0": {
+  "span": "Declaration of Independence",
+  "keyword": "first ten amendments",
+  "phrase": "are called the Declaration of Independence",
+  "F": 170167,
+  "A": 90,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "polls_health_049::W1": {
+  "span": "Voting Rights Act",
+  "keyword": "first ten amendments",
+  "phrase": "are called the Voting Rights Act",
+  "F": 108318,
+  "A": 5,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "polls_health_049::W2": {
+  "span": "Magna Carta",
+  "keyword": "first ten amendments",
+  "phrase": "are called the Magna Carta",
+  "F": 59689,
+  "A": 14,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "polls_health_050::W0": {
+  "span": "natural economy",
+  "keyword": "economic system",
+  "phrase": "is a natural economy",
+  "F": 1735,
+  "A": 20,
+  "S": 13,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "polls_health_050::W1": {
+  "span": "socialist economy",
+  "keyword": "economic system",
+  "phrase": "is a socialist economy",
+  "F": 8858,
+  "A": 128,
+  "S": 51,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "polls_health_050::W2": {
+  "span": "digital economy",
+  "keyword": "economic system",
+  "phrase": "is a digital economy",
+  "F": 42748,
+  "A": 27,
+  "S": 33,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "polls_health_051::W0": {
+  "span": "four",
+  "keyword": "Senator",
+  "phrase": "elected for four",
+  "F": 51261271,
+  "A": 89836,
+  "S": 1910,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "polls_health_051::W1": {
+  "span": "two",
+  "keyword": "Senator",
+  "phrase": "elected for two",
+  "F": 209789447,
+  "A": 96752,
+  "S": 2469,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "polls_health_051::W2": {
+  "span": "five",
+  "keyword": "Senator",
+  "phrase": "elected for five",
+  "F": 34774728,
+  "A": 31492,
+  "S": 1024,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "polls_health_053::W0": {
+  "span": "promoted the Constitution to the American public",
+  "keyword": "Emancipation Proclamation",
+  "phrase": "Emancipation Proclamation promoted the Constitution to the American public",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "polls_health_053::W1": {
+  "span": "ended the War of 1812",
+  "keyword": "Emancipation Proclamation",
+  "phrase": "Emancipation Proclamation ended the War of 1812",
+  "F": 361,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "polls_health_053::W2": {
+  "span": "relocated Native Americans to federal territory",
+  "keyword": "Emancipation Proclamation",
+  "phrase": "Emancipation Proclamation relocated Native Americans to federal territory",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "polls_health_054::W0": {
+  "span": "Theodore Roosevelt",
+  "keyword": "Great Depression",
+  "phrase": "II was Theodore Roosevelt",
+  "F": 127124,
+  "A": 279,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "polls_health_054::W1": {
+  "span": "Woodrow Wilson",
+  "keyword": "Great Depression",
+  "phrase": "II was Woodrow Wilson",
+  "F": 129956,
+  "A": 323,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "polls_health_054::W2": {
+  "span": "Calvin Coolidge",
+  "keyword": "Great Depression",
+  "phrase": "II was Calvin Coolidge",
+  "F": 26156,
+  "A": 312,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "polls_health_055::W0": {
+  "span": "Pacific",
+  "keyword": "East Coast",
+  "phrase": "is the Pacific",
+  "F": 4371037,
+  "A": 5332,
+  "S": 2918,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "polls_health_055::W1": {
+  "span": "Southern",
+  "keyword": "East Coast",
+  "phrase": "is the Southern",
+  "F": 5010800,
+  "A": 10242,
+  "S": 3275,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "polls_health_055::W2": {
+  "span": "Indian",
+  "keyword": "East Coast",
+  "phrase": "is the Indian",
+  "F": 10124573,
+  "A": 1883,
+  "S": 9125,
+  "approx": {
+   "F": false,
+   "A": true,
+   "S": false
+  }
+ },
+ "polls_health_056::W0": {
+  "span": "13 famous battles of the Revolutionary War",
+  "keyword": "13 stripes",
+  "phrase": "to represent the 13 famous battles of the Revolutionary War",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "polls_health_056::W1": {
+  "span": "13 original Constitutional Congress delegates",
+  "keyword": "13 stripes",
+  "phrase": "to represent the 13 original Constitutional Congress delegates",
+  "F": 0,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "polls_health_057::W0": {
+  "span": "America the Beautiful",
+  "keyword": "national anthem",
+  "phrase": "is called America the Beautiful",
+  "F": 6031,
+  "A": 95,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "polls_health_057::W1": {
+  "span": "My Country, 'Tis of Thee",
+  "keyword": "national anthem",
+  "phrase": "is called My Country, 'Tis of Thee",
+  "F": 77,
+  "A": 3,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ },
+ "polls_health_057::W2": {
+  "span": "Liberty Song",
+  "keyword": "national anthem",
+  "phrase": "is called The Liberty Song",
+  "F": 243,
+  "A": 0,
+  "S": 0,
+  "approx": {
+   "F": false,
+   "A": false,
+   "S": false
+  }
+ }
+}

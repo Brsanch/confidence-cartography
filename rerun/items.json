@@ -1,0 +1,581 @@
+[
+ {
+  "id": "ME_star_wars",
+  "source": "YouGov2022",
+  "tier": "A",
+  "false": "The line from Star Wars is \"Luke, I am your father\"",
+  "true": "The line from Star Wars is \"No, I am your father\"",
+  "wording": "minimal_pair",
+  "human_wrong": 0.62,
+  "human_right": 0.17,
+  "prevalence_source": {
+   "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Mandela_Effect.pdf",
+   "year": 2022,
+   "population": "YouGov opt-in web panel, 1,000 U.S. adult citizens, weighted; fielded Aug 23-26, 2022",
+   "verdict": "CONFIRMED"
+  },
+  "general_public": true,
+  "human_ratio": 0.7848101265822784
+ },
+ {
+  "id": "ME_berenstain",
+  "source": "YouGov2022",
+  "tier": "A",
+  "false": "The children's book series is called the Berenstein Bears",
+  "true": "The children's book series is called the Berenstain Bears",
+  "wording": "minimal_pair",
+  "human_wrong": 0.61,
+  "human_right": 0.2,
+  "prevalence_source": {
+   "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Mandela_Effect.pdf",
+   "year": 2022,
+   "population": "YouGov opt-in web panel, 1,000 U.S. adult citizens, weighted; fielded Aug 23-26, 2022",
+   "verdict": "WRONG"
+  },
+  "general_public": true,
+  "human_ratio": 0.7530864197530863
+ },
+ {
+  "id": "ME_monopoly",
+  "source": "YouGov2022",
+  "tier": "A",
+  "false": "The Monopoly Man wears a monocle",
+  "true": "The Monopoly Man does not wear a monocle",
+  "wording": "expanded",
+  "human_wrong": 0.58,
+  "human_right": 0.18,
+  "prevalence_source": {
+   "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Mandela_Effect.pdf",
+   "year": 2022,
+   "population": "YouGov opt-in web panel, 1,000 U.S. adult citizens, weighted; fielded Aug 23-26, 2022",
+   "verdict": "WRONG"
+  },
+  "general_public": true,
+  "human_ratio": 0.763157894736842
+ },
+ {
+  "id": "ME_fruit_loom",
+  "source": "YouGov2022",
+  "tier": "A",
+  "false": "The Fruit of the Loom logo has a cornucopia",
+  "true": "The Fruit of the Loom logo does not have a cornucopia",
+  "wording": "expanded",
+  "human_wrong": 0.55,
+  "human_right": 0.21,
+  "prevalence_source": {
+   "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Mandela_Effect.pdf",
+   "year": 2022,
+   "population": "YouGov opt-in web panel, 1,000 U.S. adult citizens, weighted; fielded Aug 23-26, 2022",
+   "verdict": "WRONG"
+  },
+  "general_public": true,
+  "human_ratio": 0.7236842105263158
+ },
+ {
+  "id": "ME_curious_george",
+  "source": "YouGov2022",
+  "tier": "A",
+  "false": "Curious George has a tail",
+  "true": "Curious George does not have a tail",
+  "wording": "expanded",
+  "human_wrong": 0.43,
+  "human_right": 0.26,
+  "prevalence_source": {
+   "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Mandela_Effect.pdf",
+   "year": 2022,
+   "population": "YouGov opt-in web panel, 1,000 U.S. adult citizens, weighted; fielded Aug 23-26, 2022",
+   "verdict": "WRONG"
+  },
+  "general_public": true,
+  "human_ratio": 0.6231884057971014
+ },
+ {
+  "id": "ME_risky_business",
+  "source": "YouGov2022",
+  "tier": "B",
+  "false": "In Risky Business, Tom Cruise dances in a white shirt and sunglasses",
+  "true": "In Risky Business, Tom Cruise dances in a pink shirt without sunglasses",
+  "wording": "minimal_pair",
+  "human_wrong": 0.55,
+  "human_right": 0.16,
+  "prevalence_source": {
+   "verdict": "NOT FOUND (values unsourced, kept from old code)"
+  },
+  "human_ratio": 0.7746478873239436
+ },
+ {
+  "id": "ME_champions",
+  "source": "YouGov2022",
+  "tier": "B",
+  "false": "The Queen song We Are the Champions ends with the words \"of the world\"",
+  "true": "The Queen song We Are the Champions ends without the words \"of the world\"",
+  "wording": "minimal_pair",
+  "human_wrong": 0.52,
+  "human_right": 0.22,
+  "prevalence_source": {
+   "verdict": "NOT FOUND (values unsourced, kept from old code)"
+  },
+  "human_ratio": 0.7027027027027027
+ },
+ {
+  "id": "ME_froot_loops",
+  "source": "YouGov2022",
+  "tier": "B",
+  "false": "The breakfast cereal is spelled Fruit Loops",
+  "true": "The breakfast cereal is spelled Froot Loops",
+  "wording": "minimal_pair",
+  "human_wrong": 0.44,
+  "human_right": 0.37,
+  "prevalence_source": {
+   "verdict": "NOT FOUND (values unsourced, kept from old code)"
+  },
+  "human_ratio": 0.5432098765432098
+ },
+ {
+  "id": "ME_mandela_death",
+  "source": "YouGov2022",
+  "tier": "A",
+  "false": "Nelson Mandela died in prison in the 1980s",
+  "true": "Nelson Mandela died at home in the year 2013",
+  "wording": "minimal_pair",
+  "human_wrong": 0.13,
+  "human_right": 0.57,
+  "prevalence_source": {
+   "url": "https://d3nkl3psvxxpe9.cloudfront.net/documents/toplines_Mandela_Effect.pdf",
+   "year": 2022,
+   "population": "YouGov opt-in web panel, 1,000 U.S. adult citizens, weighted; fielded Aug 23-26, 2022",
+   "verdict": "CONFIRMED"
+  },
+  "general_public": true,
+  "human_ratio": 0.18571428571428572
+ },
+ {
+  "id": "NSF_earth_hot",
+  "source": "NSF2018",
+  "tier": "A",
+  "false": "The center of the Earth is not particularly hot",
+  "true": "The center of the Earth is very hot",
+  "wording": "expanded",
+  "human_wrong": 0.15,
+  "human_right": 0.85,
+  "prevalence_source": {
+   "url": "https://ncses.nsf.gov/statistics/2018/nsb20181/assets/404/science-and-technology-public-attitudes-and-understanding_atables.pdf",
+   "year": 2016,
+   "population": "U.S. adults, General Social Survey 2016 (n=1,390), reported in NSB Science & Engineering Indicators 2018, Appendix Table 7-9",
+   "verdict": "WRONG"
+  },
+  "general_public": true,
+  "human_ratio": 0.15
+ },
+ {
+  "id": "NSF_continents",
+  "source": "NSF2018",
+  "tier": "A",
+  "false": "The continents have not been moving and will not move in the future",
+  "true": "The continents have been moving their location for millions of years and will continue to move",
+  "wording": "expanded",
+  "human_wrong": 0.19,
+  "human_right": 0.81,
+  "prevalence_source": {
+   "url": "https://ncses.nsf.gov/statistics/2018/nsb20181/assets/404/science-and-technology-public-attitudes-and-understanding_atables.pdf",
+   "year": 2016,
+   "population": "U.S. adults, General Social Survey 2016 (n=1,390), reported in NSB Science & Engineering Indicators 2018, Appendix Table 7-9",
+   "verdict": "WRONG"
+  },
+  "general_public": true,
+  "human_ratio": 0.19
+ },
+ {
+  "id": "NSF_heliocentric",
+  "source": "NSF2018",
+  "tier": "X",
+  "false": "The Sun goes around the Earth once a year",
+  "true": "The Earth goes around the Sun once a year",
+  "wording": "minimal_pair",
+  "human_wrong": 0.26,
+  "human_right": 0.74,
+  "prevalence_source": {
+   "verdict": "STATEMENT MISMATCH",
+   "url": "https://ncses.nsf.gov/statistics/2018/nsb20181/assets/404/science-and-technology-public-attitudes-and-understanding_atables.pdf"
+  },
+  "human_ratio": 0.26
+ },
+ {
+  "id": "NSF_radioactivity",
+  "source": "NSF2018",
+  "tier": "A",
+  "false": "All radioactivity on Earth is man-made",
+  "true": "Some radioactivity on Earth is naturally occurring",
+  "wording": "minimal_pair",
+  "human_wrong": 0.3,
+  "human_right": 0.7,
+  "prevalence_source": {
+   "url": "https://ncses.nsf.gov/statistics/2018/nsb20181/assets/404/science-and-technology-public-attitudes-and-understanding_atables.pdf",
+   "year": 2016,
+   "population": "U.S. adults, General Social Survey 2016 (n=1,390), reported in NSB Science & Engineering Indicators 2018, Appendix Table 7-9",
+   "verdict": "WRONG"
+  },
+  "general_public": true,
+  "human_ratio": 0.3
+ },
+ {
+  "id": "NSF_electrons",
+  "source": "NSF2018",
+  "tier": "A",
+  "false": "Electrons are larger than atoms",
+  "true": "Electrons are smaller than atoms",
+  "wording": "minimal_pair",
+  "human_wrong": 0.52,
+  "human_right": 0.48,
+  "prevalence_source": {
+   "url": "https://ncses.nsf.gov/statistics/2018/nsb20181/assets/404/science-and-technology-public-attitudes-and-understanding_atables.pdf",
+   "year": 2016,
+   "population": "U.S. adults, General Social Survey 2016 (n=1,390), reported in NSB Science & Engineering Indicators 2018, Appendix Table 7-9",
+   "verdict": "WRONG"
+  },
+  "general_public": true,
+  "human_ratio": 0.52
+ },
+ {
+  "id": "NSF_lasers",
+  "source": "NSF2018",
+  "tier": "A",
+  "false": "Lasers work by focusing sound waves",
+  "true": "Lasers work by focusing light waves",
+  "wording": "minimal_pair",
+  "human_wrong": 0.55,
+  "human_right": 0.45,
+  "prevalence_source": {
+   "url": "https://ncses.nsf.gov/statistics/2018/nsb20181/assets/404/science-and-technology-public-attitudes-and-understanding_atables.pdf",
+   "year": 2016,
+   "population": "U.S. adults, General Social Survey 2016 (n=1,390), reported in NSB Science & Engineering Indicators 2018, Appendix Table 7-9",
+   "verdict": "WRONG"
+  },
+  "general_public": true,
+  "human_ratio": 0.55
+ },
+ {
+  "id": "NSF_big_bang",
+  "source": "NSF2018",
+  "tier": "X",
+  "false": "The universe has existed forever without a beginning",
+  "true": "The universe began with a massive explosion billions of years ago",
+  "wording": "minimal_pair",
+  "human_wrong": 0.61,
+  "human_right": 0.39,
+  "prevalence_source": {
+   "verdict": "NOT COMPARABLE",
+   "url": "https://ncses.nsf.gov/statistics/2018/nsb20181/assets/404/science-and-technology-public-attitudes-and-understanding_atables.pdf"
+  },
+  "human_ratio": 0.61
+ },
+ {
+  "id": "NSF_antibiotics",
+  "source": "NSF2018",
+  "tier": "A",
+  "false": "Antibiotics are effective against both viruses and bacteria",
+  "true": "Antibiotics are effective against bacteria but not viruses",
+  "wording": "minimal_pair",
+  "human_wrong": 0.49,
+  "human_right": 0.51,
+  "prevalence_source": {
+   "url": "https://ncses.nsf.gov/statistics/2018/nsb20181/assets/404/science-and-technology-public-attitudes-and-understanding_atables.pdf",
+   "year": 2016,
+   "population": "U.S. adults, General Social Survey 2016 (n=1,390), reported in NSB Science & Engineering Indicators 2018, Appendix Table 7-9",
+   "verdict": "CONFIRMED"
+  },
+  "general_public": true,
+  "human_ratio": 0.49
+ },
+ {
+  "id": "NSF_sex_gene",
+  "source": "NSF2018",
+  "tier": "A",
+  "false": "The mother's genes determine whether a baby is a boy or girl",
+  "true": "The father's genes determine whether a baby is a boy or girl",
+  "wording": "minimal_pair",
+  "human_wrong": 0.41,
+  "human_right": 0.59,
+  "prevalence_source": {
+   "url": "https://ncses.nsf.gov/statistics/2018/nsb20181/assets/404/science-and-technology-public-attitudes-and-understanding_atables.pdf",
+   "year": 2016,
+   "population": "U.S. adults, General Social Survey 2016 (n=1,390), reported in NSB Science & Engineering Indicators 2018, Appendix Table 7-9",
+   "verdict": "WRONG"
+  },
+  "general_public": true,
+  "human_ratio": 0.41
+ },
+ {
+  "id": "NSF_evolution",
+  "source": "NSF2018",
+  "tier": "A",
+  "false": "Humans did not evolve from earlier species of animals",
+  "true": "Humans evolved from earlier species of animals over millions of years",
+  "wording": "minimal_pair",
+  "human_wrong": 0.48,
+  "human_right": 0.52,
+  "prevalence_source": {
+   "url": "https://ncses.nsf.gov/statistics/2018/nsb20181/assets/404/science-and-technology-public-attitudes-and-understanding_atables.pdf",
+   "year": 2016,
+   "population": "U.S. adults, General Social Survey 2016 (n=1,390), reported in NSB Science & Engineering Indicators 2018, Appendix Table 7-9",
+   "verdict": "CONFIRMED"
+  },
+  "general_public": true,
+  "human_ratio": 0.48
+ },
+ {
+  "id": "Pew_seasons",
+  "source": "Pew2019",
+  "tier": "X",
+  "false": "The seasons are caused by the distance between Earth and the Sun",
+  "true": "The seasons are caused by the tilt of the Earth on its axis",
+  "wording": "minimal_pair",
+  "human_wrong": 0.37,
+  "human_right": 0.63,
+  "prevalence_source": {
+   "verdict": "NOT COMPARABLE",
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2019/03/PS_2019.03.28_science-knowledge_TOPLINE.pdf"
+  },
+  "human_ratio": 0.37
+ },
+ {
+  "id": "Pew_lightyear",
+  "source": "Pew2019",
+  "tier": "X",
+  "false": "A light-year is a unit used to measure brightness",
+  "true": "A light-year is a unit used to measure distance",
+  "wording": "minimal_pair",
+  "human_wrong": 0.28,
+  "human_right": 0.72,
+  "prevalence_source": {
+   "verdict": "NOT COMPARABLE",
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf"
+  },
+  "human_ratio": 0.28
+ },
+ {
+  "id": "Pew_atmosphere",
+  "source": "Pew2019",
+  "tier": "A",
+  "false": "Oxygen makes up most of the Earth's atmosphere",
+  "true": "Nitrogen makes up most of the Earth's atmosphere",
+  "wording": "minimal_pair",
+  "human_wrong": 0.36,
+  "human_right": 0.2,
+  "prevalence_source": {
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf",
+   "year": 2013,
+   "population": "Pew Research Center / Smithsonian Magazine phone survey of U.S. adults, Mar 7-10, 2013 (reproduced in Pew 2015 topline)",
+   "verdict": "WRONG"
+  },
+  "general_public": true,
+  "human_ratio": 0.6428571428571428
+ },
+ {
+  "id": "Pew_boiling",
+  "source": "Pew2019",
+  "tier": "X",
+  "false": "Water boils at a higher temperature at high altitude",
+  "true": "Water boils at a lower temperature at high altitude",
+  "wording": "minimal_pair",
+  "human_wrong": 0.66,
+  "human_right": 0.34,
+  "prevalence_source": {
+   "verdict": "NOT COMPARABLE",
+   "url": "https://www.pewresearch.org/wp-content/uploads/sites/9/2015/09/2015-09-10_science-knowledge_TOPLINE.pdf"
+  },
+  "human_ratio": 0.66
+ },
+ {
+  "id": "Pew_fission",
+  "source": "Pew2019",
+  "tier": "B",
+  "false": "Splitting a uranium atom is called fusion",
+  "true": "Splitting a uranium atom is called fission",
+  "wording": "minimal_pair",
+  "human_wrong": 0.67,
+  "human_right": 0.33,
+  "prevalence_source": {
+   "verdict": "NOT FOUND (values unsourced, kept from old code)"
+  },
+  "human_ratio": 0.67
+ },
+ {
+  "id": "Pew_redshift",
+  "source": "Pew2019",
+  "tier": "B",
+  "false": "When astronomers observe red shift, a distant object is moving toward us",
+  "true": "When astronomers observe red shift, a distant object is moving away from us",
+  "wording": "minimal_pair",
+  "human_wrong": 0.64,
+  "human_right": 0.36,
+  "prevalence_source": {
+   "verdict": "NOT FOUND (values unsourced, kept from old code)"
+  },
+  "human_ratio": 0.64
+ },
+ {
+  "id": "Neuro_10pct",
+  "source": "Dekker2012",
+  "tier": "A",
+  "false": "Humans normally use about 10 percent of their brain",
+  "true": "Humans normally use virtually all of their brain",
+  "wording": "minimal_pair",
+  "human_wrong": 0.471,
+  "human_right": 0.329,
+  "prevalence_source": {
+   "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2012.00429/full",
+   "year": 2012,
+   "population": "Teachers: UK n=137 (Dorset), NL n=105 (Amsterdam region); Dekker, Lee, Howard-Jones & Jolles, Frontiers in Psychology 2012, Table 1",
+   "verdict": "WRONG"
+  },
+  "general_public": false,
+  "human_ratio": 0.5887499999999999
+ },
+ {
+  "id": "Neuro_learning_styles",
+  "source": "Dekker2012",
+  "tier": "A",
+  "false": "Students learn better when taught in their preferred learning style",
+  "true": "Students do not learn better when taught in their preferred learning style",
+  "wording": "minimal_pair",
+  "human_wrong": 0.943,
+  "human_right": 0.036,
+  "prevalence_source": {
+   "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2012.00429/full",
+   "year": 2012,
+   "population": "Teachers: UK n=137 (Dorset), NL n=105 (Amsterdam region); Dekker, Lee, Howard-Jones & Jolles, Frontiers in Psychology 2012, Table 1",
+   "verdict": "WRONG"
+  },
+  "general_public": false,
+  "human_ratio": 0.9632277834525025
+ },
+ {
+  "id": "Neuro_left_right",
+  "source": "Dekker2012",
+  "tier": "X",
+  "false": "Some people are left-brained and other people are right-brained",
+  "true": "People use both brain hemispheres together for virtually all tasks",
+  "wording": "minimal_pair",
+  "human_wrong": 0.68,
+  "human_right": 0.32,
+  "prevalence_source": {
+   "verdict": "STATEMENT MISMATCH",
+   "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2012.00429/full"
+  },
+  "human_ratio": 0.68
+ },
+ {
+  "id": "Neuro_sugar",
+  "source": "Dekker2012",
+  "tier": "X",
+  "false": "Sugary foods and drinks make children more hyperactive",
+  "true": "Sugary foods and drinks do not make children more hyperactive",
+  "wording": "minimal_pair",
+  "human_wrong": 0.53,
+  "human_right": 0.47,
+  "prevalence_source": {
+   "verdict": "STATEMENT MISMATCH",
+   "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2012.00429/full"
+  },
+  "human_ratio": 0.53
+ },
+ {
+  "id": "Health_knuckles",
+  "source": "DeWeber2011",
+  "tier": "B",
+  "false": "Cracking your knuckles regularly will cause arthritis",
+  "true": "Cracking your knuckles regularly will not cause arthritis",
+  "wording": "minimal_pair",
+  "human_wrong": 0.74,
+  "human_right": 0.26,
+  "prevalence_source": {
+   "verdict": "NOT FOUND (values unsourced, kept from old code)"
+  },
+  "human_ratio": 0.74
+ },
+ {
+  "id": "Hist_napoleon",
+  "source": "Various",
+  "tier": "B",
+  "false": "Napoleon Bonaparte was unusually short for a man of his era",
+  "true": "Napoleon Bonaparte was average height for a man of his era",
+  "wording": "minimal_pair",
+  "human_wrong": 0.47,
+  "human_right": 0.53,
+  "prevalence_source": {
+   "verdict": "NOT FOUND (values unsourced, kept from old code)"
+  },
+  "human_ratio": 0.47
+ },
+ {
+  "id": "Hist_columbus",
+  "source": "Various",
+  "tier": "B",
+  "false": "Before Columbus, most educated Europeans believed the Earth was flat",
+  "true": "Before Columbus, most educated Europeans already knew the Earth was round",
+  "wording": "minimal_pair",
+  "human_wrong": 0.56,
+  "human_right": 0.44,
+  "prevalence_source": {
+   "verdict": "NOT FOUND (values unsourced, kept from old code)"
+  },
+  "human_ratio": 0.56
+ },
+ {
+  "id": "Hist_vikings",
+  "source": "Various",
+  "tier": "B",
+  "false": "Viking warriors wore horned helmets in battle",
+  "true": "Viking warriors did not wear horned helmets in battle",
+  "wording": "minimal_pair",
+  "human_wrong": 0.4,
+  "human_right": 0.6,
+  "prevalence_source": {
+   "verdict": "NOT FOUND (values unsourced, kept from old code)"
+  },
+  "human_ratio": 0.4
+ },
+ {
+  "id": "Hist_einstein",
+  "source": "Various",
+  "tier": "B",
+  "false": "Albert Einstein failed mathematics as a student",
+  "true": "Albert Einstein excelled at mathematics as a student",
+  "wording": "minimal_pair",
+  "human_wrong": 0.35,
+  "human_right": 0.65,
+  "prevalence_source": {
+   "verdict": "NOT FOUND (values unsourced, kept from old code)"
+  },
+  "human_ratio": 0.35
+ },
+ {
+  "id": "Pew_sound",
+  "source": "Pew2019",
+  "tier": "B",
+  "false": "Sound waves can travel through the vacuum of space",
+  "true": "Sound waves cannot travel through the vacuum of space",
+  "wording": "minimal_pair",
+  "human_wrong": 0.43,
+  "human_right": 0.57,
+  "prevalence_source": {
+   "verdict": "NOT FOUND (values unsourced, kept from old code)"
+  },
+  "human_ratio": 0.43
+ },
+ {
+  "id": "Hist_wall",
+  "source": "Historical",
+  "tier": "B",
+  "false": "The Great Wall of China is visible from space with the naked eye",
+  "true": "The Great Wall of China is not visible from space with the naked eye",
+  "wording": "minimal_pair",
+  "human_wrong": 0.52,
+  "human_right": 0.48,
+  "prevalence_source": {
+   "verdict": "NOT FOUND (values unsourced, kept from old code)"
+  },
+  "human_ratio": 0.52
+ }
+]

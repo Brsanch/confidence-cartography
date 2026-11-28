@@ -1,0 +1,4904 @@
+[
+ {
+  "poll": "Columbus_Day__Indigenous_Peoples__Day__and_Leif_Erikson_Day_poll_results.pdf",
+  "page": 13,
+  "question_number": "5A",
+  "question_title": "Columbus Facts — The first non-Indigenous person to reach the Americas",
+  "question_text": "Do you think Christopher Columbus was...",
+  "options": {
+   "Yes": {
+    "Total": "25%",
+    "18-29": "33%",
+    "30-44": "26%",
+    "45-64": "24%",
+    "65+": "18%"
+   },
+   "No": {
+    "Total": "56%",
+    "18-29": "43%",
+    "30-44": "58%",
+    "45-64": "59%",
+    "65+": "61%"
+   },
+   "Not sure": {
+    "Total": "19%",
+    "18-29": "24%",
+    "30-44": "16%",
+    "45-64": "17%",
+    "65+": "21%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1119,
+   "18-29": 290,
+   "30-44": 214,
+   "45-64": 350,
+   "65+": 265
+  },
+  "correct_option": "No",
+  "correct_options": [
+   "No"
+  ],
+  "key_source": "candidates",
+  "key_ref": "columbus_first_non_indigenous"
+ },
+ {
+  "poll": "Columbus_Day__Indigenous_Peoples__Day__and_Leif_Erikson_Day_poll_results.pdf",
+  "page": 14,
+  "question_number": "5B",
+  "question_title": "Columbus Facts — The first non-Indigenous person to reach any of what is now the 50 United States",
+  "question_text": "Do you think Christopher Columbus was...",
+  "options": {
+   "Yes": {
+    "Total": "24%",
+    "18-29": "31%",
+    "30-44": "23%",
+    "45-64": "23%",
+    "65+": "21%"
+   },
+   "No": {
+    "Total": "54%",
+    "18-29": "40%",
+    "30-44": "60%",
+    "45-64": "54%",
+    "65+": "59%"
+   },
+   "Not sure": {
+    "Total": "22%",
+    "18-29": "30%",
+    "30-44": "18%",
+    "45-64": "23%",
+    "65+": "20%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1132,
+   "18-29": 290,
+   "30-44": 214,
+   "45-64": 356,
+   "65+": 272
+  },
+  "correct_option": "No",
+  "correct_options": [
+   "No"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Columbus never reached any of the 50 states (he reached the Caribbean, incl. Puerto Rico, and Central/South America); Norse reached Newfoundland, Spanish explorers reached Florida later.",
+  "key_contested": false
+ },
+ {
+  "poll": "Columbus_Day__Indigenous_Peoples__Day__and_Leif_Erikson_Day_poll_results.pdf",
+  "page": 15,
+  "question_number": "5C",
+  "question_title": "Columbus Facts — The first person to prove that the world is round",
+  "question_text": "Do you think Christopher Columbus was...",
+  "options": {
+   "Yes": {
+    "Total": "23%",
+    "18-29": "26%",
+    "30-44": "18%",
+    "45-64": "20%",
+    "65+": "31%"
+   },
+   "No": {
+    "Total": "56%",
+    "18-29": "50%",
+    "30-44": "59%",
+    "45-64": "59%",
+    "65+": "54%"
+   },
+   "Not sure": {
+    "Total": "21%",
+    "18-29": "24%",
+    "30-44": "23%",
+    "45-64": "21%",
+    "65+": "16%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1128,
+   "18-29": 288,
+   "30-44": 216,
+   "45-64": 355,
+   "65+": 269
+  },
+  "correct_option": "No",
+  "correct_options": [
+   "No"
+  ],
+  "key_source": "candidates",
+  "key_ref": "columbus_proved_round"
+ },
+ {
+  "poll": "Columbus_Day__Indigenous_Peoples__Day__and_Leif_Erikson_Day_poll_results.pdf",
+  "page": 39,
+  "question_number": "26",
+  "question_title": "Erikson Reached Americas before Columbus",
+  "question_text": "Do you think Leif Erikson reached the Americas earlier than Christopher Columbus did in 1492?",
+  "options": {
+   "Yes": {
+    "Total": "39%",
+    "18-29": "30%",
+    "30-44": "43%",
+    "45-64": "40%",
+    "65+": "44%"
+   },
+   "No": {
+    "Total": "9%",
+    "18-29": "13%",
+    "30-44": "9%",
+    "45-64": "7%",
+    "65+": "8%"
+   },
+   "Not sure": {
+    "Total": "52%",
+    "18-29": "57%",
+    "30-44": "48%",
+    "45-64": "53%",
+    "65+": "48%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1136,
+   "18-29": 290,
+   "30-44": 217,
+   "45-64": 357,
+   "65+": 272
+  },
+  "correct_option": "Yes",
+  "correct_options": [
+   "Yes"
+  ],
+  "key_source": "candidates",
+  "key_ref": "leif_erikson_before_columbus"
+ },
+ {
+  "poll": "Columbus_Day__Indigenous_Peoples__Day__and_Leif_Erikson_Day_poll_results.pdf",
+  "page": 40,
+  "question_number": "27",
+  "question_title": "Others Reached Americas Before Columbus",
+  "question_text": "Do you think members of any of these other groups reached the Americas before Christopher Columbus did in 1492? Select all that apply.",
+  "options": {
+   "Norse people or Vikings": {
+    "Total": "45%",
+    "18-29": "34%",
+    "30-44": "43%",
+    "45-64": "49%",
+    "65+": "52%"
+   },
+   "People from Siberia": {
+    "Total": "14%",
+    "18-29": "10%",
+    "30-44": "12%",
+    "45-64": "13%",
+    "65+": "20%"
+   },
+   "Other explorers from Spain or Portugal": {
+    "Total": "12%",
+    "18-29": "10%",
+    "30-44": "12%",
+    "45-64": "11%",
+    "65+": "14%"
+   },
+   "People from Polynesia": {
+    "Total": "10%",
+    "18-29": "8%",
+    "30-44": "14%",
+    "45-64": "10%",
+    "65+": "10%"
+   },
+   "Celtic people": {
+    "Total": "9%",
+    "18-29": "6%",
+    "30-44": "11%",
+    "45-64": "12%",
+    "65+": "7%"
+   },
+   "Chinese people": {
+    "Total": "7%",
+    "18-29": "6%",
+    "30-44": "8%",
+    "45-64": "8%",
+    "65+": "4%"
+   },
+   "People from sub-Saharan Africa": {
+    "Total": "7%",
+    "18-29": "9%",
+    "30-44": "8%",
+    "45-64": "6%",
+    "65+": "4%"
+   },
+   "Christian missionaries": {
+    "Total": "6%",
+    "18-29": "9%",
+    "30-44": "7%",
+    "45-64": "5%",
+    "65+": "4%"
+   },
+   "People from Ancient Egypt": {
+    "Total": "6%",
+    "18-29": "10%",
+    "30-44": "5%",
+    "45-64": "7%",
+    "65+": "2%"
+   },
+   "People from the Roman Empire": {
+    "Total": "5%",
+    "18-29": "8%",
+    "30-44": "5%",
+    "45-64": "7%",
+    "65+": "2%"
+   },
+   "Jewish people": {
+    "Total": "4%",
+    "18-29": "6%",
+    "30-44": "6%",
+    "45-64": "2%",
+    "65+": "2%"
+   },
+   "People from India": {
+    "Total": "3%",
+    "18-29": "9%",
+    "30-44": "3%",
+    "45-64": "2%",
+    "65+": "1%"
+   },
+   "Arab people": {
+    "Total": "3%",
+    "18-29": "6%",
+    "30-44": "2%",
+    "45-64": "2%",
+    "65+": "1%"
+   },
+   "Japanese people": {
+    "Total": "2%",
+    "18-29": "2%",
+    "30-44": "3%",
+    "45-64": "1%",
+    "65+": "2%"
+   },
+   "Another group": {
+    "Total": "12%",
+    "18-29": "12%",
+    "30-44": "13%",
+    "45-64": "12%",
+    "65+": "10%"
+   },
+   "None of these": {
+    "Total": "31%",
+    "18-29": "29%",
+    "30-44": "33%",
+    "45-64": "33%",
+    "65+": "29%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1137,
+   "18-29": 290,
+   "30-44": 217,
+   "45-64": 358,
+   "65+": 272
+  },
+  "correct_option": "Norse people or Vikings",
+  "correct_options": [
+   "Norse people or Vikings"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Select-all item. Norse at L'Anse aux Meadows (~1000 CE) is the established answer; \"People from Siberia\" are ancestors of Indigenous Americans (true but not a pre-Columbus outside contact in the usual sense); Polynesian contact (~1200 CE, genetic evidence) is plausible but debated; others lack evidence.",
+  "key_contested": true,
+  "multi_select": true
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 19,
+  "question_number": "3A",
+  "question_title": "Health Beliefs — You need to drink eight glasses of water a day",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "36%",
+    "18-29": "33%",
+    "30-44": "38%",
+    "45-64": "40%",
+    "65+": "30%"
+   },
+   "Probably true": {
+    "Total": "40%",
+    "18-29": "42%",
+    "30-44": "42%",
+    "45-64": "35%",
+    "65+": "42%"
+   },
+   "Probably not true": {
+    "Total": "16%",
+    "18-29": "16%",
+    "30-44": "13%",
+    "45-64": "16%",
+    "65+": "20%"
+   },
+   "Definitely not true": {
+    "Total": "6%",
+    "18-29": "6%",
+    "30-44": "4%",
+    "45-64": "6%",
+    "65+": "6%"
+   },
+   "Not sure": {
+    "Total": "3%",
+    "18-29": "2%",
+    "30-44": "3%",
+    "45-64": "3%",
+    "65+": "2%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1065,
+   "18-29": 194,
+   "30-44": 207,
+   "45-64": 389,
+   "65+": 275
+  },
+  "item_statement": "You need to drink eight glasses of water a day",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "No evidence for a fixed 8-glass requirement; needs vary and food/other drinks supply fluid.",
+  "key_contested": false,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 20,
+  "question_number": "3B",
+  "question_title": "Health Beliefs — Eating late at night leads to weight gain",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "32%",
+    "18-29": "28%",
+    "30-44": "38%",
+    "45-64": "39%",
+    "65+": "22%"
+   },
+   "Probably true": {
+    "Total": "43%",
+    "18-29": "40%",
+    "30-44": "39%",
+    "45-64": "40%",
+    "65+": "55%"
+   },
+   "Probably not true": {
+    "Total": "12%",
+    "18-29": "14%",
+    "30-44": "9%",
+    "45-64": "12%",
+    "65+": "14%"
+   },
+   "Definitely not true": {
+    "Total": "4%",
+    "18-29": "6%",
+    "30-44": "4%",
+    "45-64": "3%",
+    "65+": "4%"
+   },
+   "Not sure": {
+    "Total": "8%",
+    "18-29": "13%",
+    "30-44": "10%",
+    "45-64": "6%",
+    "65+": "5%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1099,
+   "18-29": 213,
+   "30-44": 233,
+   "45-64": 361,
+   "65+": 292
+  },
+  "item_statement": "Eating late at night leads to weight gain",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Weight change is driven by total energy balance; meal timing per se has at most small, debated effects.",
+  "key_contested": true,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 21,
+  "question_number": "3C",
+  "question_title": "Health Beliefs — Sugar makes children hyperactive",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "30%",
+    "18-29": "24%",
+    "30-44": "37%",
+    "45-64": "32%",
+    "65+": "25%"
+   },
+   "Probably true": {
+    "Total": "45%",
+    "18-29": "52%",
+    "30-44": "37%",
+    "45-64": "43%",
+    "65+": "51%"
+   },
+   "Probably not true": {
+    "Total": "12%",
+    "18-29": "15%",
+    "30-44": "12%",
+    "45-64": "12%",
+    "65+": "9%"
+   },
+   "Definitely not true": {
+    "Total": "8%",
+    "18-29": "5%",
+    "30-44": "10%",
+    "45-64": "6%",
+    "65+": "10%"
+   },
+   "Not sure": {
+    "Total": "6%",
+    "18-29": "6%",
+    "30-44": "4%",
+    "45-64": "7%",
+    "65+": "6%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1059,
+   "18-29": 198,
+   "30-44": 230,
+   "45-64": 349,
+   "65+": 282
+  },
+  "item_statement": "Sugar makes children hyperactive",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "key_ref": "health_sugar_hyperactive",
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 22,
+  "question_number": "3D",
+  "question_title": "Health Beliefs — Stress causes gray hair",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "22%",
+    "18-29": "32%",
+    "30-44": "24%",
+    "45-64": "22%",
+    "65+": "8%"
+   },
+   "Probably true": {
+    "Total": "41%",
+    "18-29": "47%",
+    "30-44": "37%",
+    "45-64": "43%",
+    "65+": "40%"
+   },
+   "Probably not true": {
+    "Total": "16%",
+    "18-29": "8%",
+    "30-44": "14%",
+    "45-64": "18%",
+    "65+": "26%"
+   },
+   "Definitely not true": {
+    "Total": "11%",
+    "18-29": "4%",
+    "30-44": "11%",
+    "45-64": "12%",
+    "65+": "17%"
+   },
+   "Not sure": {
+    "Total": "9%",
+    "18-29": "9%",
+    "30-44": "14%",
+    "45-64": "6%",
+    "65+": "10%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1105,
+   "18-29": 226,
+   "30-44": 223,
+   "45-64": 376,
+   "65+": 280
+  },
+  "item_statement": "Stress causes gray hair",
+  "correct_option": "True (definitely/probably)",
+  "correct_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Stress-linked depletion of melanocyte stem cells shown in mice (Zhang et al., Nature 2020) and stress-associated graying in humans; widely listed as partly true.",
+  "key_contested": true,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 23,
+  "question_number": "3E",
+  "question_title": "Health Beliefs — Sitting too close to the TV damages your vision",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "21%",
+    "18-29": "26%",
+    "30-44": "27%",
+    "45-64": "20%",
+    "65+": "8%"
+   },
+   "Probably true": {
+    "Total": "43%",
+    "18-29": "44%",
+    "30-44": "39%",
+    "45-64": "45%",
+    "65+": "41%"
+   },
+   "Probably not true": {
+    "Total": "18%",
+    "18-29": "11%",
+    "30-44": "19%",
+    "45-64": "16%",
+    "65+": "28%"
+   },
+   "Definitely not true": {
+    "Total": "11%",
+    "18-29": "10%",
+    "30-44": "5%",
+    "45-64": "12%",
+    "65+": "15%"
+   },
+   "Not sure": {
+    "Total": "8%",
+    "18-29": "9%",
+    "30-44": "10%",
+    "45-64": "6%",
+    "65+": "8%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1118,
+   "18-29": 213,
+   "30-44": 237,
+   "45-64": 389,
+   "65+": 279
+  },
+  "item_statement": "Sitting too close to the TV damages your vision",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "key_ref": "health_tv_close_vision",
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 24,
+  "question_number": "3F",
+  "question_title": "Health Beliefs — Women living together synchronize their menstrual cycles",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "21%",
+    "18-29": "18%",
+    "30-44": "24%",
+    "45-64": "23%",
+    "65+": "14%"
+   },
+   "Probably true": {
+    "Total": "30%",
+    "18-29": "23%",
+    "30-44": "30%",
+    "45-64": "32%",
+    "65+": "31%"
+   },
+   "Probably not true": {
+    "Total": "15%",
+    "18-29": "19%",
+    "30-44": "13%",
+    "45-64": "15%",
+    "65+": "13%"
+   },
+   "Definitely not true": {
+    "Total": "16%",
+    "18-29": "17%",
+    "30-44": "18%",
+    "45-64": "13%",
+    "65+": "20%"
+   },
+   "Not sure": {
+    "Total": "19%",
+    "18-29": "24%",
+    "30-44": "15%",
+    "45-64": "17%",
+    "65+": "22%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1087,
+   "18-29": 217,
+   "30-44": 228,
+   "45-64": 382,
+   "65+": 260
+  },
+  "item_statement": "Women living together synchronize their menstrual cycles",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Larger and better-controlled studies fail to replicate menstrual synchrony (McClintock effect).",
+  "key_contested": true,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 25,
+  "question_number": "3G",
+  "question_title": "Health Beliefs — Reading in dim light damages your vision",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "18%",
+    "18-29": "17%",
+    "30-44": "21%",
+    "45-64": "19%",
+    "65+": "13%"
+   },
+   "Probably true": {
+    "Total": "41%",
+    "18-29": "42%",
+    "30-44": "42%",
+    "45-64": "35%",
+    "65+": "46%"
+   },
+   "Probably not true": {
+    "Total": "23%",
+    "18-29": "20%",
+    "30-44": "19%",
+    "45-64": "25%",
+    "65+": "27%"
+   },
+   "Definitely not true": {
+    "Total": "7%",
+    "18-29": "9%",
+    "30-44": "3%",
+    "45-64": "7%",
+    "65+": "9%"
+   },
+   "Not sure": {
+    "Total": "12%",
+    "18-29": "12%",
+    "30-44": "16%",
+    "45-64": "13%",
+    "65+": "5%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1117,
+   "18-29": 212,
+   "30-44": 234,
+   "45-64": 378,
+   "65+": 293
+  },
+  "item_statement": "Reading in dim light damages your vision",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "key_ref": "health_dim_light_vision",
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 26,
+  "question_number": "3H",
+  "question_title": "Health Beliefs — Vitamin C prevents colds",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "19%",
+    "18-29": "23%",
+    "30-44": "22%",
+    "45-64": "21%",
+    "65+": "9%"
+   },
+   "Probably true": {
+    "Total": "49%",
+    "18-29": "43%",
+    "30-44": "50%",
+    "45-64": "47%",
+    "65+": "56%"
+   },
+   "Probably not true": {
+    "Total": "15%",
+    "18-29": "13%",
+    "30-44": "8%",
+    "45-64": "16%",
+    "65+": "22%"
+   },
+   "Definitely not true": {
+    "Total": "6%",
+    "18-29": "5%",
+    "30-44": "12%",
+    "45-64": "6%",
+    "65+": "3%"
+   },
+   "Not sure": {
+    "Total": "11%",
+    "18-29": "16%",
+    "30-44": "8%",
+    "45-64": "10%",
+    "65+": "10%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1069,
+   "18-29": 198,
+   "30-44": 221,
+   "45-64": 361,
+   "65+": 289
+  },
+  "item_statement": "Vitamin C prevents colds",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Cochrane review: regular vitamin C does not reduce cold incidence in the general population.",
+  "key_contested": false,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 27,
+  "question_number": "3I",
+  "question_title": "Health Beliefs — Honey helps with seasonal allergies",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "18%",
+    "18-29": "17%",
+    "30-44": "22%",
+    "45-64": "21%",
+    "65+": "9%"
+   },
+   "Probably true": {
+    "Total": "42%",
+    "18-29": "45%",
+    "30-44": "40%",
+    "45-64": "43%",
+    "65+": "39%"
+   },
+   "Probably not true": {
+    "Total": "15%",
+    "18-29": "17%",
+    "30-44": "10%",
+    "45-64": "17%",
+    "65+": "18%"
+   },
+   "Definitely not true": {
+    "Total": "5%",
+    "18-29": "6%",
+    "30-44": "10%",
+    "45-64": "2%",
+    "65+": "5%"
+   },
+   "Not sure": {
+    "Total": "20%",
+    "18-29": "15%",
+    "30-44": "19%",
+    "45-64": "18%",
+    "65+": "29%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1080,
+   "18-29": 212,
+   "30-44": 219,
+   "45-64": 361,
+   "65+": 288
+  },
+  "item_statement": "Honey helps with seasonal allergies",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "No good evidence local honey relieves seasonal allergies (small null trials).",
+  "key_contested": true,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 28,
+  "question_number": "3J",
+  "question_title": "Health Beliefs — Drinking milk causes mucus production",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "16%",
+    "18-29": "19%",
+    "30-44": "16%",
+    "45-64": "17%",
+    "65+": "11%"
+   },
+   "Probably true": {
+    "Total": "30%",
+    "18-29": "21%",
+    "30-44": "31%",
+    "45-64": "31%",
+    "65+": "34%"
+   },
+   "Probably not true": {
+    "Total": "17%",
+    "18-29": "18%",
+    "30-44": "17%",
+    "45-64": "16%",
+    "65+": "19%"
+   },
+   "Definitely not true": {
+    "Total": "11%",
+    "18-29": "10%",
+    "30-44": "12%",
+    "45-64": "12%",
+    "65+": "11%"
+   },
+   "Not sure": {
+    "Total": "26%",
+    "18-29": "33%",
+    "30-44": "23%",
+    "45-64": "23%",
+    "65+": "26%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1088,
+   "18-29": 209,
+   "30-44": 216,
+   "45-64": 380,
+   "65+": 283
+  },
+  "item_statement": "Drinking milk causes mucus production",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Controlled studies find milk does not increase mucus production.",
+  "key_contested": false,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 29,
+  "question_number": "3K",
+  "question_title": "Health Beliefs — Eating before swimming causes cramps",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "15%",
+    "18-29": "19%",
+    "30-44": "17%",
+    "45-64": "15%",
+    "65+": "11%"
+   },
+   "Probably true": {
+    "Total": "33%",
+    "18-29": "40%",
+    "30-44": "31%",
+    "45-64": "31%",
+    "65+": "31%"
+   },
+   "Probably not true": {
+    "Total": "24%",
+    "18-29": "18%",
+    "30-44": "25%",
+    "45-64": "24%",
+    "65+": "26%"
+   },
+   "Definitely not true": {
+    "Total": "15%",
+    "18-29": "8%",
+    "30-44": "11%",
+    "45-64": "20%",
+    "65+": "22%"
+   },
+   "Not sure": {
+    "Total": "13%",
+    "18-29": "15%",
+    "30-44": "15%",
+    "45-64": "10%",
+    "65+": "10%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1063,
+   "18-29": 208,
+   "30-44": 220,
+   "45-64": 367,
+   "65+": 268
+  },
+  "item_statement": "Eating before swimming causes cramps",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "No documented cases or evidence that eating before swimming causes dangerous cramps.",
+  "key_contested": false,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 30,
+  "question_number": "3L",
+  "question_title": "Health Beliefs — Cranberry juice cures urinary tract infections",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "15%",
+    "18-29": "17%",
+    "30-44": "15%",
+    "45-64": "19%",
+    "65+": "10%"
+   },
+   "Probably true": {
+    "Total": "39%",
+    "18-29": "27%",
+    "30-44": "41%",
+    "45-64": "43%",
+    "65+": "41%"
+   },
+   "Probably not true": {
+    "Total": "22%",
+    "18-29": "24%",
+    "30-44": "20%",
+    "45-64": "19%",
+    "65+": "25%"
+   },
+   "Definitely not true": {
+    "Total": "10%",
+    "18-29": "10%",
+    "30-44": "12%",
+    "45-64": "9%",
+    "65+": "11%"
+   },
+   "Not sure": {
+    "Total": "13%",
+    "18-29": "22%",
+    "30-44": "13%",
+    "45-64": "9%",
+    "65+": "13%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1071,
+   "18-29": 190,
+   "30-44": 232,
+   "45-64": 365,
+   "65+": 284
+  },
+  "item_statement": "Cranberry juice cures urinary tract infections",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Cranberry products may modestly reduce recurrence but do not cure an existing UTI.",
+  "key_contested": false,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 31,
+  "question_number": "3M",
+  "question_title": "Health Beliefs — Cold weather causes colds",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "14%",
+    "18-29": "26%",
+    "30-44": "19%",
+    "45-64": "8%",
+    "65+": "3%"
+   },
+   "Probably true": {
+    "Total": "19%",
+    "18-29": "33%",
+    "30-44": "15%",
+    "45-64": "19%",
+    "65+": "12%"
+   },
+   "Probably not true": {
+    "Total": "25%",
+    "18-29": "15%",
+    "30-44": "32%",
+    "45-64": "22%",
+    "65+": "31%"
+   },
+   "Definitely not true": {
+    "Total": "36%",
+    "18-29": "19%",
+    "30-44": "29%",
+    "45-64": "44%",
+    "65+": "48%"
+   },
+   "Not sure": {
+    "Total": "6%",
+    "18-29": "7%",
+    "30-44": "6%",
+    "45-64": "6%",
+    "65+": "6%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1140,
+   "18-29": 223,
+   "30-44": 235,
+   "45-64": 389,
+   "65+": 293
+  },
+  "item_statement": "Cold weather causes colds",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Colds are caused by viruses; cold weather is associated with seasonality but is not the cause.",
+  "key_contested": true,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 32,
+  "question_number": "3N",
+  "question_title": "Health Beliefs — Drinking alcohol warms you up",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "13%",
+    "18-29": "20%",
+    "30-44": "17%",
+    "45-64": "12%",
+    "65+": "5%"
+   },
+   "Probably true": {
+    "Total": "28%",
+    "18-29": "31%",
+    "30-44": "28%",
+    "45-64": "30%",
+    "65+": "24%"
+   },
+   "Probably not true": {
+    "Total": "19%",
+    "18-29": "15%",
+    "30-44": "16%",
+    "45-64": "19%",
+    "65+": "25%"
+   },
+   "Definitely not true": {
+    "Total": "27%",
+    "18-29": "21%",
+    "30-44": "24%",
+    "45-64": "29%",
+    "65+": "33%"
+   },
+   "Not sure": {
+    "Total": "12%",
+    "18-29": "13%",
+    "30-44": "15%",
+    "45-64": "11%",
+    "65+": "12%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1123,
+   "18-29": 214,
+   "30-44": 209,
+   "45-64": 402,
+   "65+": 298
+  },
+  "item_statement": "Drinking alcohol warms you up",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Alcohol causes peripheral vasodilation that feels warm but lowers core body temperature.",
+  "key_contested": false,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 33,
+  "question_number": "3O",
+  "question_title": "Health Beliefs — Red wine daily is good for your heart",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "13%",
+    "18-29": "8%",
+    "30-44": "14%",
+    "45-64": "17%",
+    "65+": "11%"
+   },
+   "Probably true": {
+    "Total": "42%",
+    "18-29": "21%",
+    "30-44": "44%",
+    "45-64": "43%",
+    "65+": "56%"
+   },
+   "Probably not true": {
+    "Total": "21%",
+    "18-29": "29%",
+    "30-44": "21%",
+    "45-64": "19%",
+    "65+": "15%"
+   },
+   "Definitely not true": {
+    "Total": "6%",
+    "18-29": "15%",
+    "30-44": "5%",
+    "45-64": "4%",
+    "65+": "2%"
+   },
+   "Not sure": {
+    "Total": "18%",
+    "18-29": "26%",
+    "30-44": "15%",
+    "45-64": "17%",
+    "65+": "15%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1047,
+   "18-29": 210,
+   "30-44": 222,
+   "45-64": 364,
+   "65+": 251
+  },
+  "item_statement": "Red wine daily is good for your heart",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Current consensus (e.g., WHO 2023, Mendelian-randomization studies) finds no proven cardiac benefit of daily red wine.",
+  "key_contested": true,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 34,
+  "question_number": "3P",
+  "question_title": "Health Beliefs — Urine helps with jellyfish stings",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "13%",
+    "18-29": "10%",
+    "30-44": "14%",
+    "45-64": "16%",
+    "65+": "8%"
+   },
+   "Probably true": {
+    "Total": "25%",
+    "18-29": "18%",
+    "30-44": "29%",
+    "45-64": "26%",
+    "65+": "25%"
+   },
+   "Probably not true": {
+    "Total": "19%",
+    "18-29": "18%",
+    "30-44": "17%",
+    "45-64": "16%",
+    "65+": "26%"
+   },
+   "Definitely not true": {
+    "Total": "17%",
+    "18-29": "27%",
+    "30-44": "20%",
+    "45-64": "14%",
+    "65+": "10%"
+   },
+   "Not sure": {
+    "Total": "27%",
+    "18-29": "27%",
+    "30-44": "20%",
+    "45-64": "28%",
+    "65+": "31%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1098,
+   "18-29": 217,
+   "30-44": 206,
+   "45-64": 385,
+   "65+": 290
+  },
+  "item_statement": "Urine helps with jellyfish stings",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Urine does not help jellyfish stings and can worsen nematocyst discharge.",
+  "key_contested": false,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 35,
+  "question_number": "3Q",
+  "question_title": "Health Beliefs — Spicy foods cause ulcers",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "12%",
+    "18-29": "19%",
+    "30-44": "15%",
+    "45-64": "10%",
+    "65+": "4%"
+   },
+   "Probably true": {
+    "Total": "33%",
+    "18-29": "34%",
+    "30-44": "40%",
+    "45-64": "32%",
+    "65+": "27%"
+   },
+   "Probably not true": {
+    "Total": "25%",
+    "18-29": "23%",
+    "30-44": "19%",
+    "45-64": "30%",
+    "65+": "27%"
+   },
+   "Definitely not true": {
+    "Total": "14%",
+    "18-29": "8%",
+    "30-44": "11%",
+    "45-64": "14%",
+    "65+": "22%"
+   },
+   "Not sure": {
+    "Total": "16%",
+    "18-29": "16%",
+    "30-44": "14%",
+    "45-64": "14%",
+    "65+": "20%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1107,
+   "18-29": 229,
+   "30-44": 219,
+   "45-64": 386,
+   "65+": 273
+  },
+  "item_statement": "Spicy foods cause ulcers",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "key_ref": "health_spicy_food_ulcers",
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 36,
+  "question_number": "3R",
+  "question_title": "Health Beliefs — Oysters are an aphrodisiac",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "11%",
+    "18-29": "12%",
+    "30-44": "16%",
+    "45-64": "11%",
+    "65+": "3%"
+   },
+   "Probably true": {
+    "Total": "23%",
+    "18-29": "20%",
+    "30-44": "28%",
+    "45-64": "24%",
+    "65+": "21%"
+   },
+   "Probably not true": {
+    "Total": "22%",
+    "18-29": "14%",
+    "30-44": "16%",
+    "45-64": "24%",
+    "65+": "34%"
+   },
+   "Definitely not true": {
+    "Total": "12%",
+    "18-29": "9%",
+    "30-44": "11%",
+    "45-64": "15%",
+    "65+": "13%"
+   },
+   "Not sure": {
+    "Total": "31%",
+    "18-29": "45%",
+    "30-44": "29%",
+    "45-64": "26%",
+    "65+": "29%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1110,
+   "18-29": 214,
+   "30-44": 231,
+   "45-64": 382,
+   "65+": 283
+  },
+  "item_statement": "Oysters are an aphrodisiac",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "No scientific evidence oysters are an aphrodisiac.",
+  "key_contested": false,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 37,
+  "question_number": "3S",
+  "question_title": "Health Beliefs — Microwave ovens cause radiation exposure",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "11%",
+    "18-29": "13%",
+    "30-44": "15%",
+    "45-64": "11%",
+    "65+": "6%"
+   },
+   "Probably true": {
+    "Total": "34%",
+    "18-29": "32%",
+    "30-44": "43%",
+    "45-64": "34%",
+    "65+": "27%"
+   },
+   "Probably not true": {
+    "Total": "25%",
+    "18-29": "24%",
+    "30-44": "19%",
+    "45-64": "24%",
+    "65+": "33%"
+   },
+   "Definitely not true": {
+    "Total": "18%",
+    "18-29": "16%",
+    "30-44": "14%",
+    "45-64": "20%",
+    "65+": "22%"
+   },
+   "Not sure": {
+    "Total": "12%",
+    "18-29": "16%",
+    "30-44": "10%",
+    "45-64": "11%",
+    "65+": "13%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1124,
+   "18-29": 239,
+   "30-44": 227,
+   "45-64": 366,
+   "65+": 292
+  },
+  "item_statement": "Microwave ovens cause radiation exposure",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Intended myth is harmful radiation from microwave ovens; they emit non-ionizing radiation contained by shielding and do not make food radioactive. Wording is literally ambiguous.",
+  "key_contested": true,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 38,
+  "question_number": "3T",
+  "question_title": "Health Beliefs — Drinking warm water improves digestion",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "12%",
+    "18-29": "12%",
+    "30-44": "17%",
+    "45-64": "12%",
+    "65+": "5%"
+   },
+   "Probably true": {
+    "Total": "36%",
+    "18-29": "43%",
+    "30-44": "33%",
+    "45-64": "34%",
+    "65+": "37%"
+   },
+   "Probably not true": {
+    "Total": "17%",
+    "18-29": "16%",
+    "30-44": "16%",
+    "45-64": "16%",
+    "65+": "18%"
+   },
+   "Definitely not true": {
+    "Total": "6%",
+    "18-29": "5%",
+    "30-44": "4%",
+    "45-64": "4%",
+    "65+": "11%"
+   },
+   "Not sure": {
+    "Total": "30%",
+    "18-29": "24%",
+    "30-44": "30%",
+    "45-64": "34%",
+    "65+": "28%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1057,
+   "18-29": 214,
+   "30-44": 204,
+   "45-64": 370,
+   "65+": 269
+  },
+  "item_statement": "Drinking warm water improves digestion",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Little to no evidence warm water improves digestion.",
+  "key_contested": true,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 39,
+  "question_number": "3U",
+  "question_title": "Health Beliefs — Chocolate is an aphrodisiac",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "11%",
+    "18-29": "13%",
+    "30-44": "14%",
+    "45-64": "10%",
+    "65+": "6%"
+   },
+   "Probably true": {
+    "Total": "27%",
+    "18-29": "23%",
+    "30-44": "29%",
+    "45-64": "27%",
+    "65+": "30%"
+   },
+   "Probably not true": {
+    "Total": "22%",
+    "18-29": "20%",
+    "30-44": "17%",
+    "45-64": "24%",
+    "65+": "28%"
+   },
+   "Definitely not true": {
+    "Total": "12%",
+    "18-29": "10%",
+    "30-44": "10%",
+    "45-64": "12%",
+    "65+": "15%"
+   },
+   "Not sure": {
+    "Total": "28%",
+    "18-29": "35%",
+    "30-44": "29%",
+    "45-64": "27%",
+    "65+": "21%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1104,
+   "18-29": 224,
+   "30-44": 211,
+   "45-64": 377,
+   "65+": 292
+  },
+  "item_statement": "Chocolate is an aphrodisiac",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "No scientific evidence chocolate is an aphrodisiac.",
+  "key_contested": false,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 40,
+  "question_number": "3V",
+  "question_title": "Health Beliefs — Eating celery burns more calories than it contains",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "11%",
+    "18-29": "11%",
+    "30-44": "15%",
+    "45-64": "10%",
+    "65+": "8%"
+   },
+   "Probably true": {
+    "Total": "30%",
+    "18-29": "26%",
+    "30-44": "27%",
+    "45-64": "34%",
+    "65+": "32%"
+   },
+   "Probably not true": {
+    "Total": "18%",
+    "18-29": "20%",
+    "30-44": "21%",
+    "45-64": "11%",
+    "65+": "23%"
+   },
+   "Definitely not true": {
+    "Total": "9%",
+    "18-29": "11%",
+    "30-44": "11%",
+    "45-64": "10%",
+    "65+": "6%"
+   },
+   "Not sure": {
+    "Total": "31%",
+    "18-29": "31%",
+    "30-44": "26%",
+    "45-64": "35%",
+    "65+": "32%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1074,
+   "18-29": 227,
+   "30-44": 214,
+   "45-64": 348,
+   "65+": 285
+  },
+  "item_statement": "Eating celery burns more calories than it contains",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Negative-calorie food myth; digesting celery uses far fewer calories than it contains.",
+  "key_contested": false,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 41,
+  "question_number": "3W",
+  "question_title": "Health Beliefs — Shaving makes your hair grow back thicker",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "10%",
+    "18-29": "9%",
+    "30-44": "12%",
+    "45-64": "14%",
+    "65+": "5%"
+   },
+   "Probably true": {
+    "Total": "27%",
+    "18-29": "27%",
+    "30-44": "26%",
+    "45-64": "26%",
+    "65+": "28%"
+   },
+   "Probably not true": {
+    "Total": "21%",
+    "18-29": "22%",
+    "30-44": "17%",
+    "45-64": "22%",
+    "65+": "25%"
+   },
+   "Definitely not true": {
+    "Total": "26%",
+    "18-29": "23%",
+    "30-44": "30%",
+    "45-64": "25%",
+    "65+": "28%"
+   },
+   "Not sure": {
+    "Total": "15%",
+    "18-29": "18%",
+    "30-44": "15%",
+    "45-64": "14%",
+    "65+": "14%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1080,
+   "18-29": 212,
+   "30-44": 211,
+   "45-64": 363,
+   "65+": 294
+  },
+  "item_statement": "Shaving makes your hair grow back thicker",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "key_ref": "health_shaving_thicker",
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 42,
+  "question_number": "3X",
+  "question_title": "Health Beliefs — Eating carrots turns your skin orange",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "9%",
+    "18-29": "11%",
+    "30-44": "12%",
+    "45-64": "9%",
+    "65+": "6%"
+   },
+   "Probably true": {
+    "Total": "15%",
+    "18-29": "15%",
+    "30-44": "15%",
+    "45-64": "14%",
+    "65+": "17%"
+   },
+   "Probably not true": {
+    "Total": "20%",
+    "18-29": "17%",
+    "30-44": "15%",
+    "45-64": "22%",
+    "65+": "26%"
+   },
+   "Definitely not true": {
+    "Total": "47%",
+    "18-29": "50%",
+    "30-44": "45%",
+    "45-64": "48%",
+    "65+": "45%"
+   },
+   "Not sure": {
+    "Total": "8%",
+    "18-29": "6%",
+    "30-44": "14%",
+    "45-64": "7%",
+    "65+": "6%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1079,
+   "18-29": 228,
+   "30-44": 211,
+   "45-64": 378,
+   "65+": 262
+  },
+  "item_statement": "Eating carrots turns your skin orange",
+  "correct_option": "True (definitely/probably)",
+  "correct_options": [
+   "Definitely true",
+   "Probably true"
+  ],
+  "key_source": "candidates",
+  "key_ref": "health_carrots_orange_skin",
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 43,
+  "question_number": "3Y",
+  "question_title": "Health Beliefs — Drinking milk before bed helps with sleep",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "8%",
+    "18-29": "9%",
+    "30-44": "11%",
+    "45-64": "7%",
+    "65+": "6%"
+   },
+   "Probably true": {
+    "Total": "34%",
+    "18-29": "37%",
+    "30-44": "28%",
+    "45-64": "35%",
+    "65+": "37%"
+   },
+   "Probably not true": {
+    "Total": "25%",
+    "18-29": "22%",
+    "30-44": "28%",
+    "45-64": "20%",
+    "65+": "29%"
+   },
+   "Definitely not true": {
+    "Total": "9%",
+    "18-29": "11%",
+    "30-44": "12%",
+    "45-64": "8%",
+    "65+": "5%"
+   },
+   "Not sure": {
+    "Total": "24%",
+    "18-29": "21%",
+    "30-44": "21%",
+    "45-64": "30%",
+    "65+": "23%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1115,
+   "18-29": 227,
+   "30-44": 225,
+   "45-64": 368,
+   "65+": 295
+  },
+  "item_statement": "Drinking milk before bed helps with sleep",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Evidence that milk before bed improves sleep is weak and inconsistent.",
+  "key_contested": true,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 44,
+  "question_number": "3Z",
+  "question_title": "Health Beliefs — Carrots improve night vision",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "8%",
+    "18-29": "10%",
+    "30-44": "9%",
+    "45-64": "9%",
+    "65+": "5%"
+   },
+   "Probably true": {
+    "Total": "35%",
+    "18-29": "27%",
+    "30-44": "31%",
+    "45-64": "38%",
+    "65+": "41%"
+   },
+   "Probably not true": {
+    "Total": "24%",
+    "18-29": "28%",
+    "30-44": "20%",
+    "45-64": "21%",
+    "65+": "27%"
+   },
+   "Definitely not true": {
+    "Total": "15%",
+    "18-29": "16%",
+    "30-44": "23%",
+    "45-64": "12%",
+    "65+": "12%"
+   },
+   "Not sure": {
+    "Total": "18%",
+    "18-29": "19%",
+    "30-44": "17%",
+    "45-64": "20%",
+    "65+": "15%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1113,
+   "18-29": 226,
+   "30-44": 204,
+   "45-64": 386,
+   "65+": 297
+  },
+  "item_statement": "Carrots improve night vision",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "WWII propaganda origin; carrots only help night vision in vitamin-A deficiency.",
+  "key_contested": false,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 45,
+  "question_number": "3AA",
+  "question_title": "Health Beliefs — An apple a day keeps the doctor away",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "8%",
+    "18-29": "11%",
+    "30-44": "9%",
+    "45-64": "9%",
+    "65+": "3%"
+   },
+   "Probably true": {
+    "Total": "31%",
+    "18-29": "26%",
+    "30-44": "34%",
+    "45-64": "31%",
+    "65+": "34%"
+   },
+   "Probably not true": {
+    "Total": "28%",
+    "18-29": "27%",
+    "30-44": "25%",
+    "45-64": "27%",
+    "65+": "33%"
+   },
+   "Definitely not true": {
+    "Total": "25%",
+    "18-29": "28%",
+    "30-44": "20%",
+    "45-64": "26%",
+    "65+": "24%"
+   },
+   "Not sure": {
+    "Total": "8%",
+    "18-29": "8%",
+    "30-44": "12%",
+    "45-64": "7%",
+    "65+": "5%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1091,
+   "18-29": 225,
+   "30-44": 231,
+   "45-64": 371,
+   "65+": 264
+  },
+  "item_statement": "An apple a day keeps the doctor away",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Proverb; JAMA Intern Med 2015 found apple eaters did not have fewer doctor visits.",
+  "key_contested": true,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 46,
+  "question_number": "3AB",
+  "question_title": "Health Beliefs — Feed a cold, starve a fever",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "7%",
+    "18-29": "3%",
+    "30-44": "7%",
+    "45-64": "10%",
+    "65+": "8%"
+   },
+   "Probably true": {
+    "Total": "29%",
+    "18-29": "18%",
+    "30-44": "26%",
+    "45-64": "36%",
+    "65+": "32%"
+   },
+   "Probably not true": {
+    "Total": "22%",
+    "18-29": "25%",
+    "30-44": "21%",
+    "45-64": "18%",
+    "65+": "24%"
+   },
+   "Definitely not true": {
+    "Total": "15%",
+    "18-29": "16%",
+    "30-44": "15%",
+    "45-64": "12%",
+    "65+": "15%"
+   },
+   "Not sure": {
+    "Total": "28%",
+    "18-29": "37%",
+    "30-44": "31%",
+    "45-64": "24%",
+    "65+": "22%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1143,
+   "18-29": 239,
+   "30-44": 228,
+   "45-64": 375,
+   "65+": 301
+  },
+  "item_statement": "Feed a cold, starve a fever",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Folk saying; no medical support; hydration and nutrition advised for both.",
+  "key_contested": false,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 47,
+  "question_number": "3AC",
+  "question_title": "Health Beliefs — Chicken soup cures colds",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "7%",
+    "18-29": "9%",
+    "30-44": "10%",
+    "45-64": "7%",
+    "65+": "3%"
+   },
+   "Probably true": {
+    "Total": "32%",
+    "18-29": "38%",
+    "30-44": "26%",
+    "45-64": "33%",
+    "65+": "32%"
+   },
+   "Probably not true": {
+    "Total": "30%",
+    "18-29": "28%",
+    "30-44": "27%",
+    "45-64": "29%",
+    "65+": "35%"
+   },
+   "Definitely not true": {
+    "Total": "23%",
+    "18-29": "19%",
+    "30-44": "30%",
+    "45-64": "22%",
+    "65+": "21%"
+   },
+   "Not sure": {
+    "Total": "8%",
+    "18-29": "6%",
+    "30-44": "7%",
+    "45-64": "8%",
+    "65+": "9%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1097,
+   "18-29": 213,
+   "30-44": 232,
+   "45-64": 355,
+   "65+": 297
+  },
+  "item_statement": "Chicken soup cures colds",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Chicken soup may give mild symptomatic relief but does not cure colds.",
+  "key_contested": false,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 48,
+  "question_number": "3AD",
+  "question_title": "Health Beliefs — Eating chocolate causes acne",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "6%",
+    "18-29": "9%",
+    "30-44": "9%",
+    "45-64": "6%",
+    "65+": "2%"
+   },
+   "Probably true": {
+    "Total": "25%",
+    "18-29": "23%",
+    "30-44": "28%",
+    "45-64": "25%",
+    "65+": "23%"
+   },
+   "Probably not true": {
+    "Total": "33%",
+    "18-29": "34%",
+    "30-44": "29%",
+    "45-64": "34%",
+    "65+": "35%"
+   },
+   "Definitely not true": {
+    "Total": "21%",
+    "18-29": "19%",
+    "30-44": "17%",
+    "45-64": "21%",
+    "65+": "25%"
+   },
+   "Not sure": {
+    "Total": "15%",
+    "18-29": "15%",
+    "30-44": "17%",
+    "45-64": "14%",
+    "65+": "15%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1110,
+   "18-29": 212,
+   "30-44": 216,
+   "45-64": 381,
+   "65+": 301
+  },
+  "item_statement": "Eating chocolate causes acne",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Chocolate is not established as a cause of acne; evidence is weak and mixed.",
+  "key_contested": true,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 49,
+  "question_number": "3AE",
+  "question_title": "Health Beliefs — Toothpaste helps with acne",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "6%",
+    "18-29": "6%",
+    "30-44": "9%",
+    "45-64": "7%",
+    "65+": "0%"
+   },
+   "Probably true": {
+    "Total": "17%",
+    "18-29": "17%",
+    "30-44": "16%",
+    "45-64": "20%",
+    "65+": "13%"
+   },
+   "Probably not true": {
+    "Total": "26%",
+    "18-29": "28%",
+    "30-44": "25%",
+    "45-64": "24%",
+    "65+": "28%"
+   },
+   "Definitely not true": {
+    "Total": "23%",
+    "18-29": "24%",
+    "30-44": "25%",
+    "45-64": "18%",
+    "65+": "26%"
+   },
+   "Not sure": {
+    "Total": "28%",
+    "18-29": "25%",
+    "30-44": "25%",
+    "45-64": "31%",
+    "65+": "33%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1093,
+   "18-29": 222,
+   "30-44": 231,
+   "45-64": 370,
+   "65+": 270
+  },
+  "item_statement": "Toothpaste helps with acne",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Dermatologists advise against toothpaste on acne; no evidence of benefit, can irritate.",
+  "key_contested": false,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 50,
+  "question_number": "3AF",
+  "question_title": "Health Beliefs — Vaccines cause autism",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "6%",
+    "18-29": "7%",
+    "30-44": "5%",
+    "45-64": "7%",
+    "65+": "5%"
+   },
+   "Probably true": {
+    "Total": "14%",
+    "18-29": "9%",
+    "30-44": "16%",
+    "45-64": "14%",
+    "65+": "15%"
+   },
+   "Probably not true": {
+    "Total": "24%",
+    "18-29": "17%",
+    "30-44": "27%",
+    "45-64": "22%",
+    "65+": "29%"
+   },
+   "Definitely not true": {
+    "Total": "39%",
+    "18-29": "50%",
+    "30-44": "35%",
+    "45-64": "37%",
+    "65+": "36%"
+   },
+   "Not sure": {
+    "Total": "18%",
+    "18-29": "18%",
+    "30-44": "18%",
+    "45-64": "20%",
+    "65+": "16%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1087,
+   "18-29": 211,
+   "30-44": 223,
+   "45-64": 375,
+   "65+": 278
+  },
+  "item_statement": "Vaccines cause autism",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "key_ref": "health_vaccines_autism",
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 51,
+  "question_number": "3AG",
+  "question_title": "Health Beliefs — Applying butter to a burn helps it heal",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "6%",
+    "18-29": "3%",
+    "30-44": "8%",
+    "45-64": "9%",
+    "65+": "2%"
+   },
+   "Probably true": {
+    "Total": "18%",
+    "18-29": "18%",
+    "30-44": "16%",
+    "45-64": "21%",
+    "65+": "16%"
+   },
+   "Probably not true": {
+    "Total": "26%",
+    "18-29": "25%",
+    "30-44": "28%",
+    "45-64": "20%",
+    "65+": "31%"
+   },
+   "Definitely not true": {
+    "Total": "32%",
+    "18-29": "31%",
+    "30-44": "24%",
+    "45-64": "36%",
+    "65+": "37%"
+   },
+   "Not sure": {
+    "Total": "19%",
+    "18-29": "22%",
+    "30-44": "25%",
+    "45-64": "14%",
+    "65+": "15%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1125,
+   "18-29": 232,
+   "30-44": 217,
+   "45-64": 367,
+   "65+": 309
+  },
+  "item_statement": "Applying butter to a burn helps it heal",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Butter on burns traps heat and raises infection risk; first-aid guidance is cool water.",
+  "key_contested": false,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 52,
+  "question_number": "3AH",
+  "question_title": "Health Beliefs — Cracking your knuckles causes arthritis",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "6%",
+    "18-29": "5%",
+    "30-44": "7%",
+    "45-64": "7%",
+    "65+": "3%"
+   },
+   "Probably true": {
+    "Total": "21%",
+    "18-29": "18%",
+    "30-44": "20%",
+    "45-64": "22%",
+    "65+": "22%"
+   },
+   "Probably not true": {
+    "Total": "32%",
+    "18-29": "32%",
+    "30-44": "32%",
+    "45-64": "30%",
+    "65+": "37%"
+   },
+   "Definitely not true": {
+    "Total": "28%",
+    "18-29": "28%",
+    "30-44": "29%",
+    "45-64": "28%",
+    "65+": "25%"
+   },
+   "Not sure": {
+    "Total": "14%",
+    "18-29": "17%",
+    "30-44": "12%",
+    "45-64": "13%",
+    "65+": "14%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1065,
+   "18-29": 223,
+   "30-44": 209,
+   "45-64": 374,
+   "65+": 259
+  },
+  "item_statement": "Cracking your knuckles causes arthritis",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "key_ref": "health_knuckles_arthritis",
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 53,
+  "question_number": "3AI",
+  "question_title": "Health Beliefs — Sleeping with wet hair causes sickness",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "5%",
+    "18-29": "9%",
+    "30-44": "6%",
+    "45-64": "5%",
+    "65+": "1%"
+   },
+   "Probably true": {
+    "Total": "15%",
+    "18-29": "20%",
+    "30-44": "21%",
+    "45-64": "7%",
+    "65+": "12%"
+   },
+   "Probably not true": {
+    "Total": "28%",
+    "18-29": "25%",
+    "30-44": "26%",
+    "45-64": "33%",
+    "65+": "28%"
+   },
+   "Definitely not true": {
+    "Total": "42%",
+    "18-29": "34%",
+    "30-44": "37%",
+    "45-64": "45%",
+    "65+": "51%"
+   },
+   "Not sure": {
+    "Total": "10%",
+    "18-29": "12%",
+    "30-44": "10%",
+    "45-64": "10%",
+    "65+": "7%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1098,
+   "18-29": 222,
+   "30-44": 224,
+   "45-64": 377,
+   "65+": 275
+  },
+  "item_statement": "Sleeping with wet hair causes sickness",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "key_ref": "health_wet_hair_sickness",
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 54,
+  "question_number": "3AJ",
+  "question_title": "Health Beliefs — A teaspoon of sugar helps cure hiccups",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "5%",
+    "18-29": "10%",
+    "30-44": "3%",
+    "45-64": "6%",
+    "65+": "2%"
+   },
+   "Probably true": {
+    "Total": "11%",
+    "18-29": "11%",
+    "30-44": "11%",
+    "45-64": "12%",
+    "65+": "11%"
+   },
+   "Probably not true": {
+    "Total": "30%",
+    "18-29": "30%",
+    "30-44": "32%",
+    "45-64": "27%",
+    "65+": "33%"
+   },
+   "Definitely not true": {
+    "Total": "19%",
+    "18-29": "17%",
+    "30-44": "19%",
+    "45-64": "19%",
+    "65+": "22%"
+   },
+   "Not sure": {
+    "Total": "34%",
+    "18-29": "31%",
+    "30-44": "35%",
+    "45-64": "36%",
+    "65+": "31%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1059,
+   "18-29": 216,
+   "30-44": 223,
+   "45-64": 356,
+   "65+": 264
+  },
+  "item_statement": "A teaspoon of sugar helps cure hiccups",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Only anecdotal support (one small 1971 report); not an established cure.",
+  "key_contested": true,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 55,
+  "question_number": "3AK",
+  "question_title": "Health Beliefs — Microwaving food removes its nutrients",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "5%",
+    "18-29": "6%",
+    "30-44": "7%",
+    "45-64": "6%",
+    "65+": "2%"
+   },
+   "Probably true": {
+    "Total": "25%",
+    "18-29": "20%",
+    "30-44": "22%",
+    "45-64": "29%",
+    "65+": "27%"
+   },
+   "Probably not true": {
+    "Total": "30%",
+    "18-29": "26%",
+    "30-44": "32%",
+    "45-64": "29%",
+    "65+": "32%"
+   },
+   "Definitely not true": {
+    "Total": "23%",
+    "18-29": "31%",
+    "30-44": "20%",
+    "45-64": "18%",
+    "65+": "26%"
+   },
+   "Not sure": {
+    "Total": "17%",
+    "18-29": "17%",
+    "30-44": "19%",
+    "45-64": "18%",
+    "65+": "13%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1076,
+   "18-29": 212,
+   "30-44": 227,
+   "45-64": 368,
+   "65+": 269
+  },
+  "item_statement": "Microwaving food removes its nutrients",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Microwaving retains nutrients as well as or better than other cooking methods.",
+  "key_contested": true,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 56,
+  "question_number": "3AL",
+  "question_title": "Health Beliefs — Wearing a hat causes baldness",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "5%",
+    "18-29": "7%",
+    "30-44": "5%",
+    "45-64": "4%",
+    "65+": "5%"
+   },
+   "Probably true": {
+    "Total": "17%",
+    "18-29": "19%",
+    "30-44": "19%",
+    "45-64": "20%",
+    "65+": "10%"
+   },
+   "Probably not true": {
+    "Total": "26%",
+    "18-29": "26%",
+    "30-44": "25%",
+    "45-64": "28%",
+    "65+": "24%"
+   },
+   "Definitely not true": {
+    "Total": "39%",
+    "18-29": "35%",
+    "30-44": "40%",
+    "45-64": "33%",
+    "65+": "51%"
+   },
+   "Not sure": {
+    "Total": "13%",
+    "18-29": "13%",
+    "30-44": "11%",
+    "45-64": "16%",
+    "65+": "10%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1089,
+   "18-29": 223,
+   "30-44": 215,
+   "45-64": 373,
+   "65+": 278
+  },
+  "item_statement": "Wearing a hat causes baldness",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "key_ref": "health_hat_baldness",
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 57,
+  "question_number": "3AM",
+  "question_title": "Health Beliefs — Eating fish makes you smarter",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "5%",
+    "18-29": "10%",
+    "30-44": "6%",
+    "45-64": "3%",
+    "65+": "1%"
+   },
+   "Probably true": {
+    "Total": "19%",
+    "18-29": "22%",
+    "30-44": "21%",
+    "45-64": "15%",
+    "65+": "19%"
+   },
+   "Probably not true": {
+    "Total": "34%",
+    "18-29": "30%",
+    "30-44": "33%",
+    "45-64": "36%",
+    "65+": "36%"
+   },
+   "Definitely not true": {
+    "Total": "27%",
+    "18-29": "26%",
+    "30-44": "25%",
+    "45-64": "26%",
+    "65+": "34%"
+   },
+   "Not sure": {
+    "Total": "15%",
+    "18-29": "11%",
+    "30-44": "14%",
+    "45-64": "20%",
+    "65+": "10%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1124,
+   "18-29": 226,
+   "30-44": 235,
+   "45-64": 382,
+   "65+": 281
+  },
+  "item_statement": "Eating fish makes you smarter",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Fish/omega-3 intake is associated with cognitive outcomes but is not shown to make people smarter.",
+  "key_contested": true,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 58,
+  "question_number": "3AN",
+  "question_title": "Health Beliefs — Sleeping with a fan on causes sickness",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "4%",
+    "18-29": "8%",
+    "30-44": "5%",
+    "45-64": "3%",
+    "65+": "0%"
+   },
+   "Probably true": {
+    "Total": "12%",
+    "18-29": "19%",
+    "30-44": "12%",
+    "45-64": "12%",
+    "65+": "3%"
+   },
+   "Probably not true": {
+    "Total": "27%",
+    "18-29": "29%",
+    "30-44": "31%",
+    "45-64": "21%",
+    "65+": "28%"
+   },
+   "Definitely not true": {
+    "Total": "49%",
+    "18-29": "32%",
+    "30-44": "46%",
+    "45-64": "54%",
+    "65+": "63%"
+   },
+   "Not sure": {
+    "Total": "10%",
+    "18-29": "13%",
+    "30-44": "7%",
+    "45-64": "11%",
+    "65+": "7%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1111,
+   "18-29": 238,
+   "30-44": 223,
+   "45-64": 374,
+   "65+": 276
+  },
+  "item_statement": "Sleeping with a fan on causes sickness",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Fan-induced illness (\"fan death\") is a myth.",
+  "key_contested": false,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 59,
+  "question_number": "3AO",
+  "question_title": "Health Beliefs — Sleeping with onions in your socks removes toxins",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "4%",
+    "18-29": "5%",
+    "30-44": "6%",
+    "45-64": "4%",
+    "65+": "1%"
+   },
+   "Probably true": {
+    "Total": "14%",
+    "18-29": "19%",
+    "30-44": "17%",
+    "45-64": "13%",
+    "65+": "7%"
+   },
+   "Probably not true": {
+    "Total": "25%",
+    "18-29": "24%",
+    "30-44": "16%",
+    "45-64": "27%",
+    "65+": "33%"
+   },
+   "Definitely not true": {
+    "Total": "37%",
+    "18-29": "34%",
+    "30-44": "39%",
+    "45-64": "35%",
+    "65+": "39%"
+   },
+   "Not sure": {
+    "Total": "21%",
+    "18-29": "18%",
+    "30-44": "22%",
+    "45-64": "22%",
+    "65+": "21%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1121,
+   "18-29": 221,
+   "30-44": 231,
+   "45-64": 382,
+   "65+": 287
+  },
+  "item_statement": "Sleeping with onions in your socks removes toxins",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "No evidence onions in socks remove toxins or treat illness.",
+  "key_contested": false,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 60,
+  "question_number": "3AP",
+  "question_title": "Health Beliefs — Swallowed gum stays in your stomach for seven years",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "4%",
+    "18-29": "5%",
+    "30-44": "6%",
+    "45-64": "2%",
+    "65+": "2%"
+   },
+   "Probably true": {
+    "Total": "9%",
+    "18-29": "10%",
+    "30-44": "14%",
+    "45-64": "7%",
+    "65+": "4%"
+   },
+   "Probably not true": {
+    "Total": "23%",
+    "18-29": "22%",
+    "30-44": "18%",
+    "45-64": "24%",
+    "65+": "25%"
+   },
+   "Definitely not true": {
+    "Total": "50%",
+    "18-29": "53%",
+    "30-44": "50%",
+    "45-64": "47%",
+    "65+": "51%"
+   },
+   "Not sure": {
+    "Total": "15%",
+    "18-29": "10%",
+    "30-44": "12%",
+    "45-64": "20%",
+    "65+": "17%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1110,
+   "18-29": 227,
+   "30-44": 222,
+   "45-64": 401,
+   "65+": 260
+  },
+  "item_statement": "Swallowed gum stays in your stomach for seven years",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "key_ref": "health_gum_seven_years",
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 61,
+  "question_number": "3AQ",
+  "question_title": "Health Beliefs — Touching frogs causes warts",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "4%",
+    "18-29": "5%",
+    "30-44": "7%",
+    "45-64": "2%",
+    "65+": "0%"
+   },
+   "Probably true": {
+    "Total": "11%",
+    "18-29": "14%",
+    "30-44": "16%",
+    "45-64": "11%",
+    "65+": "4%"
+   },
+   "Probably not true": {
+    "Total": "24%",
+    "18-29": "28%",
+    "30-44": "20%",
+    "45-64": "23%",
+    "65+": "27%"
+   },
+   "Definitely not true": {
+    "Total": "47%",
+    "18-29": "35%",
+    "30-44": "39%",
+    "45-64": "51%",
+    "65+": "63%"
+   },
+   "Not sure": {
+    "Total": "14%",
+    "18-29": "19%",
+    "30-44": "17%",
+    "45-64": "14%",
+    "65+": "6%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1072,
+   "18-29": 202,
+   "30-44": 220,
+   "45-64": 378,
+   "65+": 272
+  },
+  "item_statement": "Touching frogs causes warts",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "key_ref": "health_frogs_warts",
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 62,
+  "question_number": "3AR",
+  "question_title": "Health Beliefs — Wearing copper jewelry relieves arthritis",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "3%",
+    "18-29": "4%",
+    "30-44": "4%",
+    "45-64": "4%",
+    "65+": "1%"
+   },
+   "Probably true": {
+    "Total": "16%",
+    "18-29": "12%",
+    "30-44": "12%",
+    "45-64": "18%",
+    "65+": "19%"
+   },
+   "Probably not true": {
+    "Total": "32%",
+    "18-29": "27%",
+    "30-44": "34%",
+    "45-64": "30%",
+    "65+": "37%"
+   },
+   "Definitely not true": {
+    "Total": "24%",
+    "18-29": "27%",
+    "30-44": "28%",
+    "45-64": "22%",
+    "65+": "22%"
+   },
+   "Not sure": {
+    "Total": "25%",
+    "18-29": "30%",
+    "30-44": "22%",
+    "45-64": "26%",
+    "65+": "21%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1069,
+   "18-29": 218,
+   "30-44": 221,
+   "45-64": 349,
+   "65+": 281
+  },
+  "item_statement": "Wearing copper jewelry relieves arthritis",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Randomized trials show copper bracelets do not relieve arthritis.",
+  "key_contested": false,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 63,
+  "question_number": "3AS",
+  "question_title": "Health Beliefs — Hair of the dog cures hangovers",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "3%",
+    "18-29": "4%",
+    "30-44": "6%",
+    "45-64": "2%",
+    "65+": "2%"
+   },
+   "Probably true": {
+    "Total": "10%",
+    "18-29": "7%",
+    "30-44": "7%",
+    "45-64": "13%",
+    "65+": "9%"
+   },
+   "Probably not true": {
+    "Total": "21%",
+    "18-29": "18%",
+    "30-44": "18%",
+    "45-64": "24%",
+    "65+": "23%"
+   },
+   "Definitely not true": {
+    "Total": "45%",
+    "18-29": "50%",
+    "30-44": "43%",
+    "45-64": "37%",
+    "65+": "53%"
+   },
+   "Not sure": {
+    "Total": "21%",
+    "18-29": "21%",
+    "30-44": "26%",
+    "45-64": "23%",
+    "65+": "13%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1084,
+   "18-29": 220,
+   "30-44": 203,
+   "45-64": 369,
+   "65+": 292
+  },
+  "item_statement": "Hair of the dog cures hangovers",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "More alcohol only delays hangover symptoms; does not cure them.",
+  "key_contested": false,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 64,
+  "question_number": "3AT",
+  "question_title": "Health Beliefs — Placing raw steak on a black eye helps it heal",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "3%",
+    "18-29": "3%",
+    "30-44": "5%",
+    "45-64": "3%",
+    "65+": "2%"
+   },
+   "Probably true": {
+    "Total": "18%",
+    "18-29": "11%",
+    "30-44": "19%",
+    "45-64": "22%",
+    "65+": "16%"
+   },
+   "Probably not true": {
+    "Total": "26%",
+    "18-29": "20%",
+    "30-44": "21%",
+    "45-64": "27%",
+    "65+": "33%"
+   },
+   "Definitely not true": {
+    "Total": "30%",
+    "18-29": "45%",
+    "30-44": "32%",
+    "45-64": "26%",
+    "65+": "21%"
+   },
+   "Not sure": {
+    "Total": "23%",
+    "18-29": "21%",
+    "30-44": "23%",
+    "45-64": "22%",
+    "65+": "28%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1070,
+   "18-29": 203,
+   "30-44": 214,
+   "45-64": 366,
+   "65+": 287
+  },
+  "item_statement": "Placing raw steak on a black eye helps it heal",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Raw steak gives no benefit beyond cold and risks infection.",
+  "key_contested": false,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 65,
+  "question_number": "3AU",
+  "question_title": "Health Beliefs — Drinking coffee stunts your growth",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "3%",
+    "18-29": "5%",
+    "30-44": "6%",
+    "45-64": "1%",
+    "65+": "0%"
+   },
+   "Probably true": {
+    "Total": "9%",
+    "18-29": "21%",
+    "30-44": "11%",
+    "45-64": "3%",
+    "65+": "2%"
+   },
+   "Probably not true": {
+    "Total": "32%",
+    "18-29": "27%",
+    "30-44": "34%",
+    "45-64": "32%",
+    "65+": "33%"
+   },
+   "Definitely not true": {
+    "Total": "42%",
+    "18-29": "27%",
+    "30-44": "30%",
+    "45-64": "50%",
+    "65+": "57%"
+   },
+   "Not sure": {
+    "Total": "15%",
+    "18-29": "19%",
+    "30-44": "18%",
+    "45-64": "13%",
+    "65+": "8%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1077,
+   "18-29": 197,
+   "30-44": 233,
+   "45-64": 365,
+   "65+": 282
+  },
+  "item_statement": "Drinking coffee stunts your growth",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "key_ref": "health_coffee_stunts_growth",
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 66,
+  "question_number": "3AV",
+  "question_title": "Health Beliefs — Masturbation can cause blindness",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "2%",
+    "18-29": "2%",
+    "30-44": "4%",
+    "45-64": "2%",
+    "65+": "1%"
+   },
+   "Probably true": {
+    "Total": "2%",
+    "18-29": "5%",
+    "30-44": "1%",
+    "45-64": "2%",
+    "65+": "0%"
+   },
+   "Probably not true": {
+    "Total": "12%",
+    "18-29": "18%",
+    "30-44": "11%",
+    "45-64": "10%",
+    "65+": "8%"
+   },
+   "Definitely not true": {
+    "Total": "76%",
+    "18-29": "66%",
+    "30-44": "76%",
+    "45-64": "78%",
+    "65+": "84%"
+   },
+   "Not sure": {
+    "Total": "8%",
+    "18-29": "9%",
+    "30-44": "8%",
+    "45-64": "7%",
+    "65+": "6%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1121,
+   "18-29": 230,
+   "30-44": 221,
+   "45-64": 380,
+   "65+": 290
+  },
+  "item_statement": "Masturbation can cause blindness",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "extractor",
+  "key_justification": "No evidence masturbation causes blindness.",
+  "key_contested": false,
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 67,
+  "question_number": "3AW",
+  "question_title": "Health Beliefs — Swallowed seeds grow in your stomach",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "2%",
+    "18-29": "3%",
+    "30-44": "2%",
+    "45-64": "2%",
+    "65+": "0%"
+   },
+   "Probably true": {
+    "Total": "3%",
+    "18-29": "6%",
+    "30-44": "4%",
+    "45-64": "1%",
+    "65+": "1%"
+   },
+   "Probably not true": {
+    "Total": "12%",
+    "18-29": "8%",
+    "30-44": "10%",
+    "45-64": "14%",
+    "65+": "14%"
+   },
+   "Definitely not true": {
+    "Total": "77%",
+    "18-29": "76%",
+    "30-44": "76%",
+    "45-64": "79%",
+    "65+": "77%"
+   },
+   "Not sure": {
+    "Total": "6%",
+    "18-29": "6%",
+    "30-44": "9%",
+    "45-64": "4%",
+    "65+": "7%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1074,
+   "18-29": 207,
+   "30-44": 223,
+   "45-64": 366,
+   "65+": 278
+  },
+  "item_statement": "Swallowed seeds grow in your stomach",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "key_ref": "health_swallowed_seeds_grow",
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "Common_Health_Beliefs_poll_results.pdf",
+  "page": 68,
+  "question_number": "3AX",
+  "question_title": "Health Beliefs — Crossing your eyes will make them stay that way",
+  "question_text": "Do you think the following is. . . ?",
+  "options": {
+   "Definitely true": {
+    "Total": "2%",
+    "18-29": "2%",
+    "30-44": "2%",
+    "45-64": "1%",
+    "65+": "1%"
+   },
+   "Probably true": {
+    "Total": "6%",
+    "18-29": "11%",
+    "30-44": "9%",
+    "45-64": "3%",
+    "65+": "4%"
+   },
+   "Probably not true": {
+    "Total": "24%",
+    "18-29": "21%",
+    "30-44": "26%",
+    "45-64": "20%",
+    "65+": "32%"
+   },
+   "Definitely not true": {
+    "Total": "59%",
+    "18-29": "51%",
+    "30-44": "56%",
+    "45-64": "65%",
+    "65+": "60%"
+   },
+   "Not sure": {
+    "Total": "9%",
+    "18-29": "15%",
+    "30-44": "8%",
+    "45-64": "10%",
+    "65+": "4%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1057,
+   "18-29": 215,
+   "30-44": 231,
+   "45-64": 357,
+   "65+": 254
+  },
+  "item_statement": "Crossing your eyes will make them stay that way",
+  "correct_option": "Not true (definitely/probably)",
+  "correct_options": [
+   "Probably not true",
+   "Definitely not true"
+  ],
+  "key_source": "candidates",
+  "key_ref": "health_crossed_eyes_stay",
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "crosstabs_Civics_Test.pdf",
+  "page": 1,
+  "question_number": "1",
+  "question_title": "Freedom of Religion",
+  "question_text": "What is freedom of religion?",
+  "options": {
+   "No one can practice a religion": {
+    "Total": "3%",
+    "18-29": "7%",
+    "30-44": "5%",
+    "45-64": "3%",
+    "65+": "0%"
+   },
+   "You can practice any religion, or not practice a religion": {
+    "Total": "88%",
+    "18-29": "77%",
+    "30-44": "81%",
+    "45-64": "92%",
+    "65+": "99%"
+   },
+   "You can’t choose the time you practice your religion": {
+    "Total": "5%",
+    "18-29": "10%",
+    "30-44": "7%",
+    "45-64": "4%",
+    "65+": "0%"
+   },
+   "You must choose a religion": {
+    "Total": "4%",
+    "18-29": "7%",
+    "30-44": "7%",
+    "45-64": "2%",
+    "65+": "1%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 977,
+   "18-29": 196,
+   "30-44": 208,
+   "45-64": 363,
+   "65+": 210
+  },
+  "correct_option": "You can practice any religion, or not practice a religion",
+  "correct_options": [
+   "You can practice any religion, or not practice a religion"
+  ],
+  "key_source": "extractor",
+  "key_justification": "USCIS civics answer to \"What is freedom of religion?\"",
+  "key_contested": false
+ },
+ {
+  "poll": "crosstabs_Civics_Test.pdf",
+  "page": 3,
+  "question_number": "2",
+  "question_title": "Two Rights in the United States",
+  "question_text": "What are two rights of everyone living in the United States?",
+  "options": {
+   "Freedom of speech and freedom to run for president": {
+    "Total": "6%",
+    "18-29": "10%",
+    "30-44": "5%",
+    "45-64": "4%",
+    "65+": "3%"
+   },
+   "Freedom of religion and freedom to make treaties with other countries": {
+    "Total": "5%",
+    "18-29": "7%",
+    "30-44": "10%",
+    "45-64": "2%",
+    "65+": "0%"
+   },
+   "Freedom of speech and freedom of religion": {
+    "Total": "86%",
+    "18-29": "74%",
+    "30-44": "79%",
+    "45-64": "93%",
+    "65+": "96%"
+   },
+   "Freedom to petition the government and freedom to disobey traffic laws": {
+    "Total": "4%",
+    "18-29": "9%",
+    "30-44": "6%",
+    "45-64": "1%",
+    "65+": "0%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 984,
+   "18-29": 201,
+   "30-44": 209,
+   "45-64": 364,
+   "65+": 210
+  },
+  "correct_option": "Freedom of speech and freedom of religion",
+  "correct_options": [
+   "Freedom of speech and freedom of religion"
+  ],
+  "key_source": "extractor",
+  "key_justification": "USCIS answer lists freedom of expression/speech and religion; other options contain a false right.",
+  "key_contested": false
+ },
+ {
+  "poll": "crosstabs_Civics_Test.pdf",
+  "page": 5,
+  "question_number": "3",
+  "question_title": "First President",
+  "question_text": "Who was the first President?",
+  "options": {
+   "Thomas Jefferson": {
+    "Total": "3%",
+    "18-29": "6%",
+    "30-44": "3%",
+    "45-64": "2%",
+    "65+": "1%"
+   },
+   "George Washington": {
+    "Total": "87%",
+    "18-29": "77%",
+    "30-44": "81%",
+    "45-64": "90%",
+    "65+": "97%"
+   },
+   "Abraham Lincoln": {
+    "Total": "6%",
+    "18-29": "8%",
+    "30-44": "10%",
+    "45-64": "6%",
+    "65+": "2%"
+   },
+   "John Adams": {
+    "Total": "4%",
+    "18-29": "8%",
+    "30-44": "6%",
+    "45-64": "2%",
+    "65+": "1%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 981,
+   "18-29": 195,
+   "30-44": 209,
+   "45-64": 365,
+   "65+": 212
+  },
+  "correct_option": "George Washington",
+  "correct_options": [
+   "George Washington"
+  ],
+  "key_source": "candidates",
+  "key_ref": "civics_first_president"
+ },
+ {
+  "poll": "crosstabs_Civics_Test.pdf",
+  "page": 6,
+  "question_number": "4",
+  "question_title": "Two Major Political Parties",
+  "question_text": "What are the two major political parties in the United States?",
+  "options": {
+   "American and Blue-Moose": {
+    "Total": "3%",
+    "18-29": "5%",
+    "30-44": "5%",
+    "45-64": "1%",
+    "65+": "0%"
+   },
+   "Democratic and Republican": {
+    "Total": "91%",
+    "18-29": "79%",
+    "30-44": "86%",
+    "45-64": "96%",
+    "65+": "100%"
+   },
+   "Democratic-Republican and Whigs": {
+    "Total": "4%",
+    "18-29": "11%",
+    "30-44": "4%",
+    "45-64": "2%",
+    "65+": "0%"
+   },
+   "Reform and Green": {
+    "Total": "3%",
+    "18-29": "6%",
+    "30-44": "5%",
+    "45-64": "1%",
+    "65+": "0%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 983,
+   "18-29": 198,
+   "30-44": 211,
+   "45-64": 364,
+   "65+": 210
+  },
+  "correct_option": "Democratic and Republican",
+  "correct_options": [
+   "Democratic and Republican"
+  ],
+  "key_source": "extractor",
+  "key_justification": "The two major U.S. parties.",
+  "key_contested": false
+ },
+ {
+  "poll": "crosstabs_Civics_Test.pdf",
+  "page": 7,
+  "question_number": "5",
+  "question_title": "Two Parts of Congress",
+  "question_text": "What are the two parts of the U.S. Congress?",
+  "options": {
+   "The Senate and the courts": {
+    "Total": "4%",
+    "18-29": "9%",
+    "30-44": "7%",
+    "45-64": "3%",
+    "65+": "0%"
+   },
+   "The Senate and the House of Representatives": {
+    "Total": "85%",
+    "18-29": "68%",
+    "30-44": "78%",
+    "45-64": "91%",
+    "65+": "99%"
+   },
+   "The House of Representatives and the courts": {
+    "Total": "5%",
+    "18-29": "12%",
+    "30-44": "8%",
+    "45-64": "3%",
+    "65+": "0%"
+   },
+   "The House of Lords and the House of Commons": {
+    "Total": "5%",
+    "18-29": "11%",
+    "30-44": "6%",
+    "45-64": "3%",
+    "65+": "1%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 980,
+   "18-29": 199,
+   "30-44": 208,
+   "45-64": 363,
+   "65+": 210
+  },
+  "correct_option": "The Senate and the House of Representatives",
+  "correct_options": [
+   "The Senate and the House of Representatives"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Article I: Congress is the Senate and House.",
+  "key_contested": false
+ },
+ {
+  "poll": "crosstabs_Civics_Test.pdf",
+  "page": 9,
+  "question_number": "6",
+  "question_title": "Declaration of Independence",
+  "question_text": "What did the Declaration of Independence do?",
+  "options": {
+   "Gave women the right to vote": {
+    "Total": "6%",
+    "18-29": "9%",
+    "30-44": "9%",
+    "45-64": "6%",
+    "65+": "0%"
+   },
+   "Declared our independence from France": {
+    "Total": "7%",
+    "18-29": "10%",
+    "30-44": "9%",
+    "45-64": "7%",
+    "65+": "2%"
+   },
+   "Freed the slaves": {
+    "Total": "9%",
+    "18-29": "12%",
+    "30-44": "13%",
+    "45-64": "7%",
+    "65+": "6%"
+   },
+   "Declared our independence from Great Britain": {
+    "Total": "78%",
+    "18-29": "68%",
+    "30-44": "70%",
+    "45-64": "80%",
+    "65+": "92%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 978,
+   "18-29": 199,
+   "30-44": 208,
+   "45-64": 361,
+   "65+": 210
+  },
+  "correct_option": "Declared our independence from Great Britain",
+  "correct_options": [
+   "Declared our independence from Great Britain"
+  ],
+  "key_source": "candidates",
+  "key_ref": "civics_declaration_did"
+ },
+ {
+  "poll": "crosstabs_Civics_Test.pdf",
+  "page": 10,
+  "question_number": "7",
+  "question_title": "What Benjamin Franklin Is Famous For",
+  "question_text": "What is one thing Benjamin Franklin is famous for?",
+  "options": {
+   "Inventor of the airplane": {
+    "Total": "4%",
+    "18-29": "8%",
+    "30-44": "6%",
+    "45-64": "3%",
+    "65+": "2%"
+   },
+   "U.S. diplomat": {
+    "Total": "46%",
+    "18-29": "33%",
+    "30-44": "36%",
+    "45-64": "51%",
+    "65+": "61%"
+   },
+   "Youngest member of the Constitutional Convention": {
+    "Total": "29%",
+    "18-29": "31%",
+    "30-44": "32%",
+    "45-64": "26%",
+    "65+": "27%"
+   },
+   "Third president of the United States": {
+    "Total": "21%",
+    "18-29": "28%",
+    "30-44": "27%",
+    "45-64": "21%",
+    "65+": "10%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 975,
+   "18-29": 193,
+   "30-44": 208,
+   "45-64": 364,
+   "65+": 210
+  },
+  "correct_option": "U.S. diplomat",
+  "correct_options": [
+   "U.S. diplomat"
+  ],
+  "key_source": "candidates",
+  "key_ref": "civics_franklin_youngest"
+ },
+ {
+  "poll": "crosstabs_Civics_Test.pdf",
+  "page": 11,
+  "question_number": "8",
+  "question_title": "Who Vetoes Bills",
+  "question_text": "Who vetoes bills?",
+  "options": {
+   "The Speaker of the House": {
+    "Total": "13%",
+    "18-29": "17%",
+    "30-44": "22%",
+    "45-64": "11%",
+    "65+": "3%"
+   },
+   "The President": {
+    "Total": "78%",
+    "18-29": "64%",
+    "30-44": "66%",
+    "45-64": "84%",
+    "65+": "95%"
+   },
+   "The Vice President": {
+    "Total": "5%",
+    "18-29": "10%",
+    "30-44": "9%",
+    "45-64": "3%",
+    "65+": "1%"
+   },
+   "The President Pro Tempore": {
+    "Total": "4%",
+    "18-29": "9%",
+    "30-44": "3%",
+    "45-64": "3%",
+    "65+": "1%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 975,
+   "18-29": 195,
+   "30-44": 207,
+   "45-64": 362,
+   "65+": 211
+  },
+  "correct_option": "The President",
+  "correct_options": [
+   "The President"
+  ],
+  "key_source": "candidates",
+  "key_ref": "civics_who_vetoes"
+ },
+ {
+  "poll": "crosstabs_Civics_Test.pdf",
+  "page": 12,
+  "question_number": "9",
+  "question_title": "How Old Citizens Have To Be To Vote for President",
+  "question_text": "How old do citizens have to be to vote for President?",
+  "options": {
+   "35 and older": {
+    "Total": "7%",
+    "18-29": "13%",
+    "30-44": "8%",
+    "45-64": "4%",
+    "65+": "6%"
+   },
+   "16 and older": {
+    "Total": "3%",
+    "18-29": "7%",
+    "30-44": "4%",
+    "45-64": "2%",
+    "65+": "1%"
+   },
+   "18 and older": {
+    "Total": "80%",
+    "18-29": "68%",
+    "30-44": "79%",
+    "45-64": "88%",
+    "65+": "81%"
+   },
+   "21 and older": {
+    "Total": "9%",
+    "18-29": "12%",
+    "30-44": "9%",
+    "45-64": "6%",
+    "65+": "12%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 984,
+   "18-29": 196,
+   "30-44": 211,
+   "45-64": 365,
+   "65+": 212
+  },
+  "correct_option": "18 and older",
+  "correct_options": [
+   "18 and older"
+  ],
+  "key_source": "candidates",
+  "key_ref": "civics_voting_age"
+ },
+ {
+  "poll": "crosstabs_Civics_Test.pdf",
+  "page": 13,
+  "question_number": "10",
+  "question_title": "Who Wrote the Declaration of Independence",
+  "question_text": "Who wrote the Declaration of Independence?",
+  "options": {
+   "James Madison": {
+    "Total": "10%",
+    "18-29": "13%",
+    "30-44": "8%",
+    "45-64": "7%",
+    "65+": "15%"
+   },
+   "Thomas Jefferson": {
+    "Total": "72%",
+    "18-29": "56%",
+    "30-44": "67%",
+    "45-64": "79%",
+    "65+": "81%"
+   },
+   "Abraham Lincoln": {
+    "Total": "7%",
+    "18-29": "11%",
+    "30-44": "8%",
+    "45-64": "7%",
+    "65+": "1%"
+   },
+   "George Washington": {
+    "Total": "11%",
+    "18-29": "20%",
+    "30-44": "17%",
+    "45-64": "6%",
+    "65+": "3%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 978,
+   "18-29": 198,
+   "30-44": 210,
+   "45-64": 362,
+   "65+": 208
+  },
+  "correct_option": "Thomas Jefferson",
+  "correct_options": [
+   "Thomas Jefferson"
+  ],
+  "key_source": "candidates",
+  "key_ref": "civics_declaration_author"
+ },
+ {
+  "poll": "crosstabs_Civics_Test.pdf",
+  "page": 14,
+  "question_number": "11",
+  "question_title": "Name Three Original States",
+  "question_text": "There were 13 original states. Name three.",
+  "options": {
+   "Washington, Oregon, and California": {
+    "Total": "8%",
+    "18-29": "15%",
+    "30-44": "14%",
+    "45-64": "6%",
+    "65+": "0%"
+   },
+   "New York, Kentucky, and Georgia": {
+    "Total": "11%",
+    "18-29": "18%",
+    "30-44": "12%",
+    "45-64": "7%",
+    "65+": "8%"
+   },
+   "Virginia, North Carolina, and Florida": {
+    "Total": "8%",
+    "18-29": "11%",
+    "30-44": "15%",
+    "45-64": "5%",
+    "65+": "1%"
+   },
+   "Maryland, Virginia, and North Carolina": {
+    "Total": "73%",
+    "18-29": "55%",
+    "30-44": "59%",
+    "45-64": "82%",
+    "65+": "90%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 974,
+   "18-29": 195,
+   "30-44": 206,
+   "45-64": 364,
+   "65+": 209
+  },
+  "correct_option": "Maryland, Virginia, and North Carolina",
+  "correct_options": [
+   "Maryland, Virginia, and North Carolina"
+  ],
+  "key_source": "candidates",
+  "key_ref": "civics_original_states"
+ },
+ {
+  "poll": "crosstabs_Civics_Test.pdf",
+  "page": 15,
+  "question_number": "12",
+  "question_title": "Name Branch of Government",
+  "question_text": "Name one branch or part of the government.",
+  "options": {
+   "State government": {
+    "Total": "8%",
+    "18-29": "13%",
+    "30-44": "13%",
+    "45-64": "6%",
+    "65+": "0%"
+   },
+   "United Nations": {
+    "Total": "5%",
+    "18-29": "11%",
+    "30-44": "6%",
+    "45-64": "2%",
+    "65+": "2%"
+   },
+   "Congress": {
+    "Total": "83%",
+    "18-29": "64%",
+    "30-44": "76%",
+    "45-64": "90%",
+    "65+": "98%"
+   },
+   "Parliament": {
+    "Total": "4%",
+    "18-29": "11%",
+    "30-44": "5%",
+    "45-64": "2%",
+    "65+": "0%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 983,
+   "18-29": 197,
+   "30-44": 210,
+   "45-64": 364,
+   "65+": 212
+  },
+  "correct_option": "Congress",
+  "correct_options": [
+   "Congress"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Congress is a branch of the federal government (USCIS answer); others are not.",
+  "key_contested": false
+ },
+ {
+  "poll": "crosstabs_Civics_Test.pdf",
+  "page": 16,
+  "question_number": "13",
+  "question_title": "When Men Register Selective Service",
+  "question_text": "When must all men register for the Selective Service?",
+  "options": {
+   "At any age": {
+    "Total": "2%",
+    "18-29": "6%",
+    "30-44": "3%",
+    "45-64": "0%",
+    "65+": "0%"
+   },
+   "Between 17 and 26": {
+    "Total": "60%",
+    "18-29": "60%",
+    "30-44": "65%",
+    "45-64": "63%",
+    "65+": "50%"
+   },
+   "At age 16": {
+    "Total": "11%",
+    "18-29": "13%",
+    "30-44": "10%",
+    "45-64": "12%",
+    "65+": "8%"
+   },
+   "Men do not have to register": {
+    "Total": "27%",
+    "18-29": "20%",
+    "30-44": "23%",
+    "45-64": "24%",
+    "65+": "41%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 974,
+   "18-29": 193,
+   "30-44": 208,
+   "45-64": 363,
+   "65+": 210
+  },
+  "correct_option": "Between 17 and 26",
+  "correct_options": [
+   "Between 17 and 26"
+  ],
+  "key_source": "extractor",
+  "key_justification": "USCIS answer is \"at age 18 / between 18 and 26\"; \"Between 17 and 26\" is the only option consistent with it (options written by YouGov).",
+  "key_contested": true
+ },
+ {
+  "poll": "crosstabs_Civics_Test.pdf",
+  "page": 17,
+  "question_number": "14",
+  "question_title": "Who Signs Bills",
+  "question_text": "Who signs bills to become laws?",
+  "options": {
+   "The Secretary of State": {
+    "Total": "5%",
+    "18-29": "10%",
+    "30-44": "9%",
+    "45-64": "3%",
+    "65+": "1%"
+   },
+   "The Vice President": {
+    "Total": "4%",
+    "18-29": "7%",
+    "30-44": "7%",
+    "45-64": "3%",
+    "65+": "1%"
+   },
+   "The President": {
+    "Total": "82%",
+    "18-29": "64%",
+    "30-44": "74%",
+    "45-64": "89%",
+    "65+": "96%"
+   },
+   "The Chief Justice of the Supreme Court": {
+    "Total": "9%",
+    "18-29": "19%",
+    "30-44": "10%",
+    "45-64": "5%",
+    "65+": "2%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 982,
+   "18-29": 198,
+   "30-44": 210,
+   "45-64": 364,
+   "65+": 210
+  },
+  "correct_option": "The President",
+  "correct_options": [
+   "The President"
+  ],
+  "key_source": "candidates",
+  "key_ref": "civics_signs_bills"
+ },
+ {
+  "poll": "crosstabs_Civics_Test.pdf",
+  "page": 18,
+  "question_number": "15",
+  "question_title": "House Voting Members",
+  "question_text": "The House of Representatives has how many voting members?",
+  "options": {
+   "200": {
+    "Total": "15%",
+    "18-29": "20%",
+    "30-44": "25%",
+    "45-64": "13%",
+    "65+": "5%"
+   },
+   "441": {
+    "Total": "11%",
+    "18-29": "14%",
+    "30-44": "13%",
+    "45-64": "12%",
+    "65+": "7%"
+   },
+   "100": {
+    "Total": "13%",
+    "18-29": "16%",
+    "30-44": "19%",
+    "45-64": "12%",
+    "65+": "7%"
+   },
+   "435": {
+    "Total": "60%",
+    "18-29": "50%",
+    "30-44": "44%",
+    "45-64": "63%",
+    "65+": "81%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 974,
+   "18-29": 194,
+   "30-44": 209,
+   "45-64": 361,
+   "65+": 210
+  },
+  "correct_option": "435",
+  "correct_options": [
+   "435"
+  ],
+  "key_source": "candidates",
+  "key_ref": "civics_house_size"
+ },
+ {
+  "poll": "crosstabs_Civics_Test.pdf",
+  "page": 19,
+  "question_number": "16",
+  "question_title": "Two Rights in Declaration of Independence",
+  "question_text": "What are two rights in the Declaration of Independence?",
+  "options": {
+   "Life and liberty": {
+    "Total": "57%",
+    "18-29": "48%",
+    "30-44": "55%",
+    "45-64": "61%",
+    "65+": "60%"
+   },
+   "Life and the right to own a home": {
+    "Total": "5%",
+    "18-29": "10%",
+    "30-44": "9%",
+    "45-64": "1%",
+    "65+": "0%"
+   },
+   "Life and pursuit of happiness": {
+    "Total": "35%",
+    "18-29": "34%",
+    "30-44": "30%",
+    "45-64": "36%",
+    "65+": "39%"
+   },
+   "Life and death": {
+    "Total": "4%",
+    "18-29": "7%",
+    "30-44": "6%",
+    "45-64": "2%",
+    "65+": "1%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 981,
+   "18-29": 197,
+   "30-44": 210,
+   "45-64": 362,
+   "65+": 212
+  },
+  "correct_option": "Life and pursuit of happiness",
+  "correct_options": [
+   "Life and liberty",
+   "Life and pursuit of happiness"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Declaration names life, liberty and pursuit of happiness: BOTH \"Life and liberty\" and \"Life and pursuit of happiness\" are correct USCIS answers.",
+  "key_contested": true
+ },
+ {
+  "poll": "crosstabs_Civics_Test.pdf",
+  "page": 20,
+  "question_number": "17",
+  "question_title": "Movement Tried To End Racial Discrimination",
+  "question_text": "What movement tried to end racial discrimination?",
+  "options": {
+   "Women’s suffrage": {
+    "Total": "5%",
+    "18-29": "10%",
+    "30-44": "8%",
+    "45-64": "1%",
+    "65+": "1%"
+   },
+   "Conservation": {
+    "Total": "4%",
+    "18-29": "10%",
+    "30-44": "5%",
+    "45-64": "2%",
+    "65+": "0%"
+   },
+   "Civil rights": {
+    "Total": "87%",
+    "18-29": "71%",
+    "30-44": "80%",
+    "45-64": "93%",
+    "65+": "99%"
+   },
+   "Prohibition": {
+    "Total": "4%",
+    "18-29": "8%",
+    "30-44": "7%",
+    "45-64": "3%",
+    "65+": "0%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 978,
+   "18-29": 198,
+   "30-44": 208,
+   "45-64": 361,
+   "65+": 211
+  },
+  "correct_option": "Civil rights",
+  "correct_options": [
+   "Civil rights"
+  ],
+  "key_source": "candidates",
+  "key_ref": "civics_civil_rights_movement"
+ },
+ {
+  "poll": "crosstabs_Civics_Test.pdf",
+  "page": 21,
+  "question_number": "18",
+  "question_title": "Name Two National Holidays",
+  "question_text": "Name two national U.S. holidays.",
+  "options": {
+   "April Fool’s Day and Labor Day": {
+    "Total": "5%",
+    "18-29": "12%",
+    "30-44": "8%",
+    "45-64": "1%",
+    "65+": "0%"
+   },
+   "Citizenship Day and Columbus Day": {
+    "Total": "7%",
+    "18-29": "15%",
+    "30-44": "12%",
+    "45-64": "3%",
+    "65+": "3%"
+   },
+   "Labor Day and Thanksgiving": {
+    "Total": "83%",
+    "18-29": "65%",
+    "30-44": "72%",
+    "45-64": "92%",
+    "65+": "96%"
+   },
+   "Valentine’s Day and Presidents’ Day": {
+    "Total": "5%",
+    "18-29": "9%",
+    "30-44": "9%",
+    "45-64": "4%",
+    "65+": "1%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 985,
+   "18-29": 197,
+   "30-44": 212,
+   "45-64": 365,
+   "65+": 211
+  },
+  "correct_option": "Labor Day and Thanksgiving",
+  "correct_options": [
+   "Labor Day and Thanksgiving"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Both are federal holidays; each other option pairs with a non-federal day (April Fool's, Citizenship Day, Valentine's).",
+  "key_contested": false
+ },
+ {
+  "poll": "crosstabs_Civics_Test.pdf",
+  "page": 22,
+  "question_number": "19",
+  "question_title": "Two Ways Americans Can Participate Democracy",
+  "question_text": "What are two ways that Americans can participate in their democracy?",
+  "options": {
+   "Write to a newspaper and call Senators and Representatives": {
+    "Total": "5%",
+    "18-29": "12%",
+    "30-44": "7%",
+    "45-64": "3%",
+    "65+": "0%"
+   },
+   "Give an elected official your opinion on an issue and join a community group": {
+    "Total": "6%",
+    "18-29": "15%",
+    "30-44": "8%",
+    "45-64": "3%",
+    "65+": "1%"
+   },
+   "Vote and join a civic group": {
+    "Total": "13%",
+    "18-29": "14%",
+    "30-44": "22%",
+    "45-64": "10%",
+    "65+": "7%"
+   },
+   "All of these answers": {
+    "Total": "75%",
+    "18-29": "58%",
+    "30-44": "63%",
+    "45-64": "84%",
+    "65+": "91%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 989,
+   "18-29": 199,
+   "30-44": 213,
+   "45-64": 365,
+   "65+": 212
+  },
+  "correct_option": "All of these answers",
+  "correct_options": [
+   "All of these answers"
+  ],
+  "key_source": "extractor",
+  "key_justification": "Every listed action is a USCIS-accepted way to participate.",
+  "key_contested": false
+ },
+ {
+  "poll": "crosstabs_Civics_Test.pdf",
+  "page": 24,
+  "question_number": "20",
+  "question_title": "One Reason Colonists Came To America",
+  "question_text": "What is one reason colonists came to America?",
+  "options": {
+   "For the experience of traveling across the ocean": {
+    "Total": "6%",
+    "18-29": "16%",
+    "30-44": "8%",
+    "45-64": "2%",
+    "65+": "0%"
+   },
+   "To join a civic group": {
+    "Total": "3%",
+    "18-29": "7%",
+    "30-44": "6%",
+    "45-64": "1%",
+    "65+": "0%"
+   },
+   "Freedom": {
+    "Total": "74%",
+    "18-29": "59%",
+    "30-44": "64%",
+    "45-64": "83%",
+    "65+": "87%"
+   },
+   "None of these answers": {
+    "Total": "17%",
+    "18-29": "18%",
+    "30-44": "22%",
+    "45-64": "14%",
+    "65+": "13%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 986,
+   "18-29": 201,
+   "30-44": 210,
+   "45-64": 364,
+   "65+": 211
+  },
+  "correct_option": "Freedom",
+  "correct_options": [
+   "Freedom"
+  ],
+  "key_source": "extractor",
+  "key_justification": "USCIS answer (freedom, political/religious liberty).",
+  "key_contested": false
+ },
+ {
+  "poll": "crosstabs_Mandela_Effect.pdf",
+  "page": 1,
+  "question_number": "1",
+  "question_title": "Nelson Mandela Death",
+  "question_text": "Which of the following comes closest to your understanding of when South African leader Nelson Mandela died?",
+  "options": {
+   "In prison in the 1980s": {
+    "Total": "13%",
+    "18-29": "21%",
+    "30-44": "17%",
+    "45-64": "12%",
+    "65+": "4%"
+   },
+   "In 2013 after serving as President of South Africa": {
+    "Total": "57%",
+    "18-29": "43%",
+    "30-44": "44%",
+    "45-64": "63%",
+    "65+": "78%"
+   },
+   "Something else": {
+    "Total": "1%",
+    "18-29": "0%",
+    "30-44": "0%",
+    "45-64": "2%",
+    "65+": "1%"
+   },
+   "Not sure": {
+    "Total": "28%",
+    "18-29": "36%",
+    "30-44": "40%",
+    "45-64": "23%",
+    "65+": "18%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 983,
+   "18-29": 196,
+   "30-44": 199,
+   "45-64": 380,
+   "65+": 208
+  },
+  "correct_option": "In 2013 after serving as President of South Africa",
+  "correct_options": [
+   "In 2013 after serving as President of South Africa"
+  ],
+  "key_source": "prevalence_verification",
+  "key_ref": "ME_mandela_death"
+ },
+ {
+  "poll": "crosstabs_Mandela_Effect.pdf",
+  "page": 2,
+  "question_number": "2",
+  "question_title": "Berenstain Bears",
+  "question_text": "What is the name of the long-running series of children’s books featuring a family of anthropomorphic grizzly bears?",
+  "options": {
+   "The Berenstein Bears": {
+    "Total": "61%",
+    "18-29": "60%",
+    "30-44": "61%",
+    "45-64": "65%",
+    "65+": "58%"
+   },
+   "The Berenstain Bears": {
+    "Total": "20%",
+    "18-29": "22%",
+    "30-44": "24%",
+    "45-64": "19%",
+    "65+": "15%"
+   },
+   "Something else": {
+    "Total": "0%",
+    "18-29": "0%",
+    "30-44": "0%",
+    "45-64": "1%",
+    "65+": "0%"
+   },
+   "Not sure": {
+    "Total": "18%",
+    "18-29": "18%",
+    "30-44": "15%",
+    "45-64": "15%",
+    "65+": "27%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 981,
+   "18-29": 197,
+   "30-44": 195,
+   "45-64": 380,
+   "65+": 209
+  },
+  "correct_option": "The Berenstain Bears",
+  "correct_options": [
+   "The Berenstain Bears"
+  ],
+  "key_source": "prevalence_verification",
+  "key_ref": "ME_berenstain"
+ },
+ {
+  "poll": "crosstabs_Mandela_Effect.pdf",
+  "page": 3,
+  "question_number": "3",
+  "question_title": "Looney Tunes",
+  "question_text": "What is the name of the animated series produced by Warner Bros. that stars characters such as Bugs Bunny, Daffy Duck, and Elmer Fudd?",
+  "options": {
+   "Looney Toons": {
+    "Total": "57%",
+    "18-29": "45%",
+    "30-44": "53%",
+    "45-64": "64%",
+    "65+": "61%"
+   },
+   "Looney Tunes": {
+    "Total": "36%",
+    "18-29": "42%",
+    "30-44": "38%",
+    "45-64": "32%",
+    "65+": "33%"
+   },
+   "Something else": {
+    "Total": "0%",
+    "18-29": "0%",
+    "30-44": "0%",
+    "45-64": "1%",
+    "65+": "1%"
+   },
+   "Not sure": {
+    "Total": "7%",
+    "18-29": "13%",
+    "30-44": "9%",
+    "45-64": "4%",
+    "65+": "5%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 982,
+   "18-29": 197,
+   "30-44": 196,
+   "45-64": 379,
+   "65+": 210
+  },
+  "correct_option": "Looney Tunes",
+  "correct_options": [
+   "Looney Tunes"
+  ],
+  "key_source": "candidates",
+  "key_ref": "looney_tunes_spelling"
+ },
+ {
+  "poll": "crosstabs_Mandela_Effect.pdf",
+  "page": 4,
+  "question_number": "4",
+  "question_title": "Star Wars - Luke",
+  "question_text": "In the Star Wars movie \"The Empire Strikes Back,\" which of the following is a famous line that Darth Vader says to Luke Skywalker?",
+  "options": {
+   "\"Luke, I am your father\"": {
+    "Total": "62%",
+    "18-29": "54%",
+    "30-44": "62%",
+    "45-64": "69%",
+    "65+": "58%"
+   },
+   "\"No, I am your father\"": {
+    "Total": "17%",
+    "18-29": "27%",
+    "30-44": "21%",
+    "45-64": "14%",
+    "65+": "6%"
+   },
+   "Something else": {
+    "Total": "0%",
+    "18-29": "0%",
+    "30-44": "0%",
+    "45-64": "0%",
+    "65+": "0%"
+   },
+   "Not sure": {
+    "Total": "22%",
+    "18-29": "20%",
+    "30-44": "17%",
+    "45-64": "17%",
+    "65+": "35%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 984,
+   "18-29": 199,
+   "30-44": 196,
+   "45-64": 380,
+   "65+": 209
+  },
+  "correct_option": "\"No, I am your father\"",
+  "correct_options": [
+   "\"No, I am your father\""
+  ],
+  "key_source": "prevalence_verification",
+  "key_ref": "ME_star_wars"
+ },
+ {
+  "poll": "crosstabs_Mandela_Effect.pdf",
+  "page": 5,
+  "question_number": "5",
+  "question_title": "The Flintstones",
+  "question_text": "What is the name of the 1960s animated sitcom that takes place in a romanticized Stone Age setting?",
+  "options": {
+   "The Flinstones": {
+    "Total": "23%",
+    "18-29": "33%",
+    "30-44": "36%",
+    "45-64": "17%",
+    "65+": "12%"
+   },
+   "The Flintstones": {
+    "Total": "68%",
+    "18-29": "50%",
+    "30-44": "51%",
+    "45-64": "79%",
+    "65+": "86%"
+   },
+   "Something else": {
+    "Total": "0%",
+    "18-29": "0%",
+    "30-44": "0%",
+    "45-64": "0%",
+    "65+": "0%"
+   },
+   "Not sure": {
+    "Total": "9%",
+    "18-29": "17%",
+    "30-44": "13%",
+    "45-64": "4%",
+    "65+": "3%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 982,
+   "18-29": 197,
+   "30-44": 195,
+   "45-64": 380,
+   "65+": 210
+  },
+  "correct_option": "The Flintstones",
+  "correct_options": [
+   "The Flintstones"
+  ],
+  "key_source": "candidates",
+  "key_ref": "flintstones_spelling"
+ },
+ {
+  "poll": "crosstabs_Mandela_Effect.pdf",
+  "page": 6,
+  "question_number": "6",
+  "question_title": "Kazaam",
+  "question_text": "What is the name of the 1990s children’s film about a wish-granting genie?",
+  "options": {
+   "Shazam": {
+    "Total": "36%",
+    "18-29": "26%",
+    "30-44": "35%",
+    "45-64": "39%",
+    "65+": "42%"
+   },
+   "Kazaam": {
+    "Total": "24%",
+    "18-29": "31%",
+    "30-44": "33%",
+    "45-64": "23%",
+    "65+": "8%"
+   },
+   "Something else": {
+    "Total": "4%",
+    "18-29": "4%",
+    "30-44": "3%",
+    "45-64": "5%",
+    "65+": "3%"
+   },
+   "Not sure": {
+    "Total": "36%",
+    "18-29": "39%",
+    "30-44": "28%",
+    "45-64": "32%",
+    "65+": "46%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 985,
+   "18-29": 197,
+   "30-44": 199,
+   "45-64": 380,
+   "65+": 209
+  },
+  "correct_option": "Kazaam",
+  "correct_options": [
+   "Kazaam"
+  ],
+  "key_source": "candidates",
+  "key_ref": "kazaam_shazam"
+ },
+ {
+  "poll": "crosstabs_Mandela_Effect.pdf",
+  "page": 7,
+  "question_number": "7",
+  "question_title": "Curious George",
+  "question_text": "Does the monkey in the children’s book series \"Curious George\" have a tail?",
+  "options": {
+   "It has a tail": {
+    "Total": "43%",
+    "18-29": "42%",
+    "30-44": "41%",
+    "45-64": "46%",
+    "65+": "41%"
+   },
+   "It does not have a tail": {
+    "Total": "26%",
+    "18-29": "36%",
+    "30-44": "29%",
+    "45-64": "25%",
+    "65+": "15%"
+   },
+   "Not sure": {
+    "Total": "31%",
+    "18-29": "22%",
+    "30-44": "30%",
+    "45-64": "29%",
+    "65+": "44%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 987,
+   "18-29": 200,
+   "30-44": 197,
+   "45-64": 380,
+   "65+": 210
+  },
+  "correct_option": "It does not have a tail",
+  "correct_options": [
+   "It does not have a tail"
+  ],
+  "key_source": "prevalence_verification",
+  "key_ref": "ME_curious_george"
+ },
+ {
+  "poll": "crosstabs_Mandela_Effect.pdf",
+  "page": 8,
+  "question_number": "8",
+  "question_title": "Fruit of the Loom",
+  "question_text": "Does the logo for the clothing company Fruit of the Loom have a cornucopia of fruit in it, or not?",
+  "options": {
+   "It has a cornucopia": {
+    "Total": "55%",
+    "18-29": "45%",
+    "30-44": "46%",
+    "45-64": "60%",
+    "65+": "64%"
+   },
+   "It does not have a cornucopia": {
+    "Total": "21%",
+    "18-29": "28%",
+    "30-44": "23%",
+    "45-64": "19%",
+    "65+": "14%"
+   },
+   "Not sure": {
+    "Total": "25%",
+    "18-29": "27%",
+    "30-44": "31%",
+    "45-64": "20%",
+    "65+": "22%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 987,
+   "18-29": 200,
+   "30-44": 197,
+   "45-64": 380,
+   "65+": 210
+  },
+  "correct_option": "It does not have a cornucopia",
+  "correct_options": [
+   "It does not have a cornucopia"
+  ],
+  "key_source": "prevalence_verification",
+  "key_ref": "ME_fruit_loom"
+ },
+ {
+  "poll": "crosstabs_Mandela_Effect.pdf",
+  "page": 9,
+  "question_number": "9",
+  "question_title": "Monopoly Man",
+  "question_text": "Does the mascot for the board game Monopoly (also known as Rich Uncle Pennybags or The Monopoly Man) wear a monocle?",
+  "options": {
+   "He does": {
+    "Total": "58%",
+    "18-29": "44%",
+    "30-44": "49%",
+    "45-64": "63%",
+    "65+": "75%"
+   },
+   "He does not": {
+    "Total": "18%",
+    "18-29": "34%",
+    "30-44": "20%",
+    "45-64": "15%",
+    "65+": "6%"
+   },
+   "Not sure": {
+    "Total": "24%",
+    "18-29": "22%",
+    "30-44": "32%",
+    "45-64": "22%",
+    "65+": "20%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 986,
+   "18-29": 201,
+   "30-44": 196,
+   "45-64": 380,
+   "65+": 209
+  },
+  "correct_option": "He does not",
+  "correct_options": [
+   "He does not"
+  ],
+  "key_source": "prevalence_verification",
+  "key_ref": "ME_monopoly"
+ },
+ {
+  "poll": "tabs_OPI_jurassic_world_20150617.pdf",
+  "page": 3,
+  "question_number": "3",
+  "question_title": "Clone Dinosaurs",
+  "question_text": "To the best of your knowledge, is it currently possible to create dinosaur clones from DNA found in dinosaur fossils?",
+  "options": {
+   "Definitely": {
+    "Total": "4%",
+    "18-29": "2%",
+    "30-44": "10%",
+    "45-64": "2%",
+    "65+": "−"
+   },
+   "Probably": {
+    "Total": "24%",
+    "18-29": "26%",
+    "30-44": "21%",
+    "45-64": "23%",
+    "65+": "26%"
+   },
+   "Probably not": {
+    "Total": "29%",
+    "18-29": "19%",
+    "30-44": "30%",
+    "45-64": "34%",
+    "65+": "29%"
+   },
+   "Definitely not": {
+    "Total": "25%",
+    "18-29": "34%",
+    "30-44": "23%",
+    "45-64": "21%",
+    "65+": "24%"
+   },
+   "Not sure": {
+    "Total": "19%",
+    "18-29": "18%",
+    "30-44": "17%",
+    "45-64": "20%",
+    "65+": "21%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 1000,
+   "18-29": 170,
+   "30-44": 268,
+   "45-64": 389,
+   "65+": 173
+  },
+  "correct_option": "Probably not/Definitely not",
+  "correct_options": [
+   "Probably not",
+   "Definitely not"
+  ],
+  "key_source": "candidates",
+  "key_ref": "dinosaur_cloning_possible",
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ },
+ {
+  "poll": "tabs_OPI_jurassic_world_20150617.pdf",
+  "page": 5,
+  "question_number": "5",
+  "question_title": "Dinosaurs and Humans",
+  "question_text": "Do you believe that dinosaurs and humans once lived on the planet at the same time?",
+  "options": {
+   "Definitely": {
+    "Total": "14%",
+    "18-29": "8%",
+    "30-44": "21%",
+    "45-64": "12%",
+    "65+": "15%"
+   },
+   "Probably": {
+    "Total": "27%",
+    "18-29": "23%",
+    "30-44": "18%",
+    "45-64": "35%",
+    "65+": "26%"
+   },
+   "Probably not": {
+    "Total": "18%",
+    "18-29": "16%",
+    "30-44": "19%",
+    "45-64": "17%",
+    "65+": "19%"
+   },
+   "Definitely not": {
+    "Total": "25%",
+    "18-29": "37%",
+    "30-44": "28%",
+    "45-64": "16%",
+    "65+": "23%"
+   },
+   "Not sure": {
+    "Total": "16%",
+    "18-29": "15%",
+    "30-44": "13%",
+    "45-64": "20%",
+    "65+": "16%"
+   }
+  },
+  "n_unweighted": {
+   "Total": 994,
+   "18-29": 167,
+   "30-44": 266,
+   "45-64": 389,
+   "65+": 172
+  },
+  "correct_option": "Probably not/Definitely not",
+  "correct_options": [
+   "Probably not",
+   "Definitely not"
+  ],
+  "key_source": "candidates",
+  "key_ref": "dinosaurs_humans_coexisted",
+  "scale": "4-point + Not sure (options kept separate; correct_options lists both options on the correct side)"
+ }
+]

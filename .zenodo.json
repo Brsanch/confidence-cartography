@@ -1,0 +1,48 @@
+{
+  "title": "Confidence Cartography, version 1.2: correction, preregistered replications, and what survives",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Preprint. Not peer reviewed. A correction of version 1.0.0 of the Confidence Cartography preprint, with seven preregistered studies on Pythia 160M to 12B. Across questions, there is no evidence beyond item difficulty that model confidence tracks how widely a specific false belief is held (that conclusion is from a post hoc decomposition). Within a question, on mostly quiz-style items, the model's wrong answers follow people's choices; the 11 YouGov questions alone do not show this, and a post hoc context-free score of the answer phrase reduces the coefficient by about a fifth to a third. Includes data, analysis code, preregistrations and a small toolkit. Do not cite version 1.0.0 as a finding.",
+  "creators": [
+    {
+      "name": "Sanchez, Bryan",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0000-6080-5407"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "publication_date": "2026-12-02",
+  "version": "1.2",
+  "keywords": [
+    "language models",
+    "calibration",
+    "preregistration",
+    "correction",
+    "replication",
+    "teacher-forcing"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "identifier": "https://github.com/Brsanch/confidence-cartography",
+      "scheme": "url"
+    },
+    {
+      "relation": "isNewVersionOf",
+      "identifier": "10.5281/zenodo.24455433",
+      "scheme": "doi"
+    },
+    {
+      "relation": "isNewVersionOf",
+      "identifier": "10.5281/zenodo.18703506",
+      "scheme": "doi"
+    },
+    {
+      "relation": "isVersionOf",
+      "identifier": "10.5281/zenodo.18703505",
+      "scheme": "doi"
+    }
+  ],
+  "notes": "Dual licence: code is MIT; the manuscript, figures and documentation are CC BY 4.0. Concept DOI 10.5281/zenodo.18703505 covers all versions. Preprint. Not peer reviewed."
+}

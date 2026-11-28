@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "confidence-cartography"
+version = "0.1.1"
+description = "Teacher-forced confidence analysis for language models"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Bryan Sanchez"},
+]
+keywords = [
+    "nlp",
+    "confidence",
+    "language-models",
+    "interpretability",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+dependencies = [
+    "torch>=2.0",
+    "transformers>=4.35",
+    "numpy>=1.24",
+    "scipy>=1.10",
+]
+
+[project.optional-dependencies]
+viz = [
+    "matplotlib>=3.7",
+    "seaborn>=0.13",
+]
+ollama = [
+    "httpx>=0.25",
+]
+cli = [
+    "typer>=0.9",
+    "rich>=13.0",
+    "pyyaml>=6.0",
+]
+dev = [
+    "confidence-cartography[viz,ollama,cli]",
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+]
+
+[project.scripts]
+cartography = "confidence_cartography.cli:app"
+
+[project.urls]
+Homepage = "https://github.com/Brsanch/confidence-cartography"
+Paper = "https://github.com/Brsanch/confidence-cartography"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+confidence_cartography = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
