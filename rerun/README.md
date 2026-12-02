@@ -1,6 +1,6 @@
 # rerun/: studies 1 to 7
 
-**Preprint. Not peer reviewed.** See `SUMMARY.md` for a plain summary and `../paper/` for the manuscript.
+**Preprint.** See `SUMMARY.md` for a plain summary and `../paper/` for the manuscript.
 
 - `PREREGISTRATION*.md` are reproduced as committed (amendments included) so their timestamps in version control stay
   meaningful. They contain working-note wording that has not been changed: first-person-plural or third-person references
@@ -8,6 +8,7 @@
   review", which always means a separate AI review session under the author's direction, not peer review. The review
   report folder they name is not part of this release.
 - `RESULTS*.md`, `SUMMARY.md`: write-ups. Their statements about "review" refer to those AI sessions.
+- `decomposition2.py` prints the post hoc decomposition of the study 2 association (output in `decomposition2_out.txt`).
 - `analyze*.py` regenerate `results*.json` exactly from the saved scores; `score*.py` need a GPU or Apple silicon and the
   Pythia checkpoints.
 - `study3_prior/review.py` and `robust.py` produce the post hoc prior-controlled and robustness numbers of study 3; their

@@ -1,6 +1,6 @@
 # Study 5 results (2026-11-23): three-keyword association and the weak-memory hypothesis
 
-*Preprint. Not peer reviewed.*
+*Preprint.*
 
 Preregistered in `PREREGISTRATION_STUDY5.md` (amendment 1 before counting). Adversarial AI review (separate session):
 its report (not distributed in this repository); it reproduced `results5.json` byte for byte and found the

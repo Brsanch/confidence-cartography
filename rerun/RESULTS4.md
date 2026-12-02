@@ -1,6 +1,6 @@
 # Study 4 results (2026-11-22): does Pile co-occurrence explain the model–human match?
 
-*Preprint. Not peer reviewed.*
+*Preprint.*
 
 Preregistered in `PREREGISTRATION_STUDY4.md` (amendment 1 before analysis). Adversarial AI review (separate session):
 its report (not distributed in this repository); it reproduced `results4.json` and found no fatal problems.
@@ -21,7 +21,7 @@ count, whose reliability is about 0.74; allowing for that noise, a better associ
 |---|---|---|---|---|---|---|---|
 | b, no corpus controls | 1.02 | 1.36 | 1.62 | 1.78 | 1.66 | 1.73 | 1.67 |
 | b, + frequency and co-occurrence | 0.83 | 1.01 | 1.23 | 1.40 | 1.28 | 1.41 | **1.36** |
-| b, + those and the answer-word model prior | 0.26 | 0.64 | 0.71 | 0.79 | 0.82 | 0.87 | 0.84 |
+| b, + those and the answer-phrase model prior | 0.26 | 0.64 | 0.71 | 0.79 | 0.82 | 0.87 | 0.84 |
 
 12B coefficients: frequency 0.99 (CI 0.29–1.80), co-occurrence 0.16 (CI −0.38–0.64); stated-claim phrase count
 adds nothing (0.22, CI −0.50–0.82), but its phrases are frame fragments and 128 of 215 are absent from the Pile,

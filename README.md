@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18703505.svg)](https://doi.org/10.5281/zenodo.18703505)
 
-**Preprint. Not peer reviewed.**
+**Preprint.**
 
 This repository holds a correction of my earlier preprint *Confidence Cartography* and the preregistered
 replications that followed it.

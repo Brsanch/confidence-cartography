@@ -1,6 +1,6 @@
 # Study 3 results (2026-11-22): wrong answers compared within the same question
 
-*Preprint. Not peer reviewed.*
+*Preprint.*
 
 Preregistered in `PREREGISTRATION_STUDY3.md` (two amendments, both before scoring). Adversarial AI review (separate session):
 its report (not distributed in this repository); it reproduced `results3.json` byte for byte and found no
@@ -30,7 +30,7 @@ Secondary: per-question concordance (no length control) +0.28 at 12B (Wilcoxon p
 only (53 questions) +0.22, p = 0.077 at 12B (significant only at 160M–1B). The seven sizes are readouts of the
 same 75 questions, not replications. The quiz-vs-folk comparison could not be run: only 3 folk questions qualify.
 
-## Answer-word prior (review; 12B)
+## Answer-phrase prior (review; 12B)
 
 | model | b | p | 95% CI |
 |---|---|---|---|

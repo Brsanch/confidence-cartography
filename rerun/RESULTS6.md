@@ -1,6 +1,6 @@
 # Study 6 results (2026-11-27): era prompts vs age-group differences
 
-*Preprint. Not peer reviewed.*
+*Preprint.*
 
 Preregistered in `PREREGISTRATION_STUDY6.md` (amendments 1–2, before scoring). Adversarial AI review (separate session):
 its report (not distributed in this repository); it reproduced `results6.json`, re-scored 12B exactly, and

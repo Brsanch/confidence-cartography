@@ -4,7 +4,7 @@ author: "Bryan Sanchez (Independent Researcher)"
 date: "Version 1.2, 2 December 2026. Extends version 1.1 (DOI 10.5281/zenodo.24455433) and corrects version 1.0.0 (2026-02-19, DOI 10.5281/zenodo.18703506)."
 ---
 
-**Status: Preprint. Not peer reviewed.**
+**Status: Preprint.**
 
 # Summary
 
@@ -19,9 +19,11 @@ This version 1.2 repeats that material and adds five further preregistered studi
 
 - **Across questions, there is no evidence of a specific-belief effect beyond item difficulty.** The preregistered test
   (study 2) was weakly positive (Pythia-12B rho = 0.26, 95% CI 0.05 to 0.44, n = 88). A post hoc decomposition, not
-  preregistered, shows this is item difficulty: holding fixed the share of people who know the correct answer, the share
-  choosing the specific false answer does not predict the model's preference (partial rho = 0.05, p = 0.64; approximate
-  95% CI −0.16 to 0.26, so a weak effect is not excluded).
+  preregistered, finds that this association cannot be separated from item difficulty: holding fixed the share of people
+  who know the correct answer, the share choosing the specific false answer does not predict the model's preference
+  (partial rho = 0.05, p = 0.64; approximate 95% CI −0.16 to 0.26, so a weak effect is not excluded), and the mirror
+  partial for the share answering correctly given prevalence is also null (−0.09, p = 0.39), because the two predictors
+  correlate −0.81.
 - **One piece holds up on quiz-style items: within a single question, the model's wrong answers follow people's choices.** Comparing
   the wrong answers to the same question, where difficulty cancels, Pythia-12B gives more probability to the wrong
   answers more people choose (preregistered, study 3: b = 1.67 nats per unit of log popularity, permutation
@@ -33,7 +35,7 @@ This version 1.2 repeats that material and adds five further preregistered studi
   (p = 0.07).
 - **How much of that is shared association in text is unresolved.** In a post hoc subgroup of short answers,
   corpus co-occurrence accounts for about a third of the match, and measurement noise means it could account for
-  much more or little more. Nothing shows the model absorbed human beliefs as such.
+  much more or little more (the data cannot say which). Nothing shows the model absorbed human beliefs as such.
 - **Three proposed mechanisms (weak memory, era binding, a health lead) find no support in these tests.** The
   weak-memory and health-lead tests were underpowered, so they are inconclusive rather than evidence of absence;
   the era-binding null is informative but covers only era-conditioned text statistics.
@@ -53,7 +55,7 @@ distractors and survey misconceptions, in one model family (Pythia; Biderman et 
 controls (the Pile, Gao et al., 2020, queried with infini-gram, Liu et al., 2024) and a context-free answer-phrase
 prior, an adaptation of PMI-style calibration (Holtzman et al., 2021; Zhao et al., 2021). The dependence of model behaviour on pretraining-corpus frequency (Kandpal et al., 2023) is the reason
 answer frequency is controlled. TruthfulQA (Lin et al., 2022) is the standard benchmark of imitative falsehoods;
-it is not used here. Argyle et al. (2023) use language models as simulated survey respondents, and Dominguez-Olmedo et al. (2024) show that survey answers depend on format and ordering, which is why this paper scores declarative sentences rather than lettered options. Razeghi et al. (2022) and Elazar et al. (2023) relate model predictions to pretraining term frequency and co-occurrence, as the corpus controls here do. Study 6's year-conditioned prompts follow temporal-alignment work such as Zhao et al. (2024). Kadavath et al. (2022) is the background for treating token probabilities as a confidence
+it is not used here. Argyle et al. (2023) use language models as simulated survey respondents, and Dominguez-Olmedo et al. (2024) show that survey answers depend on format and ordering, which is why this paper scores declarative sentences rather than lettered options. Razeghi et al. (2022) and Elazar et al. (2022) relate model predictions to pretraining term frequency and co-occurrence, as the corpus controls here do. Study 6's year-conditioned prompts follow temporal-alignment work such as Zhao et al. (2024). Kadavath et al. (2022) is the background for treating token probabilities as a confidence
 signal. The within-question result is therefore an extension of a known method to a new item type, not a new
 method.
 
@@ -158,7 +160,10 @@ sizes (Holm p = 0.096 at 12B), though only 12B was primary.
 **What the association is (post hoc; this decomposition was not preregistered).** For items where almost everyone chooses either the false or the correct option, prevalence is nearly one minus the share answering correctly, so holding that share fixed removes most of what prevalence measures and tests only the remainder (other options and "don't know"). Human prevalence as defined above is dominated by how many people do not know the
 answer (it correlates −0.81 with the percentage answering correctly). Holding that percentage fixed, prevalence no
 longer predicts the model (partial rho = 0.08, p = 0.46), and neither does the share choosing the specific false
-answer (0.05, p = 0.64). The association is concentrated in quiz items with implausible distractors (n = 79,
+answer (0.05, p = 0.64). The mirror partial, the percentage answering correctly given prevalence, is also null
+(−0.09, p = 0.39), and the two predictors correlate −0.81, so neither can be separated from the other; the one asymmetry
+favouring difficulty is the percentage answering correctly given the false share (−0.22, p = 0.045, post hoc). The script is
+`rerun/decomposition2.py` (output in `rerun/decomposition2_out.txt`). The association is concentrated in quiz items with implausible distractors (n = 79,
 rho = 0.27); on folk misconceptions it is absent (n = 9 to 12, rho about −0.10 to 0.05; small samples). A secondary set of 43
 neuromyth statements scored against "It is not true that..." versions gave rho of 0.46 to 0.51 at most sizes, but
 that result is driven by the template: the sentence without the prefix wins on all 43 items at every size,
@@ -185,7 +190,7 @@ permutations, so 0.0001 is the floor) and intervals from a question-level bootst
 | permutation p | 0.0009 | 0.0002 | 0.0001 | 0.0001 | 0.0001 | 0.0001 | **0.0001** |
 | correct ranked first | 51% | 63% | 73% | 75% | 75% | 79% | 77% |
 
-Here b is in nats per unit of log popularity, and "correct ranked first" is the share of questions in which the correct option has the highest score among all options. At 12B the 95% bootstrap interval for b is 1.05 to 2.31. The seven sizes are readouts of the same 75 questions,
+Here b is in nats per unit of log popularity, and "correct ranked first" is the share of questions in which the correct option has the highest score among all scored options (a few options that could not be fitted into a sentence are excluded). At 12B the 95% bootstrap interval for b is 1.05 to 2.31. The seven sizes are readouts of the same 75 questions,
 not replications. Secondary readouts are weaker: the per-question concordance without length control is
 +0.28 at 12B (Wilcoxon p = 0.002), and on equal-length pairs only (53 questions) it is +0.22, p = 0.077. The
 preregistered comparison of quiz questions against folk misconceptions could not be run, because only 3 questions
@@ -205,7 +210,7 @@ At 160M the effect is mostly this prior (1.02 falls to 0.39, p = 0.052); from 41
 within-question Spearman correlation is +0.275 in context (p = 0.002) and +0.16 after the prior correction
 (p = 0.07). The result survives leave-one-question-out (b 1.57 to 1.84; 0.97 to 1.26 with the prior),
 leave-one-source-out (1.57 to 1.78), dropping the 21 religion questions (1.71; 1.45 with the prior) and dropping pairs
-that involve an option chosen by 2% or fewer (1.88; 0.99 with the prior, p = 0.0075). The 11 YouGov questions alone give b = 0.90 at 12B (permutation p = 0.52; across the seven sizes b ranges from −1.06 to 1.12), so the result comes from the other sources: Pew, NSF and Eurobarometer questions (52 of 75) and health polls (12 of 75). Only 3 of the 75 questions are folk misconceptions.
+that involve an option chosen by 2% or fewer (1.88; 0.99 with the prior, p = 0.0075). The 11 YouGov questions alone give b = 0.90 at 12B (permutation p = 0.52; across the seven sizes b ranges from −1.06 to 1.12), so the result comes from the other sources: Pew questions (51 of 75, plus one Annenberg civics question) and Ipsos and Annenberg poll questions (12 of 75: 9 Ipsos citizenship-test and 3 Annenberg health questions). Only 3 of the 75 questions are folk misconceptions.
 
 **Near-miss plausibility.** People favour wrong answers that are semantically close to the correct one
 (sentence-encoder similarity, b = +0.035, p = 0.0004), but adding that similarity does not reduce the model
@@ -219,14 +224,14 @@ between question words and answers (pilgrimage and Jerusalem, Sabbath and Saturd
 
 **Study 4** used Pile counts (via infini-gram) for each answer's frequency and for the co-occurrence of one
 question keyword with each answer. With frequency and co-occurrence controlled, the 12B coefficient is
-b = 1.36 (permutation p = 0.0002, 95% CI 0.83 to 1.93), down from 1.67; with the answer-word prior also controlled
+b = 1.36 (permutation p = 0.0002, 95% CI 0.83 to 1.93), down from 1.67; with the answer-phrase prior also controlled
 it is 0.84 at 12B.
 
 | Pythia | 160M | 410M | 1B | 1.4B | 2.8B | 6.9B | 12B |
 |----------------------------------|--------|--------|--------|--------|--------|--------|--------|
 | b, no corpus controls | 1.02 | 1.36 | 1.62 | 1.78 | 1.66 | 1.73 | 1.67 |
 | b, plus frequency and co-occurrence | 0.83 | 1.01 | 1.23 | 1.40 | 1.28 | 1.41 | **1.36** |
-| b, plus those and the answer-word prior | 0.26 | 0.64 | 0.71 | 0.79 | 0.82 | 0.87 | 0.84 |
+| b, plus those and the answer-phrase prior | 0.26 | 0.64 | 0.71 | 0.79 | 0.82 | 0.87 | 0.84 |
 
 The preregistered reading said that if b stayed clearly above 0 the match would be read as "not explained by corpus
 association as measured here"; b = 1.36 (CI 0.83 to 1.93) met that rule. I do not adopt that reading, for the reasons
@@ -307,7 +312,7 @@ misquotes with enough items; and other model families.
   item's age breakdown had been read. Commits were local until after scoring, so timestamps are not externally
   registered.
 - **Sample sizes** are small: 17 items (study 1), 88 (study 2), 75 questions (study 3), 67 (study 6) and 35 (study 7), with 42 short-answer and 33 longer-answer questions in the study 4 split. Several tests could detect only large effects.
-- **Post hoc analyses.** The preregistered primary results are studies 1 and 2 (the rho tests), study 3 (b = 1.67), study 4's three-model regression, study 5's preregistered coefficients, and study 6 and 7's fixed-effects coefficients. The partial-correlation decomposition of study 2, the answer-word prior, the short-answer subgroup, the errors-in-variables check, and the smoothness-preserving nulls were added after the preregistered results and are post hoc, as are study 3's similarity control, leave-out cuts and rank test; study 4's second keyword; study 5's mean-margin re-specification; study 6's manipulation check, dense-year and placebo runs and without-Mandela analysis; and study 7's item drops and size decomposition.
+- **Post hoc analyses.** The preregistered primary results are studies 1 and 2 (the rho tests), study 3 (b = 1.67), study 4's three-model regression, study 5's preregistered coefficients, and study 6 and 7's fixed-effects coefficients. The partial-correlation decomposition of study 2, the answer-phrase prior, the short-answer subgroup, the errors-in-variables check, and the smoothness-preserving nulls were added after the preregistered results and are post hoc, as are study 3's similarity control, leave-out cuts and rank test; study 4's second keyword; study 5's mean-margin re-specification; study 6's manipulation check, dense-year and placebo runs and without-Mandela analysis; and study 7's item drops and size decomposition.
 - **Item sources** are published surveys; every prevalence was checked against a fetched source, because in the
   post-publication pool 16 of 36 values were wrong and 12 had no source.
 - **AI assistance.** Analysis code, survey-source searches and the adversarial reviews were produced with AI
@@ -325,7 +330,7 @@ misquotes with enough items; and other model families.
 - Dekker, S., Lee, N. C., Howard-Jones, P., and Jolles, J. (2012). Neuromyths in education. *Frontiers in Psychology*, 3, 429.
 - Dominguez-Olmedo, R., Hardt, M., and Mendler-Dünner, C. (2024). Questioning the survey responses of large language models. arXiv:2306.07951.
 - Durmus, E., et al. (2023). Towards measuring the representation of subjective global opinions in language models. arXiv:2306.16388.
-- Elazar, Y., et al. (2023). Measuring causal effects of data statistics on language model's 'factual' predictions. arXiv:2207.14251.
+- Elazar, Y., et al. (2022). Measuring causal effects of data statistics on language model's 'factual' predictions. arXiv:2207.14251.
 - Gao, L., et al. (2020). The Pile: An 800GB dataset of diverse text for language modeling. arXiv:2101.00027.
 - Holtzman, A., West, P., Shwartz, V., Choi, Y., and Zettlemoyer, L. (2021). Surface form competition: Why the highest probability answer isn't always right. arXiv:2104.08315.
 - Jacobs, C. L., Grobol, L., and Tsang, A. (2024). Large-scale cloze evaluation reveals that token prediction tasks are neither lexically nor semantically aligned. arXiv:2410.12057.

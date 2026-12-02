@@ -1,6 +1,6 @@
 # Study 2 results (2026-11-22)
 
-*Preprint. Not peer reviewed.*
+*Preprint.*
 
 Preregistered in `PREREGISTRATION_STUDY2.md` (two amendments, committed before scoring). Adversarial AI review (separate session):
 its report (not distributed in this repository) — no fatal problems; the analysis reproduces exactly.
@@ -8,9 +8,9 @@ its report (not distributed in this repository) — no fatal problems; the analy
 ## Bottom line
 On 88 new, source-verified items, Pythia-12B prefers the true sentence less strongly on questions the public
 finds hard: **rho = 0.256, p = 0.016, 95% CI 0.05 to 0.44** (the preregistered primary test is positive).
-In a post hoc decomposition (not preregistered), that association is **explained by item difficulty**. Holding fixed the share of people who know the answer,
+In a post hoc decomposition (not preregistered), that association **cannot be separated from item difficulty**. Holding fixed the share of people who know the answer,
 the share choosing the specific false answer no longer predicts the model (partial rho 0.08, p = 0.46;
-false% alone given correct%: 0.05, p = 0.64). There is **no evidence, beyond item difficulty, that the model tracks how many people hold
+false% alone given correct%: 0.05, p = 0.64; mirror, correct% given prevalence: −0.09, p = 0.39; the two predictors correlate −0.81; see `decomposition2.py`). There is **no evidence, beyond item difficulty, that the model tracks how many people hold
 a specific false belief**, which is the published paper's claim (a weak effect is not excluded: approximate 95% CI for the partial rho −0.16 to 0.26).
 
 ## Primary and secondary (Pythia, n = 88 primary)

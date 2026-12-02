@@ -12,7 +12,7 @@ best-of-N at 3-5x lower compute is WITHDRAWN (version 1.1 and ../../../CORRECTIO
 CORR-1). In the saved results the practical (blind) variant fixed 1 of 89 items against
 5 for best-of-5; only an oracle variant told the error position did better, and the
 compute figures were constants, not measurements. This module is kept for reference
-only. Preprint. Not peer reviewed.
+only. Preprint.
 
 Adapted from legacy_v1.0.0/src/experiments/exp_targeted_resampling.py.
 """

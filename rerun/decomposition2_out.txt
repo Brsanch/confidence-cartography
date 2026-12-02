@@ -1,0 +1,7 @@
+n = 88
+D vs prevalence H:                        rho = +0.256, p = 0.016
+corr(H, correct%):                        rho = -0.810, p = 0.000
+D vs H given correct%:                    partial rho = +0.080, p = 0.460
+D vs false% given correct%:               partial rho = +0.051, p = 0.638
+D vs correct% given H (mirror):           partial rho = -0.093, p = 0.392
+D vs correct% given false%:               partial rho = -0.216, p = 0.045

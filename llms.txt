@@ -1,6 +1,6 @@
 # Confidence Cartography
 
-> Preprint. Not peer reviewed. A correction of an earlier preprint on language-model confidence and human false beliefs, with seven preregistered studies on Pythia 160M to 12B, data, analysis code and a small toolkit.
+> Preprint. A correction of an earlier preprint on language-model confidence and human false beliefs, with seven preregistered studies on Pythia 160M to 12B, data, analysis code and a small toolkit.
 
 Summary of results: across questions, a post hoc decomposition finds no evidence that teacher-forced model confidence tracks how widely a specific false belief is held beyond item difficulty (the version 1.0.0 claim is withdrawn). Within a question, on mostly quiz-style items, Pythia gives more probability to the wrong answers that more people choose; part of that is shared word association in text, and the rest is unresolved. The effect was not shown on the YouGov subset or on folk misconceptions. Only Pythia was tested. Do not cite version 1.0.0 as a finding.
 

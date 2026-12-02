@@ -1,6 +1,6 @@
 # Confidence cartography reruns, studies 1–7: summary (2026-11-28)
 
-*Preprint. Not peer reviewed.*
+*Preprint.*
 
 Seven preregistered studies, run November 22–27, 2026, after an AI-assisted audit found that the published
 correlation (Zenodo v1.0.0) did not hold. The corrected paper, version 1.1 (doi:10.5281/zenodo.24455433,
@@ -27,14 +27,15 @@ length-biased mean probability that skipped the first word.
 
 ## What was found
 
-### Across questions: a difficulty effect, not a belief effect (studies 1–2)
+### Across questions: no evidence beyond item difficulty (studies 1–2)
 Human prevalence here is the share choosing the false answer out of those choosing it or the correct one.
 - **Study 1** (17 items with prevalences checked against their sources): rho = 0.20, p = 0.43, 95% CI −0.40 to
   0.69. Null, and too small to detect a weak effect.
 - **Study 2** (88 new source-verified items): rho = 0.26, p = 0.016, 95% CI 0.05 to 0.44. In a post hoc
-  decomposition (not preregistered) it is item difficulty: holding fixed how many people know the right answer, the share
+  decomposition (not preregistered) the association cannot be separated from item difficulty: holding fixed how many people know the right answer, the share
   choosing the specific false answer no longer predicts the model (partial rho = 0.05, p = 0.64; approximate 95% CI
-  −0.16 to 0.26, so a weak effect is not excluded). The effect is a step carried by easy quiz items with
+  −0.16 to 0.26, so a weak effect is not excluded). The mirror partial (percentage answering correctly given prevalence)
+  is also null (−0.09, p = 0.39); the two predictors correlate −0.81 (`rerun/decomposition2.py`). The effect is a step carried by easy quiz items with
   implausible wrong options; among items with prevalence ≥ 0.15 (n = 55) rho = 0.04, and folk misconceptions show
   nothing (rho about −0.10 to 0.05).
 
@@ -49,7 +50,7 @@ rank-based version of the same check is borderline (p = 0.07). At 160M the effec
   controlled, b = 1.36 (p = 0.0002, CI 0.83 to 1.93). For short answers, co-occurrence predicts both people and the
   model and accounts for about a third of the match (possibly inflated: the keywords were not blind). The keyword
   measure is noisy (two keywords agree at r ≈ 0.74), so better measurement could change the picture substantially (the correction for noise is unstable, so the direction is not settled). With
-  frequency, co-occurrence and the answer-word prior all controlled, b = 0.84 (CI 0.28 to 1.51), and that remainder
+  frequency, co-occurrence and the answer-phrase prior all controlled, b = 0.84 (CI 0.28 to 1.51), and that remainder
   comes entirely from short answers (longer answers: b = 0.05, CI about −1 to 1.4).
 - **Study 5**, up to three blind keywords per question (68 of 75 had three): the keywords were mostly generic and the measure behaved like
   answer frequency, so it could not settle the question (b = 1.51). Co-occurrence robustly predicts people's

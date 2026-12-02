@@ -1,6 +1,6 @@
 # Version 1.0.0 scripts and data (withdrawn results)
 
-**Preprint. Not peer reviewed.** These files are kept so the audit in `../CORRECTIONS.md` and the paper can be checked.
+**Preprint.** These files are kept so the audit in `../CORRECTIONS.md` and the paper can be checked.
 They produced the claims withdrawn in version 1.1: the Mandela Effect correlation, the false-belief "sensor" framing,
 and the scaling, training and targeted-resampling results. **Do not cite numbers from these scripts as findings.**
 

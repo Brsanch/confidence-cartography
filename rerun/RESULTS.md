@@ -1,6 +1,6 @@
 # Rerun results (2026-11-22)
 
-*Preprint. Not peer reviewed.*
+*Preprint.*
 
 Preregistered in `PREREGISTRATION.md` (two amendments, both committed before any item was scored).
 Adversarial AI review (separate session) of this rerun: its report (not distributed in this repository) — no fatal problems;

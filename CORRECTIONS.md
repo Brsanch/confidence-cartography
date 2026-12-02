@@ -91,7 +91,7 @@ their paths are given for reference.
   era binding, a health lead) find no support (two of the three tests were underpowered, so inconclusive). See `rerun/SUMMARY.md`. CORR-9 qualifies the within-question statement.
 - The version 1.0.0 scripts and data moved to `legacy_v1.0.0/` with a notice. The corrected README replaces claims
   that version 1.0.0 made. Preregistration files are unchanged from their committed form.
-- Status of this work: Preprint. Not peer reviewed.
+- Status of this work: Preprint.
 
 ## CORR-7 (2026-12): note on earlier entries
 - CORR-1 to CORR-5 were written as working notes during the audit. They mention files that were local only at the time
@@ -116,7 +116,7 @@ their paths are given for reference.
 
 ## CORR-10 (2026-12): qualification of CORR-5
 - CORR-5 describes the partial correlation (0.05, p = 0.64) as a result of the preregistered replications. The preregistered
-  primary tests were weakly positive (rho = 0.26 at 12B in study 2); the partial correlation is a post hoc decomposition that
-  shows the association is item difficulty, with an approximate 95% CI of −0.16 to 0.26, so a weak specific effect is not
-  excluded.
+  primary tests were weakly positive (rho = 0.26 at 12B in study 2); the partial correlation is a post hoc decomposition showing that the association cannot be separated from item difficulty,
+  with an approximate 95% CI of −0.16 to 0.26, so a weak specific effect is not excluded. The mirror partial (percentage
+  answering correctly given prevalence) is also null (−0.09, p = 0.39), because the two predictors correlate −0.81.
 

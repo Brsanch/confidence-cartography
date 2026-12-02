@@ -1,6 +1,6 @@
 # Study 7 results (2026-11-27): health lead retested with non-negation true statements
 
-*Preprint. Not peer reviewed.*
+*Preprint.*
 
 Preregistered in `PREREGISTRATION_STUDY7.md`. Adversarial AI review (separate session): its report (not distributed in this repository)
 reproduced `results7.json`; its rescoring of the 410M readout agreed to within 0.002 nats and found no fatal problems. Its scripts are in

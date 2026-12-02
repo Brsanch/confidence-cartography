@@ -3,7 +3,7 @@
 Teacher-forced token confidence for causal language models: the probability a model assigns to each token of a text,
 in one forward pass.
 
-**Preprint. Not peer reviewed.** This package accompanies the corrected preprint in the parent repository
+**Preprint.** This package accompanies the corrected preprint in the parent repository
 (`../paper/`).
 
 > **Read this first.** The research result this package was first built to reproduce, a correlation between model
